@@ -1,0 +1,13 @@
+{
+  "akashictome.sudo_name": "Akashic Tome (%s)",
+  "akashictome.click_morph": "Використайте крадькома, щоб змінити",
+  "item.akashictome.tome": "Том Акаші",
+  "akashictome.misc.shift_for_info": "§7↓ §bShift§7 — подробиці",
+  "akashictome.configuration.Allow all items to be added": "Дозволити додавати усі предмети",
+  "akashictome.configuration.Whitelisted Items": "Білий список предметів",
+  "akashictome.configuration.Blacklisted Mods": "Чорний список предметів",
+  "akashictome.configuration.Mod Aliases": "Псевдоніми модів",
+  "akashictome.configuration.Hide Book Render": "Приховати промальовування книги",
+  "akashictome.configuration.Whitelisted Names": "Білий список імен",
+  "akashictome.configuration.Blacklisted Items": "Чорний список імен"
+}

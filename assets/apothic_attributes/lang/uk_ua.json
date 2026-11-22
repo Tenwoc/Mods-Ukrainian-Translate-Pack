@@ -39,7 +39,7 @@
     "attribute.name.water_movement_efficiency.desc": "Швидкість плавання, відносно норми.",
 
     "button.apothic_attributes.hide_unchanged": "Приховати незмінні атрибути",
-    "text.apothic_attributes.hide_unchanged": "Приховати незмінне",
+    "text.apothic_attributes.hide_unchanged": "Приховати незмінене",
 
     "apothic_attributes:draw_speed": "швидкости натягування",
     "apothic_attributes:draw_speed.desc": "Швидкість заряджання далекобійної зброї, на кшталт луків, арбалетів чи тризубів.",

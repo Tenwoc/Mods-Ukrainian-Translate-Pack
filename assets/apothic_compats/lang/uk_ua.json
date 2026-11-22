@@ -1,0 +1,1266 @@
+{
+  "item.apothic_compats.back_plate": "Задня пластина",
+  "item.apothic_compats.florid_belt": "Крикливий пояс",
+  "item.apothic_compats.body_chain": "Натільний ланцюг",
+  "item.apothic_compats.flashy_bracelet": "Ефектний браслет",
+  "item.apothic_compats.fancy_charm": "Вишуканий оберіг",
+  "item.apothic_compats.embellished_curio": "Прикрашений аксесуар",
+  "item.apothic_compats.adorned_boots": "Прикршені чоботи",
+  "item.apothic_compats.showy_gloves": "Ефектні рукавички",
+  "item.apothic_compats.head_cover": "Головний укрив",
+  "item.apothic_compats.ornamented_necklace": "Намисто з орнаментом",
+  "item.apothic_compats.ornate_ring": "Прикрашений перстень",
+
+  "item.apotheosis.gem.apothic_compats:ars_nouveau/mana": "Самоцвіт мани",
+  "item.apotheosis.gem.apothic_compats:malum/soul_stained": "Душобарвний самоцвіт",
+  "item.apotheosis.gem.apothic_compats:malum/thief": "Самоцвіт злодія",
+  "item.apotheosis.gem.apothic_compats:malum/etheric": "Ефірний самоцвіт",
+
+  "affix.apothic_compats.target.bullet_self": "Коли влучаєте кулею, ви отримуєте %s",
+  "affix.apothic_compats.target.bullet_target": "Коли влучаєте кулею, ви завдаєте %s",
+
+  "curios.modifiers.feet": "Коли на ступнях",
+
+
+
+  "gem_class.dart_shooter": "Дротикостріл",
+  "loot_category.apothic_compats.dart_shooter": "Дротикостріл",
+  "loot_category.apothic_compats.dart_shooter.plural": "Дротикостріли",
+
+  "gem_class.potato_cannon": "Картопляна гармата",
+  "loot_category.apothic_compats.potato_cannon": "Картопляна гармата",
+  "loot_category.apothic_compats.potato_cannon.plural": "Картопляні гармати",
+
+  "gem_class.malum_weapon": "Коси та посохи",
+
+  "gem_class.scythe": "Коси",
+  "loot_category.apothic_compats.scythe": "Коса",
+  "loot_category.apothic_compats.scythe.plural": "Коси",
+
+  "gem_class.staff": "Посохи",
+  "loot_category.apothic_compats.staff": "Посох",
+  "loot_category.apothic_compats.staff.plural": "Посохи",
+
+  "gem_class.gun": "Зброя",
+  "loot_category.apothic_compats.gun": "Зброя",
+  "loot_category.apothic_compats.gun.plural": "Зброя",
+
+  "gem_class.curios": "Аксесуари",
+  "loot_category.apothic_compats.head": "Голова",
+  "loot_category.apothic_compats.head.plural": "Голови",
+  "loot_category.apothic_compats.necklace": "Намисто",
+  "loot_category.apothic_compats.necklace.plural": "Намиста",
+  "loot_category.apothic_compats.hands": "Рука",
+  "loot_category.apothic_compats.hands.plural": "Руки",
+  "loot_category.apothic_compats.bracelet": "Браслет",
+  "loot_category.apothic_compats.bracelet.plural": "Браслети",
+  "loot_category.apothic_compats.ring": "Перстень",
+  "loot_category.apothic_compats.ring.plural": "Персні",
+  "loot_category.apothic_compats.body": "Тіло",
+  "loot_category.apothic_compats.body.plural": "ТІла",
+  "loot_category.apothic_compats.back": "Спина",
+  "loot_category.apothic_compats.back.plural": "Спини",
+  "loot_category.apothic_compats.belt": "Пояс",
+  "loot_category.apothic_compats.belt.plural": "Пояси",
+  "loot_category.apothic_compats.feet": "Нога",
+  "loot_category.apothic_compats.feet.plural": "Ноги",
+  "loot_category.apothic_compats.charm": "Оберіг",
+  "loot_category.apothic_compats.charm.plural": "Обереги",
+  "loot_category.apothic_compats.curio": "Аксесуар",
+  "loot_category.apothic_compats.curio.plural": "Аксесуари",
+  "loot_category.apothic_compats.an_focus": "Фокус",
+  "loot_category.apothic_compats.an_focus.plural": "Фокуси",
+  "loot_category.apothic_compats.brooch": "Брошка",
+  "loot_category.apothic_compats.brooch.plural": "Брошки",
+  "loot_category.apothic_compats.rune": "Руна",
+  "loot_category.apothic_compats.rune.plural": "Руни",
+
+
+  "affix_header": "АФІКСИ",
+
+  "affix.apothic_compats:melee/bloodied": "Кривавий",
+  "affix.apothic_compats:melee/bloodied.suffix": "плоті",
+  "affix.apothic_compats:melee/bloodied.desc": "Ви завдаєте до %s більше шкоди, що менше у вас здоров'я.",
+
+  "affix.apothic_compats:melee/ancient/bloodied": "Кривавий",
+  "affix.apothic_compats:melee/ancient/bloodied.suffix": "плоті",
+  "affix.apothic_compats:melee/ancient/bloodied.desc": "Ви завдаєте до %s більше шкоди, що менше у вас здоров'я.",
+
+  "affix.apothic_compats:armor/attribute/ward_capacity": "Вартовий",
+  "affix.apothic_compats:armor/attribute/ancient/ward_capacity": "Вартовий",
+  "affix.apothic_compats:armor/attribute/ward_capacity.suffix": "плямованости",
+  "affix.apothic_compats:armor/attribute/ancient/ward_capacity.suffix": "плямованости",
+
+  "affix.apothic_compats:armor/attribute/ward_integrity": "Цілісний",
+  "affix.apothic_compats:armor/attribute/ancient/ward_integrity": "Цілісний",
+  "affix.apothic_compats:armor/attribute/ward_integrity.suffix": "душ",
+  "affix.apothic_compats:armor/attribute/ancient/ward_integrity.suffix": "душ",
+
+  "affix.apothic_compats:armor/attribute/abjured": "Відречений",
+  "affix.apothic_compats:armor/attribute/ancient/abjured": "Відречений",
+  "affix.apothic_compats:armor/attribute/abjured.suffix": "доброчесті",
+  "affix.apothic_compats:armor/attribute/ancient/abjured.suffix": "доброчесті",
+
+  "affix.apothic_compats:armor/attribute/adept": "Експертний",
+  "affix.apothic_compats:armor/attribute/ancient/adept": "Експертний",
+  "affix.apothic_compats:armor/attribute/adept.suffix": "вправности",
+  "affix.apothic_compats:armor/attribute/ancient/adept.suffix": "вправности",
+
+  "affix.apothic_compats:armor/attribute/scythe_proficiency": "Жнивний",
+  "affix.apothic_compats:armor/attribute/ancient/scythe_proficiency": "Жнивний",
+  "affix.apothic_compats:armor/attribute/scythe_proficiency.suffix": "духів",
+  "affix.apothic_compats:armor/attribute/ancient/scythe_proficiency.suffix": "духів",
+
+  "affix.apothic_compats:armor/attribute/malevolent": "Злостивий",
+  "affix.apothic_compats:armor/attribute/ancient/malevolent": "Злостивий",
+  "affix.apothic_compats:armor/attribute/malevolent.suffix": "підлого відрахування",
+  "affix.apothic_compats:armor/attribute/ancient/malevolent.suffix": "підлого відрахування",
+
+  "affix.apothic_compats:armor/mob_effect/inebriation": "Сп'янілий",
+  "affix.apothic_compats:armor/mob_effect/ancient/inebriation": "Сп'янілий",
+  "affix.apothic_compats:armor/mob_effect/inebriation.suffix": "тремтіння",
+  "affix.apothic_compats:armor/mob_effect/ancient/inebriation.suffix": "тремтіння",
+
+  "affix.apothic_compats:armor/attribute/mana": "Манаторкнутий",
+  "affix.apothic_compats:armor/attribute/ancient/mana": "Манаторкнутий",
+  "affix.apothic_compats:armor/attribute/mana.suffix": "чаклунства",
+  "affix.apothic_compats:armor/attribute/ancient/mana.suffix": "чаклунства",
+
+  "affix.apothic_compats:melee/mob_effect/freezing": "Морозливий",
+  "affix.apothic_compats:melee/mob_effect/ancient/freezing": "Морозливий",
+  "affix.apothic_compats:melee/mob_effect/freezing.suffix": "льоду",
+  "affix.apothic_compats:melee/mob_effect/ancient/freezing.suffix": "льоду",
+
+  "affix.apothic_compats:melee/mob_effect/blasting": "Підірваний",
+  "affix.apothic_compats:melee/mob_effect/ancient/blasting": "Підірваний",
+  "affix.apothic_compats:melee/mob_effect/blasting.suffix": "вибухів",
+  "affix.apothic_compats:melee/mob_effect/ancient/blasting.suffix": "вибухів",
+
+  "affix.apothic_compats:melee/mob_effect/shocking": "Шоковий",
+  "affix.apothic_compats:melee/mob_effect/ancient/shocking": "Шоковий",
+  "affix.apothic_compats:melee/mob_effect/shocking.suffix": "електроенергії",
+  "affix.apothic_compats:melee/mob_effect/ancient/shocking.suffix": "електроенергії",
+
+  "affix.apothic_compats:melee/mob_effect/snaring": "Пастковий",
+  "affix.apothic_compats:melee/mob_effect/ancient/snaring": "Пастковий",
+  "affix.apothic_compats:melee/mob_effect/snaring.suffix": "змії",
+  "affix.apothic_compats:melee/mob_effect/ancient/snaring.suffix": "змії",
+
+  "affix.apothic_compats:melee/mob_effect/mana_regen": "Манавідновлювальний",
+  "affix.apothic_compats:melee/mob_effect/ancient/mana_regen": "Манавідновлювальний",
+  "affix.apothic_compats:melee/mob_effect/mana_regen.suffix": "архімага",
+  "affix.apothic_compats:melee/mob_effect/ancient/mana_regen.suffix": "архімага",
+
+  "affix.apothic_compats:breaker/mob_effect/sculky": "Скалкований",
+  "affix.apothic_compats:breaker/mob_effect/ancient/sculky": "Скалкований",
+  "affix.apothic_compats:breaker/mob_effect/sculky.suffix": "інфекції",
+  "affix.apothic_compats:breaker/mob_effect/ancient/sculky.suffix": "інфекції",
+
+  "affix.apothic_compats:melee/mob_effect/crystallized": "Кристалізований",
+  "affix.apothic_compats:melee/mob_effect/ancient/crystallized": "Кристалізований",
+  "affix.apothic_compats:melee/mob_effect/crystallized.suffix": "атрефактів",
+  "affix.apothic_compats:melee/mob_effect/ancient/crystallized.suffix": "атрефактів",
+
+  "affix.apothic_compats:melee/mob_effect/paralyzed": "Паралізуючий",
+  "affix.apothic_compats:melee/mob_effect/ancient/paralyzed": "Паралізуючий",
+  "affix.apothic_compats:melee/mob_effect/paralyzed.suffix": "хвороби",
+  "affix.apothic_compats:melee/mob_effect/ancient/paralyzed.suffix": "хвороби",
+
+  "affix.apothic_compats:melee/mob_effect/hidden": "Прихований",
+  "affix.apothic_compats:melee/mob_effect/ancient/hidden": "Прихований",
+  "affix.apothic_compats:melee/mob_effect/hidden.suffix": "маскування",
+  "affix.apothic_compats:melee/mob_effect/ancient/hidden.suffix": "маскування",
+
+  "affix.apothic_compats:melee/mob_effect/hive_protected": "Захищений роєм",
+  "affix.apothic_compats:melee/mob_effect/ancient/hive_protected": "Захищений роєм",
+  "affix.apothic_compats:melee/mob_effect/hive_protected.suffix": "бджіл",
+  "affix.apothic_compats:melee/mob_effect/ancient/hive_protected.suffix": "бджіл",
+
+  "affix.apothic_compats:melee/mob_effect/beenergized": "Бджовильний",
+  "affix.apothic_compats:melee/mob_effect/ancient/beenergized": "Бджовильний",
+  "affix.apothic_compats:melee/mob_effect/beenergized.suffix": "королеви",
+  "affix.apothic_compats:melee/mob_effect/ancient/beenergized.suffix": "королеви",
+
+  "affix.apothic_compats:melee/mob_effect/frosted": "Приморожений",
+  "affix.apothic_compats:melee/mob_effect/ancient/frosted": "Приморожений",
+  "affix.apothic_compats:melee/mob_effect/frosted.suffix": "морозних велетнів",
+  "affix.apothic_compats:melee/mob_effect/ancient/frosted.suffix": "морозних велетнів",
+
+  "affix.apothic_compats:melee/mob_effect/brittle": "Крихкий",
+  "affix.apothic_compats:melee/mob_effect/ancient/brittle": "Крихкий",
+  "affix.apothic_compats:melee/mob_effect/brittle.suffix": "ламкости",
+  "affix.apothic_compats:melee/mob_effect/ancient/brittle.suffix": "ламкости",
+
+  "affix.apothic_compats:melee/mob_effect/featherweight": "Надлегкий",
+  "affix.apothic_compats:melee/mob_effect/ancient/featherweight": "Надлегкий",
+  "affix.apothic_compats:melee/mob_effect/featherweight.suffix": "птахів",
+  "affix.apothic_compats:melee/mob_effect/ancient/featherweight.suffix": "птахів",
+
+  "affix.apothic_compats:melee/mob_effect/virulence": "Вірулентний",
+  "affix.apothic_compats:melee/mob_effect/ancient/virulence": "Вірулентний",
+  "affix.apothic_compats:melee/mob_effect/virulence.suffix": "шкоди",
+  "affix.apothic_compats:melee/mob_effect/ancient/virulence.suffix": "шкоди",
+
+  "affix.apothic_compats:melee/mob_effect/anti_virulence": "Антивірулентний",
+  "affix.apothic_compats:melee/mob_effect/ancient/anti_virulence": "Антивірулентний",
+  "affix.apothic_compats:melee/mob_effect/anti_virulence.suffix": "агресії",
+  "affix.apothic_compats:melee/mob_effect/ancient/anti_virulence.suffix": "агресії",
+
+  "affix.apothic_compats:ranged/mob_effect/mana_regen": "Манавідновлювальний",
+  "affix.apothic_compats:ranged/mob_effect/ancient/mana_regen": "Манавідновлювальний",
+  "affix.apothic_compats:ranged/mob_effect/mana_regen.suffix": "архімага",
+  "affix.apothic_compats:ranged/mob_effect/ancient/mana_regen.suffix": "архімага",
+
+  "affix.apothic_compats:ranged/mob_effect/virulence": "Вірулентний",
+  "affix.apothic_compats:ranged/mob_effect/ancient/virulence": "Вірулентний",
+  "affix.apothic_compats:ranged/mob_effect/virulence.suffix": "шкоди",
+  "affix.apothic_compats:ranged/mob_effect/ancient/virulence.suffix": "шкоди",
+
+  "affix.apothic_compats:ranged/mob_effect/gooey": "Липкий",
+  "affix.apothic_compats:ranged/mob_effect/ancient/gooey": "Липкий",
+  "affix.apothic_compats:ranged/mob_effect/gooey.suffix": "липкости",
+  "affix.apothic_compats:ranged/mob_effect/ancient/gooey.suffix": "липкости",
+
+
+
+  "curios_header": "АКСЕСУАР",
+
+  "affix.apothic_compats:curios/attribute/mana": "Манаторкнутий",
+  "affix.apothic_compats:curios/attribute/mana.suffix": "чаклунства",
+  "affix.apothic_compats:curios/attribute/ancient/mana": "Манаторкнутий",
+  "affix.apothic_compats:curios/attribute/ancient/mana.suffix": "чаклунства",
+
+  "affix.apothic_compats:curios/attribute/spell_damaged": "Чарошкідливий",
+  "affix.apothic_compats:curios/attribute/spell_damaged.suffix": "чарівництва",
+  "affix.apothic_compats:curios/attribute/ancient/spell_damaged": "Чарошкідливий",
+  "affix.apothic_compats:curios/attribute/ancient/spell_damaged.suffix": "чарівництва",
+
+  "affix.apothic_compats:curios/attribute/regenerative": "Регенеративний",
+  "affix.apothic_compats:curios/attribute/regenerative.suffix": "королеви сердець",
+  "affix.apothic_compats:curios/attribute/ancient/regenerative": "Регенеративний",
+  "affix.apothic_compats:curios/attribute/ancient/regenerative.suffix": "королеви сердець",
+
+  "affix.apothic_compats:curios/attribute/abjured": "Відречений",
+  "affix.apothic_compats:curios/attribute/abjured.suffix": "доброчесті",
+  "affix.apothic_compats:curios/attribute/ancient/abjured": "Відречений",
+  "affix.apothic_compats:curios/attribute/ancient/abjured.suffix": "доброчесті",
+
+  "affix.apothic_compats:curios/attribute/vandalous": "Вандальний",
+  "affix.apothic_compats:curios/attribute/vandalous.suffix": "лукавости",
+  "affix.apothic_compats:curios/attribute/ancient/vandalous": "Вандальний",
+  "affix.apothic_compats:curios/attribute/ancient/vandalous.suffix": "лукавости",
+
+  "affix.apothic_compats:curios/attribute/mystic": "Містичний",
+  "affix.apothic_compats:curios/attribute/mystic.suffix": "тауматургії",
+  "affix.apothic_compats:curios/attribute/ancient/mystic": "Містичний",
+  "affix.apothic_compats:curios/attribute/ancient/mystic.suffix": "тауматургії",
+
+  "affix.apothic_compats:curios/attribute/adept": "Експертний",
+  "affix.apothic_compats:curios/attribute/adept.suffix": "вправности",
+  "affix.apothic_compats:curios/attribute/ancient/adept": "Експертний",
+  "affix.apothic_compats:curios/attribute/ancient/adept.suffix": "вправности",
+
+  "affix.apothic_compats:curios/attribute/scythe_proficiency": "Жнивний",
+  "affix.apothic_compats:curios/attribute/scythe_proficiency.suffix": "духів",
+  "affix.apothic_compats:curios/attribute/ancient/scythe_proficiency": "Жнивний",
+  "affix.apothic_compats:curios/attribute/ancient/scythe_proficiency.suffix": "духів",
+
+  "affix.apothic_compats:curios/attribute/lucky": "Удачливий",
+  "affix.apothic_compats:curios/attribute/lucky.suffix": "нагідности",
+  "affix.apothic_compats:curios/attribute/ancient/lucky": "Удачливий",
+  "affix.apothic_compats:curios/attribute/ancient/lucky.suffix": "нагідности",
+
+  "affix.apothic_compats:curios/attribute/windswept": "Вітряний",
+  "affix.apothic_compats:curios/attribute/windswept.suffix": "течії вітрів",
+  "affix.apothic_compats:curios/attribute/ancient/windswept": "Вітряний",
+  "affix.apothic_compats:curios/attribute/ancient/windswept.suffix": "течії вітрів",
+
+  "affix.apothic_compats:curios/attribute/aquatic": "Морський",
+  "affix.apothic_compats:curios/attribute/aquatic.suffix": "океану",
+  "affix.apothic_compats:curios/attribute/ancient/aquatic": "Морський",
+  "affix.apothic_compats:curios/attribute/ancient/aquatic.suffix": "океану",
+
+  "affix.apothic_compats:curios/attribute/blessed": "Благословенний",
+  "affix.apothic_compats:curios/attribute/blessed.suffix": "життя",
+  "affix.apothic_compats:curios/attribute/ancient/blessed": "Благословенний",
+  "affix.apothic_compats:curios/attribute/ancient/blessed.suffix": "життя",
+
+  "affix.apothic_compats:curios/attribute/gravitational": "Гравітаційний",
+  "affix.apothic_compats:curios/attribute/gravitational.suffix": "гравітації",
+  "affix.apothic_compats:curios/attribute/ancient/gravitational": "Гравітаційний",
+  "affix.apothic_compats:curios/attribute/ancient/gravitational.suffix": "гравітації",
+
+  "affix.apothic_compats:curios/attribute/ironforged": "Кований залізом",
+  "affix.apothic_compats:curios/attribute/ironforged.suffix": "із заліза",
+  "affix.apothic_compats:curios/attribute/ancient/ironforged": "Кований залізом",
+  "affix.apothic_compats:curios/attribute/ancient/ironforged.suffix": "із заліза",
+
+  "affix.apothic_compats:curios/attribute/spiritual": "Духовний",
+  "affix.apothic_compats:curios/attribute/spiritual.suffix": "шамана",
+  "affix.apothic_compats:curios/attribute/ancient/spiritual": "Духовний",
+  "affix.apothic_compats:curios/attribute/ancient/spiritual.suffix": "шамана",
+
+  "affix.apothic_compats:curios/attribute/stalwart": "Непохитний",
+  "affix.apothic_compats:curios/attribute/stalwart.suffix": "упертості",
+  "affix.apothic_compats:curios/attribute/ancient/stalwart": "Непохитний",
+  "affix.apothic_compats:curios/attribute/ancient/stalwart.suffix": "упертості",
+
+  "affix.apothic_compats:curios/attribute/fireproof": "Вогнетривкий",
+  "affix.apothic_compats:curios/attribute/fireproof.suffix": "вогнестійкости",
+  "affix.apothic_compats:curios/attribute/ancient/fireproof": "Вогнетривкий",
+  "affix.apothic_compats:curios/attribute/ancient/fireproof.suffix": "вогнестійкости",
+
+  "affix.apothic_compats:curios/attribute/oxygenated": "Оксигенований",
+  "affix.apothic_compats:curios/attribute/oxygenated.suffix": "пірнання",
+  "affix.apothic_compats:curios/attribute/ancient/oxygenated": "Оксигенований",
+  "affix.apothic_compats:curios/attribute/ancient/oxygenated.suffix": "пірнання",
+
+  "affix.apothic_compats:curios/attribute/experienced": "Досвідчений",
+  "affix.apothic_compats:curios/attribute/experienced.suffix": "вченого",
+  "affix.apothic_compats:curios/attribute/ancient/experienced": "Досвідчений",
+  "affix.apothic_compats:curios/attribute/ancient/experienced.suffix": "вченого",
+
+  "affix.apothic_compats:curios/attribute/submerged": "Занурений",
+  "affix.apothic_compats:curios/attribute/submerged.suffix": "водонародженого шахтаря",
+  "affix.apothic_compats:curios/attribute/ancient/submerged": "Занурений",
+  "affix.apothic_compats:curios/attribute/ancient/submerged.suffix": "водонародженого шахтаря",
+
+  "affix.apothic_compats:curios/attribute/adamantine": "Адамантовий",
+  "affix.apothic_compats:curios/attribute/adamantine.suffix": "адаманту",
+  "affix.apothic_compats:curios/attribute/ancient/adamantine": "Адамантовий",
+  "affix.apothic_compats:curios/attribute/ancient/adamantine.suffix": "адаманту",
+
+  "affix.apothic_compats:curios/attribute/vampiric": "Вампірський",
+  "affix.apothic_compats:curios/attribute/vampiric.suffix": "кровопускання",
+  "affix.apothic_compats:curios/attribute/ancient/vampiric": "Вампірський",
+  "affix.apothic_compats:curios/attribute/ancient/vampiric.suffix": "кровопускання",
+
+  "affix.apothic_compats:curios/attribute/murderous": "Вбивчий",
+  "affix.apothic_compats:curios/attribute/murderous.suffix": "мінотавра",
+  "affix.apothic_compats:curios/attribute/ancient/murderous": "Вбивчий",
+  "affix.apothic_compats:curios/attribute/ancient/murderous.suffix": "мінотавра",
+
+  "affix.apothic_compats:curios/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:curios/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:curios/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:curios/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:curios/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:curios/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:curios/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:curios/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:curios/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:curios/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:curios/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:curios/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:curios/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:curios/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:curios/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:curios/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:curios/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:curios/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:curios/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:curios/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:curios/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:curios/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:curios/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:curios/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:curios/attribute/graceful": "Витончений",
+  "affix.apothic_compats:curios/attribute/graceful.suffix": "дуелянта",
+  "affix.apothic_compats:curios/attribute/ancient/graceful": "Витончений",
+  "affix.apothic_compats:curios/attribute/ancient/graceful.suffix": "дуелянта",
+
+  "affix.apothic_compats:curios/attribute/berserking": "Берсеркський",
+  "affix.apothic_compats:curios/attribute/berserking.suffix": "берсерка",
+  "affix.apothic_compats:curios/attribute/ancient/berserking": "Берсеркський",
+  "affix.apothic_compats:curios/attribute/ancient/berserking.suffix": "берсерка",
+
+  "affix.apothic_compats:curios/attribute/destructive": "Руйнівний",
+  "affix.apothic_compats:curios/attribute/destructive.suffix": "розкопування",
+  "affix.apothic_compats:curios/attribute/ancient/destructive": "Руйнівний",
+  "affix.apothic_compats:curios/attribute/ancient/destructive.suffix": "розкопування",
+
+
+  "dart_shooter_header": "ДРОТИКОСТРІЛ",
+
+  "affix.apothic_compats:dart_shooter/magical": "Магічний",
+  "affix.apothic_compats:dart_shooter/magical.suffix": "містики",
+  "affix.apothic_compats:dart_shooter/magical.desc": "Ваші дротики завдають магічної шкоди.",
+
+  "affix.apothic_compats:dart_shooter/ancient/magical": "Магічний",
+  "affix.apothic_compats:dart_shooter/ancient/magical.suffix": "містики",
+  "affix.apothic_compats:dart_shooter/ancient/magical.desc": "Ваші дротики завдають магічної шкоди.",
+
+  "affix.apothic_compats:dart_shooter/attribute/elven": "Ельфійський",
+  "affix.apothic_compats:dart_shooter/attribute/elven.suffix": "Першого лучника",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/elven": "Ельфійський",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/elven.suffix": "Першого лучника",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/blighted": "Згублений",
+  "affix.apothic_compats:dart_shooter/mob_effect/blighted.suffix": "згублених земель",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/blighted": "Згублений",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/blighted.suffix": "згублених земель",
+
+  "affix.apothic_compats:dart_shooter/attribute/streamlined": "Оптимізований",
+  "affix.apothic_compats:dart_shooter/attribute/streamlined.suffix": "снайпера",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/streamlined": "Оптимізований",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/streamlined.suffix": "снайпера",
+
+  "affix.apothic_compats:dart_shooter/attribute/windswept": "Вітряний",
+  "affix.apothic_compats:dart_shooter/attribute/windswept.suffix": "течії вітрів",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/windswept": "Вітряний",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/windswept.suffix": "течії вітрів",
+
+  "affix.apothic_compats:dart_shooter/attribute/agile": "Гнучкий",
+  "affix.apothic_compats:dart_shooter/attribute/agile.suffix": "вправності",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/agile": "Гнучкий",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/agile.suffix": "вправності",
+
+  "affix.apothic_compats:dart_shooter/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:dart_shooter/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:dart_shooter/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:dart_shooter/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:dart_shooter/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:dart_shooter/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:dart_shooter/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:dart_shooter/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:dart_shooter/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:dart_shooter/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:dart_shooter/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:dart_shooter/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:dart_shooter/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/ensnaring": "Хижий",
+  "affix.apothic_compats:dart_shooter/mob_effect/ensnaring.suffix": "засідки",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/ensnaring": "Хижий",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/ensnaring.suffix": "засідки",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/fleeting": "Перелітний",
+  "affix.apothic_compats:dart_shooter/mob_effect/fleeting.suffix": "рейнджера",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/fleeting": "Перелітний",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/fleeting.suffix": "рейнджера",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/shulkers": "Шалкеровий",
+  "affix.apothic_compats:dart_shooter/mob_effect/shulkers.suffix": "левітації",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/shulkers": "Шалкеровий",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/shulkers.suffix": "левітації",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:dart_shooter/mob_effect/ivy_laced.suffix": "природних токсинів",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/ivy_laced.suffix": "природних токсинів",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/acidic": "Кислотний",
+  "affix.apothic_compats:dart_shooter/mob_effect/acidic.suffix": "корозії",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/acidic": "Кислотний",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/acidic.suffix": "корозії",
+
+  "affix.apothic_compats:dart_shooter/mob_effect/grievous": "Скорботний",
+  "affix.apothic_compats:dart_shooter/mob_effect/grievous.suffix": "поранення",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/grievous": "Скорботний",
+  "affix.apothic_compats:dart_shooter/mob_effect/ancient/grievous.suffix": "поранення",
+
+  "affix.apothic_compats:dart_shooter/enchantment/prosperous": "Процвітаючий",
+  "affix.apothic_compats:dart_shooter/enchantment/prosperous.suffix": "шукача скарбів",
+  "affix.apothic_compats:dart_shooter/enchantment/ancient/prosperous": "Процвітаючий",
+  "affix.apothic_compats:dart_shooter/enchantment/ancient/prosperous.suffix": "шукача скарбів",
+
+
+  "potato_cannon_header": "КАРТОПЛЯНА ГАРМАТА",
+
+  "affix.apothic_compats:potato_cannon/magical": "Магічний",
+  "affix.apothic_compats:potato_cannon/magical.suffix": "містики",
+  "affix.apothic_compats:potato_cannon/magical.desc": "Ваші дротики завдають магічної шкоди.",
+  "affix.apothic_compats:potato_cannon/ancient/magical": "Магічний",
+  "affix.apothic_compats:potato_cannon/ancient/magical.suffix": "містики",
+  "affix.apothic_compats:potato_cannon/ancient/magical.desc": "Ваші дротики завдають магічної шкоди.",
+
+  "affix.apothic_compats:potato_cannon/attribute/elven": "Ельфійський",
+  "affix.apothic_compats:potato_cannon/attribute/elven.suffix": "Першого лучника",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/elven": "Ельфійський",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/elven.suffix": "Першого лучника",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/blighted": "Згублений",
+  "affix.apothic_compats:potato_cannon/mob_effect/blighted.suffix": "згублених земель",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/blighted": "Згублений",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/blighted.suffix": "згублених земель",
+
+  "affix.apothic_compats:potato_cannon/attribute/streamlined": "Оптимізований",
+  "affix.apothic_compats:potato_cannon/attribute/streamlined.suffix": "снайпера",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/streamlined": "Оптимізований",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/streamlined.suffix": "снайпера",
+
+  "affix.apothic_compats:potato_cannon/attribute/windswept": "Вітряний",
+  "affix.apothic_compats:potato_cannon/attribute/windswept.suffix": "течії вітрів",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/windswept": "Вітряний",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/windswept.suffix": "течії вітрів",
+
+  "affix.apothic_compats:potato_cannon/attribute/agile": "Гнучкий",
+  "affix.apothic_compats:potato_cannon/attribute/agile.suffix": "вправності",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/agile": "Гнучкий",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/agile.suffix": "вправності",
+
+  "affix.apothic_compats:potato_cannon/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:potato_cannon/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:potato_cannon/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:potato_cannon/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:potato_cannon/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:potato_cannon/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:potato_cannon/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:potato_cannon/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:potato_cannon/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:potato_cannon/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:potato_cannon/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:potato_cannon/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:potato_cannon/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/ensnaring": "Хижий",
+  "affix.apothic_compats:potato_cannon/mob_effect/ensnaring.suffix": "засідки",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/ensnaring": "Хижий",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/ensnaring.suffix": "засідки",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/fleeting": "Перелітний",
+  "affix.apothic_compats:potato_cannon/mob_effect/fleeting.suffix": "рейнджера",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/fleeting": "Перелітний",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/fleeting.suffix": "рейнджера",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/shulkers": "Шалкеровий",
+  "affix.apothic_compats:potato_cannon/mob_effect/shulkers.suffix": "левітації",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/shulkers": "Шалкеровий",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/shulkers.suffix": "левітації",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:potato_cannon/mob_effect/ivy_laced.suffix": "природних токсинів",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/ivy_laced.suffix": "природних токсинів",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/acidic": "Кислотний",
+  "affix.apothic_compats:potato_cannon/mob_effect/acidic.suffix": "корозії",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/acidic": "Кислотний",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/acidic.suffix": "корозії",
+
+  "affix.apothic_compats:potato_cannon/mob_effect/grievous": "Скорботний",
+  "affix.apothic_compats:potato_cannon/mob_effect/grievous.suffix": "поранення",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/grievous": "Скорботний",
+  "affix.apothic_compats:potato_cannon/mob_effect/ancient/grievous.suffix": "поранення",
+
+  "affix.apothic_compats:potato_cannon/enchantment/prosperous": "Процвітаючий",
+  "affix.apothic_compats:potato_cannon/enchantment/prosperous.suffix": "шукача скарбів",
+  "affix.apothic_compats:potato_cannon/enchantment/ancient/reclaimed": "Відновлений",
+  "affix.apothic_compats:potato_cannon/enchantment/ancient/reclaimed.suffix": "відновлювача",
+
+
+  "staff_header_ranged": "ДАЛЕКОБІЙНИЙ ПОСОХ",
+
+  "affix.apothic_compats:staff/ranged/attribute/windswept": "Вітряний",
+  "affix.apothic_compats:staff/ranged/attribute/windswept.suffix": "течії вітрів",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/windswept": "Вітряний",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/windswept.suffix": "течії вітрів",
+
+  "affix.apothic_compats:staff/ranged/attribute/agile": "Гнучкий",
+  "affix.apothic_compats:staff/ranged/attribute/agile.suffix": "вправності",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/agile": "Гнучкий",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/agile.suffix": "вправності",
+
+  "affix.apothic_compats:staff/ranged/attribute/capacious": "Просторий",
+  "affix.apothic_compats:staff/ranged/attribute/capacious.suffix": "просторости",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/capacious": "Просторий",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/capacious.suffix": "просторости",
+
+  "affix.apothic_compats:staff/ranged/attribute/ample": "Місткий",
+  "affix.apothic_compats:staff/ranged/attribute/ample.suffix": "місткости",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/ample": "Місткий",
+  "affix.apothic_compats:staff/ranged/attribute/ancient/ample.suffix": "місткости",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/ensnaring": "Хижий",
+  "affix.apothic_compats:staff/ranged/mob_effect/ensnaring.suffix": "засідки",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/ensnaring": "Хижий",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/ensnaring.suffix": "засідки",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/fleeting": "Перелітний",
+  "affix.apothic_compats:staff/ranged/mob_effect/fleeting.suffix": "рейнджера",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/fleeting": "Перелітний",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/fleeting.suffix": "рейнджера",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/shulkers": "Шалкеровий",
+  "affix.apothic_compats:staff/ranged/mob_effect/shulkers.suffix": "левітації",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/shulkers": "Шалкеровий",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/shulkers.suffix": "левітації",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:staff/ranged/mob_effect/ivy_laced.suffix": "природних токсинів",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/ivy_laced.suffix": "природних токсинів",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/acidic": "Кислотний",
+  "affix.apothic_compats:staff/ranged/mob_effect/acidic.suffix": "корозії",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/acidic": "Кислотний",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/acidic.suffix": "корозії",
+
+  "affix.apothic_compats:staff/ranged/mob_effect/grievous": "Скорботний",
+  "affix.apothic_compats:staff/ranged/mob_effect/grievous.suffix": "поранення",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/grievous": "Скорботний",
+  "affix.apothic_compats:staff/ranged/mob_effect/ancient/grievous.suffix": "поранення",
+
+  "affix.apothic_compats:staff/ranged/enchantment/prosperous": "Процвітаючий",
+  "affix.apothic_compats:staff/ranged/enchantment/prosperous.suffix": "шукача скарбів",
+  "affix.apothic_compats:staff/ranged/enchantment/ancient/prosperous": "Процвітаючий",
+  "affix.apothic_compats:staff/ranged/enchantment/ancient/prosperous.suffix": "шукача скарбів",
+
+
+
+  "affix.apothic_compats:staff/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:staff/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:staff/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:staff/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:staff/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:staff/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:staff/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:staff/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:staff/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:staff/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:staff/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:staff/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:staff/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:staff/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:staff/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:staff/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:staff/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:staff/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:staff/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:staff/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:staff/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:staff/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:staff/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:staff/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:staff/cleaving": "Розколюючий",
+  "affix.apothic_compats:staff/cleaving.suffix": "м'ясника",
+  "affix.apothic_compats:staff/cleaving.desc": "Атаки мають %s%% шанс додатково вразити до %s ворогів поблизу.",
+
+  "affix.apothic_compats:staff/festive": "Святковий",
+  "affix.apothic_compats:staff/festive.suffix": "святкування",
+  "affix.apothic_compats:staff/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+
+  "affix.apothic_compats:staff/executing": "Вирочний",
+  "affix.apothic_compats:staff/executing.suffix": "ката",
+  "affix.apothic_compats:staff/executing.desc": "Вороги з максимальним здоров'ям нижче %s%% будуть страчені.",
+
+  "affix.apothic_compats:staff/thunderstruck": "Громовражений",
+  "affix.apothic_compats:staff/thunderstruck.suffix": "штрому",
+  "affix.apothic_compats:staff/thunderstruck.desc": "Ваші атаки завдають %s шкоди ворогам поблизу.",
+
+  "affix.apothic_compats:staff/ancient/cleaving": "Розколюючий",
+  "affix.apothic_compats:staff/ancient/cleaving.suffix": "м'ясника",
+  "affix.apothic_compats:staff/ancient/cleaving.desc": "Атаки мають %s%% шанс додатково вразити до %s ворогів поблизу.",
+
+  "affix.apothic_compats:staff/ancient/festive": "Святковий",
+  "affix.apothic_compats:staff/ancient/festive.suffix": "святкування",
+  "affix.apothic_compats:staff/ancient/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+
+  "affix.apothic_compats:staff/ancient/executing": "Вирочний",
+  "affix.apothic_compats:staff/ancient/executing.suffix": "ката",
+  "affix.apothic_compats:staff/ancient/executing.desc": "Вороги з максимальним здоров'ям нижче %s%% будуть страчені.",
+
+  "affix.apothic_compats:staff/ancient/thunderstruck": "Громовражений",
+  "affix.apothic_compats:staff/ancient/thunderstruck.suffix": "штрому",
+  "affix.apothic_compats:staff/ancient/thunderstruck.desc": "Ваші атаки завдають %s шкоди ворогам поблизу.",
+
+
+  "staff_header_melee": "БІЙКА СЕРЕД ПЕРСОНАЛУ",
+
+  "affix.apothic_compats:staff/melee/attribute/vandalous": "Вандальний",
+  "affix.apothic_compats:staff/melee/attribute/ancient/vandalous": "Вандальний",
+  "affix.apothic_compats:staff/melee/attribute/vandalous.suffix": "лукавости",
+  "affix.apothic_compats:staff/melee/attribute/ancient/vandalous.suffix": "лукавости",
+
+  "affix.apothic_compats:staff/melee/attribute/mystic": "Містичний",
+  "affix.apothic_compats:staff/melee/attribute/ancient/mystic": "Містичний",
+  "affix.apothic_compats:staff/melee/attribute/mystic.suffix": "тауматургії",
+  "affix.apothic_compats:staff/melee/attribute/ancient/mystic.suffix": "тауматургії",
+
+  "affix.apothic_compats:staff/melee/attribute/violent": "Жорстокий",
+  "affix.apothic_compats:staff/melee/attribute/violent.suffix": "винищення",
+  "affix.apothic_compats:staff/melee/attribute/ancient/violent": "Жорстокий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/violent.suffix": "винищення",
+
+  "affix.apothic_compats:staff/melee/attribute/wizarding": "Чарівництво",
+  "affix.apothic_compats:staff/melee/attribute/wizarding.suffix": "мага",
+  "affix.apothic_compats:staff/melee/attribute/ancient/wizarding": "Чарівництво",
+  "affix.apothic_compats:staff/melee/attribute/ancient/wizarding.suffix": "мага",
+
+  "affix.apothic_compats:staff/melee/attribute/magekilling": "Маговбивчий",
+  "affix.apothic_compats:staff/melee/attribute/magekilling.suffix": "чаромеча",
+  "affix.apothic_compats:staff/melee/attribute/ancient/magekilling": "Маговбивчий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/magekilling.suffix": "чаромеча",
+
+  "affix.apothic_compats:staff/melee/attribute/graceful": "Витончений",
+  "affix.apothic_compats:staff/melee/attribute/graceful.suffix": "дуелянта",
+  "affix.apothic_compats:staff/melee/attribute/ancient/graceful": "Витончений",
+  "affix.apothic_compats:staff/melee/attribute/ancient/graceful.suffix": "дуелянта",
+
+  "affix.apothic_compats:staff/melee/attribute/forceful": "Потужний",
+  "affix.apothic_compats:staff/melee/attribute/forceful.suffix": "бика",
+  "affix.apothic_compats:staff/melee/attribute/ancient/forceful": "Потужний",
+  "affix.apothic_compats:staff/melee/attribute/ancient/forceful.suffix": "бика",
+
+  "affix.apothic_compats:staff/melee/attribute/elongated": "Подовжений",
+  "affix.apothic_compats:staff/melee/attribute/elongated.suffix": "далеких битв",
+  "affix.apothic_compats:staff/melee/attribute/ancient/elongated": "Подовжений",
+  "affix.apothic_compats:staff/melee/attribute/ancient/elongated.suffix": "далеких битв",
+
+  "affix.apothic_compats:staff/melee/attribute/glacial": "Льодовиковий",
+  "affix.apothic_compats:staff/melee/attribute/glacial.suffix": "морозних земель",
+  "affix.apothic_compats:staff/melee/attribute/ancient/glacial": "Льодовиковий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/glacial.suffix": "морозних земель",
+
+  "affix.apothic_compats:staff/melee/attribute/infernal": "Інфернальний",
+  "affix.apothic_compats:staff/melee/attribute/infernal.suffix": "Сонця",
+  "affix.apothic_compats:staff/melee/attribute/ancient/infernal": "Інфернальний",
+  "affix.apothic_compats:staff/melee/attribute/ancient/infernal.suffix": "Сонця",
+
+  "affix.apothic_compats:staff/melee/attribute/vampiric": "Вампірський",
+  "affix.apothic_compats:staff/melee/attribute/vampiric.suffix": "кровопускання",
+  "affix.apothic_compats:staff/melee/attribute/ancient/vampiric": "Вампірський",
+  "affix.apothic_compats:staff/melee/attribute/ancient/vampiric.suffix": "кровопускання",
+
+  "affix.apothic_compats:staff/melee/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:staff/melee/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:staff/melee/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:staff/melee/attribute/giant_slaying": "Гігантовбивчий",
+  "affix.apothic_compats:staff/melee/attribute/giant_slaying.suffix": "колосальних ударів",
+  "affix.apothic_compats:staff/melee/attribute/ancient/giant_slaying": "Гігантовбивчий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/giant_slaying.suffix": "колосальних ударів",
+
+  "affix.apothic_compats:staff/melee/attribute/berserking": "Берсеркський",
+  "affix.apothic_compats:staff/melee/attribute/berserking.suffix": "берсерка",
+  "affix.apothic_compats:staff/melee/attribute/ancient/berserking": "Берсеркський",
+  "affix.apothic_compats:staff/melee/attribute/ancient/berserking.suffix": "берсерка",
+
+  "affix.apothic_compats:staff/melee/attribute/annihilating": "Анігіляційний",
+  "affix.apothic_compats:staff/melee/attribute/annihilating.suffix": "титана",
+  "affix.apothic_compats:staff/melee/attribute/ancient/annihilating": "Анігіляційний",
+  "affix.apothic_compats:staff/melee/attribute/ancient/annihilating.suffix": "титана",
+
+  "affix.apothic_compats:staff/melee/attribute/decimating": "Спустошливий",
+  "affix.apothic_compats:staff/melee/attribute/decimating.suffix": "бога-короля",
+  "affix.apothic_compats:staff/melee/attribute/ancient/decimating": "Спустошливий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/decimating.suffix": "бога-короля",
+
+  "affix.apothic_compats:staff/melee/attribute/murderous": "Вбивчий",
+  "affix.apothic_compats:staff/melee/attribute/murderous.suffix": "мінотавра",
+  "affix.apothic_compats:staff/melee/attribute/ancient/murderous": "Вбивчий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/murderous.suffix": "мінотавра",
+
+  "affix.apothic_compats:staff/melee/attribute/lengthy": "Довгий",
+  "affix.apothic_compats:staff/melee/attribute/lengthy.suffix": "екстремальної довжини",
+  "affix.apothic_compats:staff/melee/attribute/ancient/lengthy": "Довгий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/lengthy.suffix": "екстремальної довжини",
+
+  "affix.apothic_compats:staff/melee/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:staff/melee/attribute/nullifying.suffix": "магоруйнування",
+  "affix.apothic_compats:staff/melee/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:staff/melee/attribute/ancient/nullifying.suffix": "магоруйнування",
+
+  "affix.apothic_compats:staff/melee/attribute/spellbreaking": "Руйнуючий закляття",
+  "affix.apothic_compats:staff/melee/attribute/spellbreaking.suffix": "петрицитового ґолема",
+  "affix.apothic_compats:staff/melee/attribute/ancient/spellbreaking": "Руйнуючий закляття",
+  "affix.apothic_compats:staff/melee/attribute/ancient/spellbreaking.suffix": "петрицитового ґолема",
+
+  "affix.apothic_compats:staff/melee/mob_effect/omniscient": "Усезнаючий",
+  "affix.apothic_compats:staff/melee/mob_effect/omniscient.suffix": "великої мудрості",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/omniscient": "Усезнаючий",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/omniscient.suffix": "великої мудрості",
+
+  "affix.apothic_compats:staff/melee/mob_effect/bloodletting": "Їдкий",
+  "affix.apothic_compats:staff/melee/mob_effect/bloodletting.suffix": "вбивці",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/bloodletting": "Їдкий",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/bloodletting.suffix": "вбивці",
+
+  "affix.apothic_compats:staff/melee/mob_effect/caustic": "Їдкий",
+  "affix.apothic_compats:staff/melee/mob_effect/caustic.suffix": "їдкої реальності",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/caustic": "Їдкий",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/caustic.suffix": "їдкої реальності",
+
+  "affix.apothic_compats:staff/melee/mob_effect/sophisticated": "Освічений",
+  "affix.apothic_compats:staff/melee/mob_effect/sophisticated.suffix": "старовинної бібліотеки",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/sophisticated": "Освічений",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/sophisticated.suffix": "старовинної бібліотеки",
+
+  "affix.apothic_compats:staff/melee/mob_effect/elusive": "Невловний",
+  "affix.apothic_compats:staff/melee/mob_effect/elusive.suffix": "ухилення",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/elusive": "Невловний",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/elusive.suffix": "ухилення",
+
+  "affix.apothic_compats:staff/melee/mob_effect/weakening": "Послаблюючий",
+  "affix.apothic_compats:staff/melee/mob_effect/weakening.suffix": "слабкості",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/weakening": "Послаблюючий",
+  "affix.apothic_compats:staff/melee/mob_effect/ancient/weakening.suffix": "слабкості",
+
+
+  "scythe_header": "КОСА",
+
+  "affix.apothic_compats:scythe/melee/attribute/vandalous": "Вандальний",
+  "affix.apothic_compats:scythe/melee/attribute/ancient/vandalous": "Вандальний",
+  "affix.apothic_compats:scythe/melee/attribute/vandalous.suffix": "лукавости",
+  "affix.apothic_compats:scythe/melee/attribute/ancient/vandalous.suffix": "лукавости",
+
+  "affix.apothic_compats:scythe/melee/attribute/mystic": "Містичний",
+  "affix.apothic_compats:scythe/melee/attribute/ancient/mystic": "Містичний",
+  "affix.apothic_compats:scythe/melee/attribute/mystic.suffix": "тауматургії",
+  "affix.apothic_compats:scythe/melee/attribute/ancient/mystic.suffix": "тауматургії",
+
+  "affix.apothic_compats:scythe/attribute/violent": "Жорстокий",
+  "affix.apothic_compats:scythe/attribute/violent.suffix": "винищення",
+  "affix.apothic_compats:scythe/attribute/ancient/violent": "Жорстокий",
+  "affix.apothic_compats:scythe/attribute/ancient/violent.suffix": "винищення",
+
+  "affix.apothic_compats:scythe/attribute/graceful": "Витончений",
+  "affix.apothic_compats:scythe/attribute/graceful.suffix": "дуелянта",
+  "affix.apothic_compats:scythe/attribute/ancient/graceful": "Витончений",
+  "affix.apothic_compats:scythe/attribute/ancient/graceful.suffix": "дуелянта",
+
+  "affix.apothic_compats:scythe/attribute/forceful": "Потужний",
+  "affix.apothic_compats:scythe/attribute/forceful.suffix": "бика",
+  "affix.apothic_compats:scythe/attribute/ancient/forceful": "Потужний",
+  "affix.apothic_compats:scythe/attribute/ancient/forceful.suffix": "бика",
+
+  "affix.apothic_compats:scythe/attribute/elongated": "Подовжений",
+  "affix.apothic_compats:scythe/attribute/elongated.suffix": "далеких битв",
+  "affix.apothic_compats:scythe/attribute/ancient/elongated": "Подовжений",
+  "affix.apothic_compats:scythe/attribute/ancient/elongated.suffix": "далеких битв",
+
+  "affix.apothic_compats:scythe/attribute/glacial": "Льодовиковий",
+  "affix.apothic_compats:scythe/attribute/glacial.suffix": "морозних земель",
+  "affix.apothic_compats:scythe/attribute/ancient/glacial": "Льодовиковий",
+  "affix.apothic_compats:scythe/attribute/ancient/glacial.suffix": "морозних земель",
+
+  "affix.apothic_compats:scythe/attribute/infernal": "Інфернальний",
+  "affix.apothic_compats:scythe/attribute/infernal.suffix": "Сонця",
+  "affix.apothic_compats:scythe/attribute/ancient/infernal": "Інфернальний",
+  "affix.apothic_compats:scythe/attribute/ancient/infernal.suffix": "Сонця",
+
+  "affix.apothic_compats:scythe/attribute/vampiric": "Вампірський",
+  "affix.apothic_compats:scythe/attribute/vampiric.suffix": "кровопускання",
+  "affix.apothic_compats:scythe/attribute/ancient/vampiric": "Вампірський",
+  "affix.apothic_compats:scythe/attribute/ancient/vampiric.suffix": "кровопускання",
+
+  "affix.apothic_compats:scythe/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:scythe/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:scythe/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:scythe/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:scythe/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:scythe/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:scythe/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:scythe/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:scythe/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:scythe/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:scythe/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:scythe/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:scythe/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:scythe/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:scythe/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:scythe/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:scythe/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:scythe/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:scythe/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:scythe/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:scythe/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:scythe/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:scythe/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:scythe/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:scythe/attribute/giant_slaying": "Гігантовбивчий",
+  "affix.apothic_compats:scythe/attribute/giant_slaying.suffix": "колосальних ударів",
+  "affix.apothic_compats:scythe/attribute/ancient/giant_slaying": "Гігантовбивчий",
+  "affix.apothic_compats:scythe/attribute/ancient/giant_slaying.suffix": "колосальних ударів",
+
+  "affix.apothic_compats:scythe/attribute/berserking": "Берсеркський",
+  "affix.apothic_compats:scythe/attribute/berserking.suffix": "берсерка",
+  "affix.apothic_compats:scythe/attribute/ancient/berserking": "Берсеркський",
+  "affix.apothic_compats:scythe/attribute/ancient/berserking.suffix": "берсерка",
+
+  "affix.apothic_compats:scythe/attribute/annihilating": "Анігіляційний",
+  "affix.apothic_compats:scythe/attribute/annihilating.suffix": "титана",
+  "affix.apothic_compats:scythe/attribute/ancient/annihilating": "Анігіляційний",
+  "affix.apothic_compats:scythe/attribute/ancient/annihilating.suffix": "титана",
+
+  "affix.apothic_compats:scythe/attribute/decimating": "Спустошливий",
+  "affix.apothic_compats:scythe/attribute/decimating.suffix": "бога-короля",
+  "affix.apothic_compats:scythe/attribute/ancient/decimating": "Спустошливий",
+  "affix.apothic_compats:scythe/attribute/ancient/decimating.suffix": "бога-короля",
+
+  "affix.apothic_compats:scythe/attribute/murderous": "Вбивчий",
+  "affix.apothic_compats:scythe/attribute/murderous.suffix": "мінотавра",
+  "affix.apothic_compats:scythe/attribute/ancient/murderous": "Вбивчий",
+  "affix.apothic_compats:scythe/attribute/ancient/murderous.suffix": "мінотавра",
+
+  "affix.apothic_compats:scythe/attribute/lengthy": "Довгий",
+  "affix.apothic_compats:scythe/attribute/lengthy.suffix": "екстремальної довжини",
+  "affix.apothic_compats:scythe/attribute/ancient/lengthy": "Довгий",
+  "affix.apothic_compats:scythe/attribute/ancient/lengthy.suffix": "екстремальної довжини",
+
+  "affix.apothic_compats:scythe/attribute/spellbreaking": "Руйнуючий закляття",
+  "affix.apothic_compats:scythe/attribute/spellbreaking.suffix": "петрицитового ґолема",
+  "affix.apothic_compats:scythe/attribute/ancient/spellbreaking": "Руйнуючий закляття",
+  "affix.apothic_compats:scythe/attribute/ancient/spellbreaking.suffix": "петрицитового ґолема",
+
+  "affix.apothic_compats:scythe/mob_effect/omniscient": "Усезнаючий",
+  "affix.apothic_compats:scythe/mob_effect/omniscient.suffix": "великої мудрості",
+  "affix.apothic_compats:scythe/mob_effect/ancient/omniscient": "Усезнаючий",
+  "affix.apothic_compats:scythe/mob_effect/ancient/omniscient.suffix": "великої мудрості",
+
+  "affix.apothic_compats:scythe/mob_effect/bloodletting": "Їдкий",
+  "affix.apothic_compats:scythe/mob_effect/bloodletting.suffix": "вбивці",
+  "affix.apothic_compats:scythe/mob_effect/ancient/bloodletting": "Їдкий",
+  "affix.apothic_compats:scythe/mob_effect/ancient/bloodletting.suffix": "вбивці",
+
+  "affix.apothic_compats:scythe/mob_effect/caustic": "Їдкий",
+  "affix.apothic_compats:scythe/mob_effect/caustic.suffix": "їдкої реальності",
+  "affix.apothic_compats:scythe/mob_effect/ancient/caustic": "Їдкий",
+  "affix.apothic_compats:scythe/mob_effect/ancient/caustic.suffix": "їдкої реальності",
+
+  "affix.apothic_compats:scythe/mob_effect/sophisticated": "Освічений",
+  "affix.apothic_compats:scythe/mob_effect/sophisticated.suffix": "старовинної бібліотеки",
+  "affix.apothic_compats:scythe/mob_effect/ancient/sophisticated": "Освічений",
+  "affix.apothic_compats:scythe/mob_effect/ancient/sophisticated.suffix": "старовинної бібліотеки",
+
+  "affix.apothic_compats:scythe/mob_effect/elusive": "Невловний",
+  "affix.apothic_compats:scythe/mob_effect/elusive.suffix": "ухилення",
+  "affix.apothic_compats:scythe/mob_effect/ancient/elusive": "Невловний",
+  "affix.apothic_compats:scythe/mob_effect/ancient/elusive.suffix": "ухилення",
+
+  "affix.apothic_compats:scythe/mob_effect/weakening": "Послаблюючий",
+  "affix.apothic_compats:scythe/mob_effect/weakening.suffix": "слабкості",
+  "affix.apothic_compats:scythe/mob_effect/ancient/weakening": "Послаблюючий",
+  "affix.apothic_compats:scythe/mob_effect/ancient/weakening.suffix": "слабкості",
+
+  "affix.apothic_compats:scythe/cleaving": "Розколюючий",
+  "affix.apothic_compats:scythe/cleaving.suffix": "м'ясника",
+  "affix.apothic_compats:scythe/cleaving.desc": "Атаки мають %s%% шанс додатково вразити до %s ворогів поблизу.",
+  "affix.apothic_compats:scythe/ancient/cleaving": "Розколюючий",
+  "affix.apothic_compats:scythe/ancient/cleaving.suffix": "м'ясника",
+  "affix.apothic_compats:scythe/ancient/cleaving.desc": "Атаки мають %s%% шанс додатково вразити до %s ворогів поблизу.",
+
+  "affix.apothic_compats:scythe/festive": "Святковий",
+  "affix.apothic_compats:scythe/festive.suffix": "святкування",
+  "affix.apothic_compats:scythe/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+  "affix.apothic_compats:scythe/ancient/festive": "Святковий",
+  "affix.apothic_compats:scythe/ancient/festive.suffix": "святкування",
+  "affix.apothic_compats:scythe/ancient/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+
+  "affix.apothic_compats:scythe/executing": "Вирочний",
+  "affix.apothic_compats:scythe/executing.suffix": "ката",
+  "affix.apothic_compats:scythe/executing.desc": "Вороги з максимальним здоров'ям нижче %s%% будуть страчені.",
+  "affix.apothic_compats:scythe/ancient/executing": "Вирочний",
+  "affix.apothic_compats:scythe/ancient/executing.suffix": "ката",
+  "affix.apothic_compats:scythe/ancient/executing.desc": "Вороги з максимальним здоров'ям нижче %s%% будуть страчені.",
+
+  "affix.apothic_compats:scythe/thunderstruck": "Громовражений",
+  "affix.apothic_compats:scythe/thunderstruck.suffix": "штрому",
+  "affix.apothic_compats:scythe/thunderstruck.desc": "Ваші атаки завдають %s шкоди ворогам поблизу.",
+  "affix.apothic_compats:scythe/ancient/thunderstruck": "Громовражений",
+  "affix.apothic_compats:scythe/ancient/thunderstruck.suffix": "штрому",
+  "affix.apothic_compats:scythe/ancient/thunderstruck.desc": "Ваші атаки завдають %s шкоди ворогам поблизу.",
+
+
+  "gun_header": "ЗБРОЯ",
+
+  "apothic_compats:bullet_spread": "Розкид куль",
+  "apothic_compats:fire_rate": "Швидкість стрільби",
+  "apothic_compats:gun_damage": "Пошкодження від пострілу",
+  "apothic_compats:bullet_knockback": "Відкидання кулі",
+  "apothic_compats:reload_speed": "Швидкість перезавантаження",
+  "apothic_compats:bullet_pierce": "Пробивна здатність кулі",
+  "apothic_compats:bullet_leech": "П'явка",
+  "apothic_compats:gun_recoil": "Відбій зброї",
+
+  "affix.apothic_compats:gun/telepathic": "Телепатичний",
+  "affix.apothic_compats:gun/telepathic.suffix": "простору та часу",
+  "affix.apothic_compats:gun/telepathic.desc": "Дроп мобів телепортуватиметься до вас.",
+
+  "affix.apothic_compats:gun/ancient/telepathic": "Телепатичний",
+  "affix.apothic_compats:gun/ancient/telepathic.suffix": "простору та часу",
+  "affix.apothic_compats:gun/ancient/telepathic.desc": "Дроп мобів телепортуватиметься до вас.",
+
+  "affix.apothic_compats:gun/infinite": "Нескінченний",
+  "affix.apothic_compats:gun/infinite.suffix": "нескінченності",
+  "affix.apothic_compats:gun/infinite.desc": "Ваші кулі невичерпні",
+
+  "affix.apothic_compats:gun/ancient/infinite": "Нескінченний",
+  "affix.apothic_compats:gun/ancient/infinite.suffix": "нескінченності",
+  "affix.apothic_compats:gun/ancient/infinite.desc": "Ваші кулі невичерпні",
+
+  "affix.apothic_compats:gun/festive": "Святковий",
+  "affix.apothic_compats:gun/festive.suffix": "святкування",
+  "affix.apothic_compats:gun/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+
+  "affix.apothic_compats:gun/ancient/festive": "Святковий",
+  "affix.apothic_compats:gun/ancient/festive.suffix": "святкування",
+  "affix.apothic_compats:gun/ancient/festive.desc": "Вбиті вороги мають %s%%-шанс стати лутовою піньятою",
+
+  "affix.apothic_compats:gun/magical": "Магічний",
+  "affix.apothic_compats:gun/magical.suffix": "містики",
+  "affix.apothic_compats:gun/magical.desc": "Ваші кулі завдають магічної шкоди.",
+
+  "affix.apothic_compats:gun/ancient/magical": "Магічний",
+  "affix.apothic_compats:gun/ancient/magical.suffix": "містики",
+  "affix.apothic_compats:gun/ancient/magical.desc": "Ваші кулі завдають магічної шкоди.",
+
+  "affix.apothic_compats:gun/multishot": "Рясний",
+  "affix.apothic_compats:gun/multishot.suffix": "помножених куль",
+  "affix.apothic_compats:gun/multishot.desc": "Ваша зброя стріляє %s додатковими кулями.",
+
+  "affix.apothic_compats:gun/ancient/multishot": "Рясний",
+  "affix.apothic_compats:gun/ancient/multishot.suffix": "помножених куль",
+  "affix.apothic_compats:gun/ancient/multishot.desc": "Ваша зброя стріляє %s додатковими кулями.",
+
+  "affix.apothic_compats:gun/attribute/murderous": "Вбивчий",
+  "affix.apothic_compats:gun/attribute/murderous.suffix": "мінотавра",
+  "affix.apothic_compats:gun/attribute/ancient/murderous": "Вбивчий",
+  "affix.apothic_compats:gun/attribute/ancient/murderous.suffix": "мінотавра",
+
+  "affix.apothic_compats:gun/attribute/violent": "Жорстокий",
+  "affix.apothic_compats:gun/attribute/violent.suffix": "винищення",
+  "affix.apothic_compats:gun/attribute/ancient/violent": "Жорстокий",
+  "affix.apothic_compats:gun/attribute/ancient/violent.suffix": "винищення",
+
+  "affix.apothic_compats:gun/attribute/recoiled": "Відскочений",
+  "affix.apothic_compats:gun/attribute/recoiled.suffix": "контролю",
+  "affix.apothic_compats:gun/attribute/ancient/recoiled": "Відскочений",
+  "affix.apothic_compats:gun/attribute/ancient/recoiled.suffix": "контролю",
+
+  "affix.apothic_compats:gun/attribute/expeditious": "Оперативний",
+  "affix.apothic_compats:gun/attribute/expeditious.suffix": "швидких рук",
+  "affix.apothic_compats:gun/attribute/ancient/expeditious": "Оперативний",
+  "affix.apothic_compats:gun/attribute/ancient/expeditious.suffix": "швидких рук",
+
+  "affix.apothic_compats:gun/attribute/elven": "Ельфійський",
+  "affix.apothic_compats:gun/attribute/elven.suffix": "Першого лучника",
+  "affix.apothic_compats:gun/attribute/ancient/elven": "Ельфійський",
+  "affix.apothic_compats:gun/attribute/ancient/elven.suffix": "Першого лучника",
+
+  "affix.apothic_compats:gun/attribute/experienced": "Досвідчений",
+  "affix.apothic_compats:gun/attribute/experienced.suffix": "вченого",
+  "affix.apothic_compats:gun/attribute/ancient/experienced": "Досвідчений",
+  "affix.apothic_compats:gun/attribute/ancient/experienced.suffix": "вченого",
+
+  "affix.apothic_compats:gun/attribute/intricate": "Хитромудрий",
+  "affix.apothic_compats:gun/attribute/intricate.suffix": "критичного мислення",
+  "affix.apothic_compats:gun/attribute/ancient/intricate": "Хитромудрий",
+  "affix.apothic_compats:gun/attribute/ancient/intricate.suffix": "критичного мислення",
+
+  "affix.apothic_compats:gun/attribute/lacerating": "Розривальний",
+  "affix.apothic_compats:gun/attribute/lacerating.suffix": "хірургічної точності",
+  "affix.apothic_compats:gun/attribute/ancient/lacerating": "Розривальний",
+  "affix.apothic_compats:gun/attribute/ancient/lacerating.suffix": "хірургічної точності",
+
+  "affix.apothic_compats:gun/attribute/piercing": "Пронизливий",
+  "affix.apothic_compats:gun/attribute/piercing.suffix": "розколювання",
+  "affix.apothic_compats:gun/attribute/ancient/piercing": "Пронизливий",
+  "affix.apothic_compats:gun/attribute/ancient/piercing.suffix": "розколювання",
+
+  "affix.apothic_compats:gun/attribute/shredding": "Шматуючий",
+  "affix.apothic_compats:gun/attribute/shredding.suffix": "виру",
+  "affix.apothic_compats:gun/attribute/ancient/shredding": "Шматуючий",
+  "affix.apothic_compats:gun/attribute/ancient/shredding.suffix": "виру",
+
+  "affix.apothic_compats:gun/attribute/runebreaking": "Рунозламний",
+  "affix.apothic_compats:gun/attribute/runebreaking.suffix": "знищення рун",
+  "affix.apothic_compats:gun/attribute/ancient/runebreaking": "Рунозламний",
+  "affix.apothic_compats:gun/attribute/ancient/runebreaking.suffix": "знищення рун",
+
+  "affix.apothic_compats:gun/attribute/nullifying": "Анулюючий",
+  "affix.apothic_compats:gun/attribute/nullifying.suffix": "анулювання",
+  "affix.apothic_compats:gun/attribute/ancient/nullifying": "Анулюючий",
+  "affix.apothic_compats:gun/attribute/ancient/nullifying.suffix": "анулювання",
+
+  "affix.apothic_compats:gun/attribute/windswept": "Вітряний",
+  "affix.apothic_compats:gun/attribute/windswept.suffix": "течії вітрів",
+  "affix.apothic_compats:gun/attribute/ancient/windswept": "Вітряний",
+  "affix.apothic_compats:gun/attribute/ancient/windswept.suffix": "течії вітрів",
+
+  "affix.apothic_compats:gun/mob_effect/shulkers": "Шалкеровий",
+  "affix.apothic_compats:gun/mob_effect/shulkers.suffix": "левітації",
+  "affix.apothic_compats:gun/mob_effect/ancient/shulkers": "Шалкеровий",
+  "affix.apothic_compats:gun/mob_effect/ancient/shulkers.suffix": "левітації",
+
+  "affix.apothic_compats:gun/mob_effect/acidic": "Кислотний",
+  "affix.apothic_compats:gun/mob_effect/acidic.suffix": "корозії",
+  "affix.apothic_compats:gun/mob_effect/ancient/acidic": "Кислотний",
+  "affix.apothic_compats:gun/mob_effect/ancient/acidic.suffix": "корозії",
+
+  "affix.apothic_compats:gun/mob_effect/ensnaring": "Хижий",
+  "affix.apothic_compats:gun/mob_effect/ensnaring.suffix": "засідки",
+  "affix.apothic_compats:gun/mob_effect/ancient/ensnaring": "Хижий",
+  "affix.apothic_compats:gun/mob_effect/ancient/ensnaring.suffix": "засідки",
+
+  "affix.apothic_compats:gun/mob_effect/fleeting": "Перелітний",
+  "affix.apothic_compats:gun/mob_effect/fleeting.suffix": "рейнджера",
+  "affix.apothic_compats:gun/mob_effect/ancient/fleeting": "Перелітний",
+  "affix.apothic_compats:gun/mob_effect/ancient/fleeting.suffix": "рейнджера",
+
+  "affix.apothic_compats:gun/mob_effect/grievous": "Скорботний",
+  "affix.apothic_compats:gun/mob_effect/grievous.suffix": "поранення",
+  "affix.apothic_compats:gun/mob_effect/ancient/grievous": "Скорботний",
+  "affix.apothic_compats:gun/mob_effect/ancient/grievous.suffix": "поранення",
+
+  "affix.apothic_compats:gun/mob_effect/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:gun/mob_effect/ivy_laced.suffix": "природних токсинів",
+  "affix.apothic_compats:gun/mob_effect/ancient/ivy_laced": "Оплетений плющем",
+  "affix.apothic_compats:gun/mob_effect/ancient/ivy_laced.suffix": "природних токсинів",
+
+  "affix.apothic_compats:gun/mob_effect/blighted": "Згублений",
+  "affix.apothic_compats:gun/mob_effect/blighted.suffix": "згублених земель",
+  "affix.apothic_compats:gun/mob_effect/ancient/blighted": "Згублений",
+  "affix.apothic_compats:gun/mob_effect/ancient/blighted.suffix": "згублених земель",
+
+  "affix.apothic_compats:gun/mob_effect/deathbound": "Зв'язаний зі смертю",
+  "affix.apothic_compats:gun/mob_effect/deathbound.suffix": "повелителя висушення",
+  "affix.apothic_compats:gun/mob_effect/ancient/deathbound": "Зв'язаний зі смертю",
+  "affix.apothic_compats:gun/mob_effect/ancient/deathbound.suffix": "повелителя висушення",
+
+  "affix.apothic_compats:gun/spell/fire_arrow": "Палаючий",
+  "affix.apothic_compats:gun/spell/fire_arrow.suffix": "палкого удару",
+  "affix.apothic_compats:gun/spell/ancient/fire_arrow": "Палаючий",
+  "affix.apothic_compats:gun/spell/ancient/fire_arrow.suffix": "палкого удару",
+
+  "affix.apothic_compats:gun/spell/magic_arrow": "Торкнутий порожнечею",
+  "affix.apothic_compats:gun/spell/magic_arrow.suffix": "відмітки Енду",
+  "affix.apothic_compats:gun/spell/ancient/magic_arrow": "Торкнутий порожнечею",
+  "affix.apothic_compats:gun/spell/ancient/magic_arrow.suffix": "відмітки Енду",
+
+  "affix.apothic_compats:gun/spell/poison_arrow": "Отруйний",
+  "affix.apothic_compats:gun/spell/poison_arrow.suffix": "отруєних залпів",
+  "affix.apothic_compats:gun/spell/ancient/poison_arrow": "Отруйний",
+  "affix.apothic_compats:gun/spell/ancient/poison_arrow.suffix": "отруєних залпів",
+
+  "affix.apothic_compats:gun/spell/sunbeam": "Небесний",
+  "affix.apothic_compats:gun/spell/sunbeam.suffix": "сонця непереможного",
+  "affix.apothic_compats:gun/spell/ancient/sunbeam": "Небесний",
+  "affix.apothic_compats:gun/spell/ancient/sunbeam.suffix": "сонця непереможного",
+
+  "affix.apothic_compats:gun/spell/volley": "Розсіювальний",
+  "affix.apothic_compats:gun/spell/volley.suffix": "розсіяних пострілів",
+  "affix.apothic_compats:gun/spell/ancient/volley": "Розсіювальний",
+  "affix.apothic_compats:gun/spell/ancient/volley.suffix": "розсіяних пострілів",
+
+  "affix.apothic_compats:gun/spell/missile": "Балістичний",
+  "affix.apothic_compats:gun/spell/missile.suffix": "наведення",
+  "affix.apothic_compats:gun/spell/ancient/missile": "Балістичний",
+  "affix.apothic_compats:gun/spell/ancient/missile.suffix": "наведення",
+
+  "affix.apothic_compats:gun/spell/firecracker": "Блискучий",
+  "affix.apothic_compats:gun/spell/firecracker.suffix": "феєрверків",
+  "affix.apothic_compats:gun/spell/ancient/firecracker": "Блискучий",
+  "affix.apothic_compats:gun/spell/ancient/firecracker.suffix": "феєрверків",
+
+  "affix.apothic_compats:gun/spell/guided_bolt": "Спрямований",
+  "affix.apothic_compats:gun/spell/guided_bolt.suffix": "святої сили",
+  "affix.apothic_compats:gun/spell/ancient/guided_bolt": "Спрямований",
+  "affix.apothic_compats:gun/spell/ancient/guided_bolt.suffix": "святої сили",
+
+  "affix.apothic_compats:gun/spell/firebolt": "Палкий",
+  "affix.apothic_compats:gun/spell/firebolt.suffix": "полум'я",
+  "affix.apothic_compats:gun/spell/ancient/firebolt": "Палкий",
+  "affix.apothic_compats:gun/spell/ancient/firebolt.suffix": "полум'я",
+
+  "affix.apothic_compats:gun/spell/icicle": "Льодований",
+  "affix.apothic_compats:gun/spell/icicle.suffix": "криги",
+  "affix.apothic_compats:gun/spell/ancient/icicle": "Льодований",
+  "affix.apothic_compats:gun/spell/ancient/icicle.suffix": "криги",
+
+  "affix.apothic_compats:gun/spell/chain_lightning": "Електроуразливий",
+  "affix.apothic_compats:gun/spell/chain_lightning.suffix": "течії вітрів",
+  "affix.apothic_compats:gun/spell/ancient/chain_lightning": "Електроуразливий",
+  "affix.apothic_compats:gun/spell/ancient/chain_lightning.suffix": "течії вітрів",
+
+  "affix.apothic_compats:gun/spell/chain_creeper": "Повзучий",
+  "affix.apothic_compats:gun/spell/chain_creeper.suffix": "вибухів",
+  "affix.apothic_compats:gun/spell/ancient/chain_creeper": "Повзучий",
+  "affix.apothic_compats:gun/spell/ancient/chain_creeper.suffix": "вибухів",
+
+  "affix.apothic_compats:gun/spell/scorch": "Обпалений",
+  "affix.apothic_compats:gun/spell/scorch.suffix": "тління",
+  "affix.apothic_compats:gun/spell/ancient/scorch": "Обпалений",
+  "affix.apothic_compats:gun/spell/ancient/scorch.suffix": "тління",
+
+  "affix.apothic_compats:gun/spell/root": "Вкорінений",
+  "affix.apothic_compats:gun/spell/root.suffix": "нерухомости",
+  "affix.apothic_compats:gun/spell/ancient/root": "Вкорінений",
+  "affix.apothic_compats:gun/spell/ancient/root.suffix": "нерухомости",
+
+  "affix.apothic_compats:gun/spell/starfall": "Астральний",
+  "affix.apothic_compats:gun/spell/starfall.suffix": "зірок",
+  "affix.apothic_compats:gun/spell/ancient/starfall": "Астральний",
+  "affix.apothic_compats:gun/spell/ancient/starfall.suffix": "зірок",
+
+  "affix.apothic_compats:gun/spell/blizzard": "Арктичний",
+  "affix.apothic_compats:gun/spell/blizzard.suffix": "холодних вітрів",
+  "affix.apothic_compats:gun/spell/ancient/blizzard": "Арктичний",
+  "affix.apothic_compats:gun/spell/ancient/blizzard.suffix": "холодних вітрів",
+
+  "affix.apothic_compats:gun/spell/lightning_lance": "Шокувальний",
+  "affix.apothic_compats:gun/spell/lightning_lance.suffix": "блискавки",
+  "affix.apothic_compats:gun/spell/ancient/lightning_lance": "Шокувальний",
+  "affix.apothic_compats:gun/spell/ancient/lightning_lance.suffix": "блискавки",
+
+  "affix.apothic_compats:gun/spell/fortify": "Зміцнений",
+  "affix.apothic_compats:gun/spell/fortify.suffix": "стійкости",
+  "affix.apothic_compats:gun/spell/ancient/fortify": "Зміцнений",
+  "affix.apothic_compats:gun/spell/ancient/fortify.suffix": "стійкости",
+
+  "affix.apothic_compats:gun/spell/shockwave": "Надзвуковий",
+  "affix.apothic_compats:gun/spell/shockwave.suffix": "потужности",
+  "affix.apothic_compats:gun/spell/ancient/shockwave": "Надзвуковий",
+  "affix.apothic_compats:gun/spell/ancient/shockwave.suffix": "потужности"
+}
