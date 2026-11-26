@@ -38,7 +38,7 @@
   "gui.diet.config.deathPenaltyLoss.name": "Відсоток втрат штрафу смерті",
   "gui.diet.config.deathPenaltyLoss.description": "Зменшення відсотка, що застосовується до всіх груп дієт після смерті.",
   "gui.diet.config.deathPenaltyMethod.name": "Метод штрафу смерті",
-  "gui.diet.config.deathPenaltyMethod.description": "Метод застосування компенсації втрат через смертні покарання.\nAMOUNT = Зменшити на фіксовану суму відсотка\nPERCENT = Зменшити на відсоток від поточного значення\nRESET = Скинути значення до значень за замовчуванням",
+  "gui.diet.config.deathPenaltyMethod.description": "Метод застосування компенсації втрат через смертні покарання.\nAMOUNT = Зменшити на фіксовану суму відсотка\nPERCENT = Зменшити на відсоток від поточного значення\nRESET = Скинути значення до усталених",
   "gui.diet.config.gainPenaltyPerGroup.name": "Отримання штрафу за групу їжі",
   "gui.diet.config.gainPenaltyPerGroup.description": "Відсоток зменшення загального приросту для кожної групи дієт, споживаної одночасно.",
   "gui.diet.config.decayPenaltyPerGroup.name": "Уповільнення розпаду для кожної групи продуктів",

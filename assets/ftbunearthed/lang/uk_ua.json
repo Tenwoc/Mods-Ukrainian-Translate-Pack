@@ -18,6 +18,7 @@
   "ftbunearthed.message.unearther_level.player": "Рівень розкопувача для '%s': %s (%s)",
   "ftbunearthed.tooltip.echo_encoder_charges": "Залишилося зарядів: %s",
   "ftbunearthed.tooltip.echo_encoder_usage": "Клацніть крадькома по селянину, щоб закодувати його у робітничий жетон",
+  "ftbunearthed.tooltip.super_brush": "Пришвидшує розкопування на %s%%\nЗабезпечує робітників харчуванням\nНадає 5 рівень розкопування робітникам на час роботи",
   "ftbunearthed.tooltip.worker_level": "Рівень: %s",
   "ftbunearthed.tooltip.worker_profession": "Професія: %s",
   "ftbunearthed.tooltip.worker_require_level": "Необхідний рівень: >= %s",
@@ -35,6 +36,7 @@
   "item.ftbunearthed.crude_brush": "Груба щітка",
   "item.ftbunearthed.echo_encoder": "Кодувальник відголосів",
   "item.ftbunearthed.reinforced_brush": "Укріплена щітка",
+  "item.ftbunearthed.super_brush": "⭑✸✰ Щітка космосу ✰✸⭑",
   "item.ftbunearthed.unbreakable_brush": "Незламна щітка",
   "item.ftbunearthed.worker_token": "Робітничий жетон"
 }

@@ -12,14 +12,14 @@
   "item.bambooeverything.bamboo_raft": "Бамбуковий пліт",
 
   "item.bambooeverything.dry_bamboo": "Висушений бамбук",
-  "block.bambooeverything.dry_bamboo_ladder": "Суха бамбукова драбина",
-  "block.bambooeverything.dry_bamboo_fence": "Сухий бамбуковий паркан",
-  "block.bambooeverything.dry_bamboo_fence_gate": "Суха бамбукова хвіртка",
-  "block.bambooeverything.dry_bamboo_door": "Сухі бамбукові двері",
-  "block.bambooeverything.dry_bamboo_trapdoor": "Сухий бамбуковий люк",
-  "block.bambooeverything.dry_bamboo_bundle": "Суха бамбукова в'язка",
-  "block.bambooeverything.dry_bamboo_stairs": "Сухі бамбукові сходи",
-  "block.bambooeverything.dry_bamboo_slab": "Суха бамбукова плита",
-  "block.bambooeverything.dry_bamboo_torch": "Сухий бамбуковий смолоскип",
-  "item.bambooeverything.dry_bamboo_raft": "Сухий бамбуковий пліт"
+  "block.bambooeverything.dry_bamboo_ladder": "Драбина з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_fence": "Паркан з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_fence_gate": "Хвіртка з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_door": "Двері з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_trapdoor": "Люк з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_bundle": "В'язка з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_stairs": "Сходи з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_slab": "Плита з висушеного бамбуку",
+  "block.bambooeverything.dry_bamboo_torch": "Смолоскип з висушеного бамбуку",
+  "item.bambooeverything.dry_bamboo_raft": "Пліт з висушеного бамбуку"
 }

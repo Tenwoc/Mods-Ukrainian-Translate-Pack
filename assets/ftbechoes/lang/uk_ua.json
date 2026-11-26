@@ -13,6 +13,7 @@
   "ftbechoes.commands.shop_stock_reset": "Запаси магазину скинуто до повних для відголосу '%s'",
   "ftbechoes.commands.shop_stock_reset.failed": "Немає покупок для скидання налаштувань відголосу '%s'",
   "ftbechoes.commands.unknown_echo": "Невідоме id відголосу: %s",
+  "ftbechoes.commands.unknown_page": "Невідомий id сторінки: %s",
   "ftbechoes.gui.all_complete": "Усі етапи завершені!",
   "ftbechoes.gui.claim_reward": "Отримати нагороду",
   "ftbechoes.gui.collapse_all": "Згорнути все",
@@ -26,6 +27,10 @@
   "ftbechoes.gui.stage": "Етап %s",
   "ftbechoes.gui.stage_completed": "Етап завершено!",
   "ftbechoes.gui.stages": "Етапи",
+  "ftbechoes.gui.stock_limit.player": "Ліміт на гравця",
+  "ftbechoes.gui.stock_limit.team": "Ліміт на команду",
+  "ftbechoes.gui.stock_remaining": "Залишок на складі: %s/%s",
+  "ftbechoes.gui.stop_audio": "Зупинити відтворювание аудіо",
   "ftbechoes.gui.wallet": "Гаманець: %s",
   "ftbechoes.jei.echo_title": "Продається відголосом: %s",
   "ftbechoes.jei.shop.title": "Магазин відголосу",
@@ -33,7 +38,9 @@
   "ftbechoes.message.complete_stage": "Завершити етап",
   "ftbechoes.message.echo_complete": "Відголос %s: Усі етапи завершені!",
   "ftbechoes.message.echo_stage_complete": "Відголос %s: етап %s завершено!",
+  "ftbechoes.message.hold_alt_to_stop_sound": "Утримуйте [Alt] упродовж 2 секунд, щоб зупинити аудіо",
   "ftbechoes.message.no_echo": "Відголос не налаштовано",
+  "ftbechoes.message.progress_edited": "Прогрес у відголосів для команди \"%s\" був відредагований у інтерфейсі",
   "ftbechoes.message.purchase_failed": "Покупка не вдалася!",
   "ftbechoes.message.purchase_success": "Успішна покупка!",
   "ftbechoes.message.purchase_success.2": "Оплачено: %s",
@@ -48,5 +55,7 @@
   "ftbechoes.tooltip.stock": "Запас",
   "ftbechoes.tooltip.too_expensive": "Занадто дорого! Неможливо підтвердити замовлення",
   "ftbechoes.tooltip.total_cost": "Вартість: %s",
-  "ftbechoes.tooltip.unlocked_by": "Відкривається після завершення: %s"
+  "ftbechoes.tooltip.unlocked_by": "Відкривається після завершення: %s",
+  "config.jade.plugin_ftbechoes.entity": "Сутність FTB Echoes",
+  "config.jade.plugin_ftbechoes.block": "Блок FTB Echoes"
 }
