@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: Освітлюючі панелі
+  title: Освітлювальні панелі
   icon: semi_dark_monitor
   position: 010
 categories:
@@ -12,14 +12,14 @@ item_ids:
 - ae2:dark_monitor
 ---
 
-# Освітлюючі панелі
+# Освітлювальні панелі
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/illuminated_panels.snbt" />
   <IsometricCamera yaw="-75" pitch="30" />
 </GameScene>
 
-Освітлюючі панелі є декоративним джерелом світла, які також використовуються у створенні [терміналів](terminals.md).
+Освітлювальні панелі є декоративним джерелом світла, які також використовуються у створенні [терміналів](terminals.md).
 
 Вони є [кабельними компонентами](../ae2-mechanics/cable-subparts.md).
 
