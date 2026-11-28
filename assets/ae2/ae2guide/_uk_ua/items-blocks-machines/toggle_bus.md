@@ -5,10 +5,10 @@ navigation:
   icon: toggle_bus
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:toggle_bus
-  - ae2:inverted_toggle_bus
+- ae2:toggle_bus
+- ae2:inverted_toggle_bus
 ---
 
 # Шина перемикання
@@ -24,7 +24,7 @@ item_ids:
 
 Зверніть увагу, що перемикання цих компонентів може призвести до перевантаження мережі та перерахунку підключених пристроїв.
 
-Ці прилади є [кабельними компонентами](../ae2-mechanics/cable-subparts.md).
+Вони є [кабельними компонентами](../ae2-mechanics/cable-subparts.md).
 
 ## Рецепти
 

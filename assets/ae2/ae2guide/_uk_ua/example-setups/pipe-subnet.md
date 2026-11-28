@@ -171,7 +171,7 @@ navigation:
 <ImportStructure src="../assets/assemblies/provider_interface_storage.snbt" />
 
 <BoxAnnotation color="#dddddd" min="2.7 0 1" max="3 1 2">
-        Інтерфейс (має бути пласким, а не блокоподібним)
+        Інтерфейс (має бути кабельним)
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 4">

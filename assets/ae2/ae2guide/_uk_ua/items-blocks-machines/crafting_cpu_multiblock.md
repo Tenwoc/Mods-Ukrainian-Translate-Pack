@@ -5,19 +5,19 @@ navigation:
   icon: 1k_crafting_storage
   position: 210
 categories:
-  - devices
+- devices
 item_ids:
-  - ae2:1k_crafting_storage
-  - ae2:4k_crafting_storage
-  - ae2:16k_crafting_storage
-  - ae2:64k_crafting_storage
-  - ae2:256k_crafting_storage
-  - ae2:crafting_accelerator
-  - ae2:crafting_monitor
-  - ae2:crafting_unit
+- ae2:1k_crafting_storage
+- ae2:4k_crafting_storage
+- ae2:16k_crafting_storage
+- ae2:64k_crafting_storage
+- ae2:256k_crafting_storage
+- ae2:crafting_accelerator
+- ae2:crafting_monitor
+- ae2:crafting_unit
 ---
 
-# Процесор вироблення
+# Процесори вироблення
 
 <GameScene zoom="4" background="transparent">
   <ImportStructure src="../assets/assemblies/crafting_cpus.snbt" />
@@ -36,15 +36,15 @@ item_ids:
 
 Процесори вироблення керують запитами/завданнями на вироблення. Вони зберігають проміжні складники під час виконання завдань з кількома кроками та впливають на те, наскільки великими можуть бути завдання, і певною мірою на швидкість їх виконання. Дивіться розділ [автовироблення](../ae2-mechanics/autocrafting.md) для отримання додаткової інформації.
 
-Кожен процесор вироблення обробляє 1 запит або завдання, тому, якщо ви хочете запросити одночасно _обчислювальний процесор_ та _256 гладких каменів_, вам потрібно мати 2 конструкції процесора.
+Кожен процесор обробляє 1 запит або завдання, тому якщо ви хочете одночасно запросити обчислювальний процесор і 256 гладких каменів, вам знадобиться дві процесорних конструкції.
 
-Їх можна налаштувати на обробку запитів від гравців, автоматизації (експорт шин та інтерфейсів) або обох.
+Процесори вироблення можна налаштувати для обробки запитів від гравців, автоматизації (експортні шини та інтерфейси) або обох.
 
 Клацання ПКМ по процесору вироблення викликає інтерфейс стану вироблення, де ви можете перевірити прогрес завдання, яке він обробляє.
 
 ## Налаштування
 
-- Процесор можна налаштувати на прийняття запитів лише від гравців, лише від автоматизації (наприклад <ItemLink id="export_bus" />, в яку встановлена <ItemLink id="crafting_card" />s) або обох.
+*   Процесор можна налаштувати на прийняття запитів лише від гравців, лише від автоматизації (наприклад <ItemLink id="export_bus" />, в яку встановлена <ItemLink id="crafting_card" />s) або обох.
 
 ## Конструкція
 
@@ -83,14 +83,12 @@ item_ids:
     <RecipeFor id="4k_crafting_storage" />
 
     <RecipeFor id="16k_crafting_storage" />
-
   </Row>
 
   <Row>
     <RecipeFor id="64k_crafting_storage" />
 
     <RecipeFor id="256k_crafting_storage" />
-
   </Row>
 </Column>
 

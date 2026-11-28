@@ -1,13 +1,13 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: Картка пам'яті
+  title: "Картка пам'яті"
   icon: memory_card
   position: 410
 categories:
-  - tools
+- tools
 item_ids:
-  - ae2:memory_card
+- ae2:memory_card
 ---
 
 # Картка пам'яті

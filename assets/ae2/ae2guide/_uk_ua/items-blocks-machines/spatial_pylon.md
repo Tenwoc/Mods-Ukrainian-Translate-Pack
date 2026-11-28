@@ -5,9 +5,9 @@ navigation:
   icon: spatial_pylon
   position: 210
 categories:
-  - devices
+- devices
 item_ids:
-  - ae2:spatial_pylon
+- ae2:spatial_pylon
 ---
 
 # Просторовий пілон

@@ -7,9 +7,9 @@ navigation:
     "ae2:facade_item": "minecraft:stone"
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:facade
+- ae2:facade
 ---
 
 # Фасади
@@ -45,4 +45,4 @@ item_ids:
 
 Помістіть блок, текстуру якого ви хочете отримати, посередині 4 <a href="cable_anchor.md">кабельних анкерів</a>.
 
-![Рецепт фасаду](../assets/diagrams/facade_recipe.png)
+![Facade Recipe](../assets/diagrams/facade_recipe.png)

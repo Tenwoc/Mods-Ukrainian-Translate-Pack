@@ -5,9 +5,9 @@ navigation:
   icon: entropy_manipulator
   position: 410
 categories:
-  - tools
+- tools
 item_ids:
-  - ae2:entropy_manipulator
+- ae2:entropy_manipulator
 ---
 
 # Маніпулятор ентропії

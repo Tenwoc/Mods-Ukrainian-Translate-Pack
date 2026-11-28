@@ -5,10 +5,10 @@ navigation:
   icon: certus_quartz_cutting_knife
   position: 410
 categories:
-  - tools
+- tools
 item_ids:
-  - ae2:certus_quartz_cutting_knife
-  - ae2:nether_quartz_cutting_knife
+- ae2:certus_quartz_cutting_knife
+- ae2:nether_quartz_cutting_knife
 ---
 
 # Кварцові ножі

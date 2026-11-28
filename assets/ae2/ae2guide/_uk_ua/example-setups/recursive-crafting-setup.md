@@ -15,7 +15,7 @@ navigation:
 
 <RecipeFor id="minecraft:netherite_upgrade_smithing_template" />
 
----
+***
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/assemblies/recursive_recipe_setup.snbt" />
@@ -49,7 +49,6 @@ navigation:
         ![Pattern](../assets/diagrams/smithing_template_pattern_small.png)
 
         Він також має один ковальський шаблон, який вже вставлено вручну, коли ви вперше збираєте це.
-
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="2.7 0 1" max="3 1 2">
@@ -70,16 +69,16 @@ navigation:
 
 ## Конфігурації
 
-- <ItemLink id="interface" /> (1) налаштовано на зберігання необхідних додаткових складників: діаманта та незераку.
-- <ItemLink id="level_emitter" /> (2) налаштований на незеритовий ковальський шаблон, встановлено на «Випромінювати редстоун для створення предмета».
-- Перша <ItemLink id="import_bus" /> (3) відфільтрована на предмети, які зберігаються в інтерфейсі. Має картку редстоуну. Режим редстоуну встановлено на «Активуватися з сигналом».
-- Перша <ItemLink id="storage_bus" /> (4) має _вищий_ [пріоритет](../ae2-mechanics/import-export-storage.md#пріоритет-сховищ) ніж друга шина зберігання.
-- <ItemLink id="molecular_assembler" /> (5) має шаблон для дублювання ковальського шаблону, а один шаблон кування вже вставлено вручну.
+* <ItemLink id="interface" /> (1) налаштовано на зберігання необхідних додаткових складників: діаманта та незераку.
+* <ItemLink id="level_emitter" /> (2) налаштований на незеритовий ковальський шаблон, встановлено на «Випромінювати редстоун для створення предмета».
+* Перша <ItemLink id="import_bus" /> (3) відфільтрована на предмети, які зберігаються в інтерфейсі. Має картку редстоуну. Режим редстоуну встановлено на «Активуватися з сигналом».
+* Перша <ItemLink id="storage_bus" /> (4) має _вищий_ [пріоритет](../ae2-mechanics/import-export-storage.md#пріоритет-сховищ) ніж друга шина зберігання.
+* <ItemLink id="molecular_assembler" /> (5) має шаблон для дублювання ковальського шаблону, а один шаблон кування вже вставлено вручну.
 
   ![Pattern](../assets/diagrams/smithing_template_pattern.png)
 
-- Друга <ItemLink id="import_bus" /> (6) стоїть без налаштувань.
-- Друга <ItemLink id="storage_bus" /> (7) відфільтрована на незеритовий ковальський шаблон. має _нижчий_ [пріоритет](../ae2-mechanics/import-export-storage.md#пріоритет-сховищ) ніж перша шина зберігання.
+* Друга <ItemLink id="import_bus" /> (6) стоїть без налаштувань.
+* Друга <ItemLink id="storage_bus" /> (7) відфільтрована на незеритовий ковальський шаблон. має _нижчий_ [пріоритет](../ae2-mechanics/import-export-storage.md#пріоритет-сховищ) ніж перша шина зберігання.
 
 ## Як це працює
 

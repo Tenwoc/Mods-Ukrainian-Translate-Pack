@@ -5,9 +5,9 @@ navigation:
   icon: view_cell
   position: 410
 categories:
-  - tools
+- tools
 item_ids:
-  - ae2:view_cell
+- ae2:view_cell
 ---
 
 # Комірка перегляду

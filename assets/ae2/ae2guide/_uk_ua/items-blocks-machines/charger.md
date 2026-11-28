@@ -5,9 +5,9 @@ navigation:
   icon: charger
   position: 310
 categories:
-  - machines
+- machines
 item_ids:
-  - ae2:charger
+- ae2:charger
 ---
 
 # Зарядний пристрій

@@ -10,14 +10,12 @@ EnderDrives зосереджується на іншому способі збе
 
 Повний список блоків та предметів дивіться на цих сторінках посібника:
 
-## Комірки Енду
+## EnderDrives
 
 <CategoryIndex category="enderdrives"></CategoryIndex>
 
-## Комірки-стримери
+## Стрічкові комірки
 
 <CategoryIndex category="tapedrives"></CategoryIndex>
 
-Знайшли проблему? Бракує функції?
-Повідомте про це тут:
-[EnderDrives GitHub](https://github.com/STS15/enderdrives)
+Знайшли проблему? Бракує функції? Повідомте про це тут: [EnderDrives GitHub](https://github.com/STS15/enderdrives)

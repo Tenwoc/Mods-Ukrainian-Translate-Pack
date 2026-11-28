@@ -14,8 +14,7 @@ item_ids:
 
 <ItemImage id="charged_certus_quartz_crystal" scale="4" />
 
-<ItemLink id="certus_quartz_crystal" />, оброблений через <ItemLink id="charger" />. З нього виготовляється
-<ItemLink id="fluix_crystal" /> та [родючий істинний кварц](../items-blocks-machines/budding_certus.md).
+<ItemLink id="certus_quartz_crystal" />, оброблений через <ItemLink id="charger" />. З нього виготовляється <ItemLink id="fluix_crystal" /> та [родючий істинний кварц](../items-blocks-machines/budding_certus.md).
 
 ## Рецепт
 

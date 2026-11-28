@@ -1,37 +1,27 @@
 {
-    "_comment": "Explorer's Compass - Мовний файл",
-    "_comment": "УКРАЇНА - УКРАЇНСЬКА",
-
-    "_comment": "ITEMS",
     "item.explorerscompass.explorerscompass": "Компас дослідника",
-
-    "_comment": "STRINGS - BUTTONS",
+    "string.explorerscompass.clean_cache": "Очистити кеш",
+    "string.explorerscompass.have_searched": "Попередні пошуки",
     "string.explorerscompass.back": "Назад",
     "string.explorerscompass.searchForGroup": "Пошук за групами",
     "string.explorerscompass.selectStructure": "Виберіть структуру",
     "string.explorerscompass.teleport": "Телепортуватися",
-
-    "_comment": "STRINGS - GUI",
     "string.explorerscompass.structure": "Структура",
     "string.explorerscompass.category": "Категорія",
     "string.explorerscompass.coordinates": "Координати",
     "string.explorerscompass.dimension": "Вимір",
     "string.explorerscompass.distance": "Відстань",
     "string.explorerscompass.found": "Знайти",
-    "string.explorerscompass.levels": "Рівні",
     "string.explorerscompass.group": "Група",
     "string.explorerscompass.name": "Назва",
     "string.explorerscompass.notFound": "Не знайдено",
     "string.explorerscompass.radius": "Радіус",
     "string.explorerscompass.samples": "Зразки",
     "string.explorerscompass.search": "Знайти",
-    "string.explorerscompass.searchForNext": "Знайти наступне",
     "string.explorerscompass.searching": "Пошук",
     "string.explorerscompass.sortBy": "Знайти за",
     "string.explorerscompass.source": "Джерело",
     "string.explorerscompass.status": "Статус",
-
-    "_comment": "STRINGS - CATEGORIES",
     "string.explorerscompass.raw_generation": "Сира генерація",
     "string.explorerscompass.lakes": "Озера",
     "string.explorerscompass.local_modifications": "Локальні модифікації",
@@ -42,8 +32,6 @@
     "string.explorerscompass.underground_decoration": "Підземелля",
     "string.explorerscompass.vegetal_decoration": "Рослинність",
     "string.explorerscompass.top_layer_modification": "Верхній шар",
-
-    "_comment": "STRINGS - STRUCTURES",
     "structure.minecraft.bastion_remnant": "Залишки бастіона",
     "structure.minecraft.buried_treasure": "Закопаний скарб",
     "structure.minecraft.desert_pyramid": "Пустельна піраміда",
@@ -78,5 +66,7 @@
     "structure.minecraft.village_savanna": "Саванне село",
     "structure.minecraft.village_snowy": "Сніжне село",
     "structure.minecraft.village_taiga": "Тайгове село",
+    "string.explorerscompass.levels": "Рівні",
+    "string.explorerscompass.searchForNext": "Знайти наступне",
     "modmenu.descriptionTranslation.explorerscompass": "Додає компас, що здатний знайти структуру у вашому світі"
 }

@@ -15,7 +15,7 @@ navigation:
   <ImportStructure src="../assets/assemblies/ore_fortuner.snbt" />
 
   <BoxAnnotation color="#dddddd" min="2.7 0 2" max="3 1 3">
-      (1) Шина імпорту: Містить кілька карт прискорення.
+        (1) Шина імпорту: Містить кілька карт прискорення.
         <ItemImage id="speed_card" scale="2" />
   </BoxAnnotation>
 
@@ -48,10 +48,10 @@ navigation:
 
 ## Конфігурації
 
-- <ItemLink id="import_bus" /> (1) містить кілька <ItemLink id="speed_card" />. Чим більше площин формування в масиві, тим більше їх потрібно, оскільки вони змушують шину імпорту витягувати більше предметів одночасно.
-- <ItemLink id="formation_plane" />s (2) без налаштувань.
-- <ItemLink id="annihilation_plane" /> (3) не мають інтерфейсу та не можуть бути налаштовані, але зачаровані Удачею.
-- <ItemLink id="storage_bus" /> (4) без налаштувань.
+*   <ItemLink id="import_bus" /> (1) містить кілька <ItemLink id="speed_card" />. Чим більше площин формування в масиві, тим більше їх потрібно, оскільки вони змушують шину імпорту витягувати більше предметів одночасно.
+*   <ItemLink id="formation_plane" />s (2) без налаштувань.
+*   <ItemLink id="annihilation_plane" /> (3) не мають інтерфейсу та не можуть бути налаштовані, але зачаровані Удачею.
+*   <ItemLink id="storage_bus" /> (4) без налаштувань.
 
 ## Як це працює
 

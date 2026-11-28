@@ -5,10 +5,10 @@ navigation:
   icon: wireless_crafting_terminal
   position: 410
 categories:
-  - tools
+- tools
 item_ids:
-  - ae2:wireless_terminal
-  - ae2:wireless_crafting_terminal
+- ae2:wireless_terminal
+- ae2:wireless_crafting_terminal
 ---
 
 # Бездротові термінали
@@ -41,7 +41,7 @@ item_ids:
 
 Бездротовий термінал підтримує такі [модифікатори](upgrade_cards.md):
 
-- <ItemLink id="energy_card" /> збільшує місткість акумулятора
+*   <ItemLink id="energy_card" /> збільшує місткість акумулятора
 
 ## Рецепт
 
@@ -61,7 +61,7 @@ item_ids:
 
 Бездротовий термінал майстрування підтримує такі [модифікатори](upgrade_cards.md):
 
-- <ItemLink id="energy_card" /> збільшує місткість акумулятора
+*   <ItemLink id="energy_card" /> збільшує місткість акумулятора
 
 ## Рецепт
 

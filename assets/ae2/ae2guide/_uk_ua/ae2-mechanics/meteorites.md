@@ -19,4 +19,4 @@ navigation:
 
 Метеорити досить поширені і залишають величезні ями в землі, тому, можливо, ви вже знайшли кілька. Якщо ні, то <ItemLink id="meteorite_compass" /> вкаже на найближчий таємничий куб.
 
-![Метеоритний кратер](../assets/assemblies/meteorite-crater.png)
+![Meteorite Crater](../assets/assemblies/meteorite-crater.png)

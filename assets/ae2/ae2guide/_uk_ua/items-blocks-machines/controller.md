@@ -5,14 +5,15 @@ navigation:
   icon: controller
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:controller
+- ae2:controller
 ---
 
 # Контролер
 
 <BlockImage id="controller" p:state="online" scale="8" />
+
 Контролер є центром маршрутизації [МЕ мережі](../ae2-mechanics/me-network-connections.md). Без нього мережа стає «автономною» і може мати максимум 8 каналів, що використовують [пристрої](../ae2-mechanics/devices.md).
 
 Неможливо мати 2 контролери в одній [МЕ мережі](../ae2-mechanics/me-network-connections.md).

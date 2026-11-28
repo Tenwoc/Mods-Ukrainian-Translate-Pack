@@ -5,10 +5,10 @@ navigation:
   icon: formation_core
   position: 010
 categories:
-  - misc ingredients blocks
+- misc ingredients blocks
 item_ids:
-  - ae2:formation_core
-  - ae2:annihilation_core
+- ae2:formation_core
+- ae2:annihilation_core
 ---
 
 # Ядра формування та руйнування

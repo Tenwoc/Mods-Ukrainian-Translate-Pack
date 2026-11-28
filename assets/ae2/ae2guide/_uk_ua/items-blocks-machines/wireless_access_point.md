@@ -5,18 +5,17 @@ navigation:
   icon: wireless_access_point
   position: 210
 categories:
-  - devices
+- devices
 item_ids:
-  - ae2:wireless_booster
-  - ae2:wireless_access_point
+- ae2:wireless_booster
+- ae2:wireless_access_point
 ---
 
 # Бездротова точка доступу
 
 <BlockImage id="wireless_access_point" p:state="has_channel" scale="8" />
 
-Забеспечує бездротовий доступ через <ItemLink id="wireless_terminal" />.
-Дальність дії, а з нею й споживання енергії можна збільшити, додаючи в інтерфейс цього пристрою <ItemLink id="wireless_booster" />.
+Забеспечує бездротовий доступ через <ItemLink id="wireless_terminal" />. Дальність дії, а з нею й споживання енергії можна збільшити, додаючи в інтерфейс цього пристрою <ItemLink id="wireless_booster" />.
 
 Мережа може мати будь-яку кількість бездротових точок доступу з будь-якою кількістю бездротових підсилювачів у кожній з них, що дає змогу оптимізувати споживання енергії та дальність дії через перерозподілення устави.
 

@@ -1,13 +1,20 @@
 {
   "pack": {
-    "description": "§9Понад 800 модів тепер §eУкраїнською!§f | §c18§f | by Tenwoc | Ознайомлення: https://github.com/Tenwoc/Mods-Ukrainian-Translate-Pack",
     "pack_format": 34,
-    "supported_formats": {
-      "min_inclusive": 9,
-      "max_inclusive": 98
-    },
+    "supported_formats": {"min_inclusive": 9, "max_inclusive": 98},
     "min_format": 9,
-    "max_format": 98
+    "max_format": 98,
+    "description": "§9Понад 800 модів тепер §eУкраїнською!§f | §c19§f | by Tenwoc | Ознайомлення: https://github.com/Tenwoc/Mods-Ukrainian-Translate-Pack"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "assets1211",
+        "formats": 34,
+        "min_format": 34,
+        "max_format": 34
+      }
+    ]
   },
   "fastassetsload": {
     "dont_ignore_assets": [

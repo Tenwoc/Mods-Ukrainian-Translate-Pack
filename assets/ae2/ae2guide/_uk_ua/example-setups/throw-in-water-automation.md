@@ -20,7 +20,6 @@ navigation:
         (1) Постачальник шаблонів: Без налаштувань, з відповідними шаблонами обробки.
 
         ![Fluix Pattern](../assets/diagrams/fluix_pattern_small.png) ![Flawed Budding Pattern](../assets/diagrams/flawed_budding_pattern_small.png)
-
   </BoxAnnotation>
 
 <BoxAnnotation color="#dddddd" min="1.7 0 1" max="2 1 2">
@@ -53,19 +52,19 @@ navigation:
 
 ## Конфігурації шаблони
 
-- <ItemLink id="pattern_provider" /> (1) стоїть без змін, з відповідними <ItemLink id="processing_pattern" />s
-  - Для <ItemLink id="fluix_crystal" /> базовий рецепт з JEI/REI працює добре:
+* <ItemLink id="pattern_provider" /> (1) стоїть без змін, з відповідними <ItemLink id="processing_pattern" />s
+  * Для <ItemLink id="fluix_crystal" /> базовий рецепт з JEI/REI/EMI працює добре:
 
     ![Fluix Pattern](../assets/diagrams/fluix_pattern.png)
 
-  - <ItemLink id="flawed_budding_quartz" /> ймовірно, найкраще створювати безпосередньо з <ItemLink id="quartz_block" />, що дає змогу уникнути проблем зі складниками одного рецепту, що є результатами іншого, через що шина зберігання не зможе фільтрувати:
+  * <ItemLink id="flawed_budding_quartz" /> ймовірно, найкраще створювати безпосередньо з <ItemLink id="quartz_block" />, що дає змогу уникнути проблем зі складниками одного рецепту, що є результатами іншого, через що шина зберігання не зможе фільтрувати:
 
     ![Flawed Budding Pattern](../assets/diagrams/flawed_budding_pattern.png)
 
-- <ItemLink id="interface" /> (2) стоїть без змін.
-- <ItemLink id="formation_plane" /> (3) налаштовано на скидання складників у воду.
-- <ItemLink id="annihilation_plane" /> (4) не має інтерфейсу та не може бути налаштований.
-- <ItemLink id="storage_bus" /> (5) відфільтрована на результати шаблонів.
+* <ItemLink id="interface" /> (2) стоїть без змін.
+* <ItemLink id="formation_plane" /> (3) налаштовано на скидання складників у воду.
+* <ItemLink id="annihilation_plane" /> (4) не має інтерфейсу та не може бути налаштований.
+* <ItemLink id="storage_bus" /> (5) відфільтрована на результати шаблонів.
 
 ## Як це працює
 

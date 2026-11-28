@@ -5,9 +5,9 @@ navigation:
   icon: cable_anchor
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:cable_anchor
+- ae2:cable_anchor
 ---
 
 # Кабельний анкер

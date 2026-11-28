@@ -5,10 +5,10 @@ navigation:
   icon: singularity
   position: 010
 categories:
-  - misc ingredients blocks
+- misc ingredients blocks
 item_ids:
-  - ae2:singularity
-  - ae2:quantum_entangled_singularity
+- ae2:singularity
+- ae2:quantum_entangled_singularity
 ---
 
 # Сингулярність

@@ -5,9 +5,9 @@ navigation:
   icon: quartz_fiber
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:quartz_fiber
+- ae2:quartz_fiber
 ---
 
 # Кварцове волокно
@@ -19,7 +19,7 @@ item_ids:
 
 Кварцове волокно використовується для розподілу живлення між [мережами](../ae2-mechanics/me-network-connections.md), зберігаючи їх відокремленими. Це дає змогу живити [підмережі](../ae2-mechanics/subnetworks.md) без необхідності розміщувати приймачі енергії та енергетичні кабелі всюди. Його також можна використовувати для запобігання з'єднанню кабелів, хоча використання кабелів різних кольорів або <ItemLink id="cable_anchor" /> є дешевшою та ефективнішою альтернативою.
 
-Кварцове волокно є [кабельним компонентом](../ae2-mechanics/cable-subparts.md).
+Вони є [кабельними компонентами](../ae2-mechanics/cable-subparts.md).
 
 ## Рецепт
 

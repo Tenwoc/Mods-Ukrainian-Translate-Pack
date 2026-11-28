@@ -8,7 +8,6 @@
         {
             endscreen: true,
             postcredits: true,
-            occultism_new:
             {
                 type: "enum",
                 values: ["new", "old"],

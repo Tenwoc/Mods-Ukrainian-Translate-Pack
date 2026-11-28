@@ -5,15 +5,15 @@ navigation:
   icon: quantum_ring
   position: 110
 categories:
-  - network infrastructure
+- network infrastructure
 item_ids:
-  - ae2:quantum_link
-  - ae2:quantum_ring
+- ae2:quantum_link
+- ae2:quantum_ring
 ---
 
 # Квантовий мережевий міст
 
-![Сформований квантовий мережевий міст](../assets/diagrams/quantum_bridge_demonstration.png)
+![A formed Quantum Network Bridge](../assets/diagrams/quantum_bridge_demonstration.png)
 
 Квантові мережеві мости можуть розширювати [мережу](../ae2-mechanics/me-network-connections.md) на нескінченні відстані й навіть між вимірами. Вони можуть передавати загалом 32 канали (незалежно від того, як кабелі підключені до кожної грані), в сутності діючи як бездротовий [щільний кабель](cables.md#щільний-кабель).
 

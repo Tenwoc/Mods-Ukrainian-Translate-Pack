@@ -14,8 +14,7 @@ item_ids:
 
 <ItemImage id="sky_dust" scale="4" />
 
-<ItemLink id="sky_stone_block" />, який був подрібнений через <ItemLink id="inscriber" />. З нього виготовляється
-<ItemLink id="cell_component_256k" /> та <ItemLink id="sky_stone_block" />.
+<ItemLink id="sky_stone_block" />, який був подрібнений через <ItemLink id="inscriber" />. З нього виготовляється <ItemLink id="cell_component_256k" /> та <ItemLink id="sky_stone_block" />.
 
 <ItemLink id="annihilation_plane" /> також здатна отримувати його, коли направлена доверху на найвищій точці світу.
 

@@ -39,10 +39,6 @@
         "rpo.mutp.textCategory.postcredits": "Кінцева цитата",
         "rpo.mutp.textCategory.postcredits.tooltip": "Власний переклад цитати у кінці титрів.",
         
-        "rpo.mutp.textCategory.occultism_new": "Occultism: Переклад для 26.Х",
-        "rpo.mutp.textCategory.occultism_new.tooltip": "Перемкніть це, щоб використовувати переклад Occultism для версій 26.Х.\nПісля зміни цього перезайдіть у світ, щоб також оновити записи у Словнику духів. Також Словник з якоїсь причини може оновитись, якщо після зміни параметра ви закриєте та знову відкриєте це вікно налаштувань.",
-            "rpo.mutp.textCategory.occultism_new.new": "26.Х",
-            "rpo.mutp.textCategory.occultism_new.old": "1.21.1",
         "rpo.mutp.textCategory.create_feets": "Create: «Сплави» або «Стопи»",
         "rpo.mutp.textCategory.create_feets.tooltip": "В офіційному перекладі Create використовується термін «Стоп» для перекладу слова «Alloy».\nMUTP усталено змінює це на «Сплав». Ви можете повернути оригінальний переклад.",
             "rpo.mutp.textCategory.create_feets.splav": "Сплав",

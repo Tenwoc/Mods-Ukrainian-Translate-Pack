@@ -11,8 +11,8 @@ navigation:
 
 Ось декілька прикладів:
 
-- <ItemLink id="interface" />
-- <ItemLink id="import_bus" />
-- <ItemLink id="storage_bus" />
-- <ItemLink id="pattern_provider" />
-- <ItemLink id="drive" />
+*   <ItemLink id="interface" />
+*   <ItemLink id="import_bus" />
+*   <ItemLink id="storage_bus" />
+*   <ItemLink id="pattern_provider" />
+*   <ItemLink id="drive" />

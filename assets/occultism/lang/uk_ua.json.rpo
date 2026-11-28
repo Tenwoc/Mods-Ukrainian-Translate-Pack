@@ -1,4 +1,0 @@
-{
-    condition: "textCategory.occultism_new.old",
-    fallback: "assets/occultism/lang/alt26/uk_ua.json"
-}
