@@ -125,15 +125,15 @@
 
   "effect.simplyswords.wildfire.description": "Надає шанс при попаданні підпалити всіх найближчих сутностей того ж типу, що й ваша ціль (Принаймні повинен так працювати)",
   "effect.simplyswords.storm.description": "Невикористаний ефект. Я не впевнений, чи буде він випущений. ;)",                       
-  "effect.simplyswords.freeze.description": "Змушує ціль замерзнути і не дає їй змогу рухатися.",
+  "effect.simplyswords.freeze.description": "Змушує ціль замерзнути і не дає їй рухатися.",
   "effect.simplyswords.ward.description": "Надає пульсуюче поглинання відносно залишкового здоров'я.",
   "effect.simplyswords.immolation.description": "Періодично завдає шкоди цілі та навколишнім ворогам. Вихідна шкода залежить від поточного здоров'я.",
-  "effect.simplyswords.echo.description": "Із затримкою завдає магічну шкоду.",
-  "effect.simplyswords.onslaught.description": "Надає пульсуючу швидкість, але накладає слабкість, коли закінчується.",
+  "effect.simplyswords.echo.description": "Із затримкою завдає магічної шкоди.",
+  "effect.simplyswords.onslaught.description": "Надає пульсуючу квапливість, але накладає слабкість, коли закінчується.",
   "effect.simplyswords.battle_fatigue": "Бойова втома",
   "effect.simplyswords.battle_fatigue.description": "Запобігає падінню іншого штандарту протягом певного часу.",
   "effect.simplyswords.fatal_flicker": "Фатальне мерехтіння",
-  "effect.simplyswords.fatal_flicker.description": "Оновлює час відновлення здатності ривка Шепіту вітру.",
+  "effect.simplyswords.fatal_flicker.description": "Оновлює час відновлення здатності ривка Шепоту вітру.",
 
   "effect.mutantmonsters.chemical_x.description": "50% шанс перетворитися на мутанта в кінці ефекту (якщо доступно). В іншому випадку — смерть. Не впливає на гравців.",
 
@@ -142,7 +142,7 @@
   "effect.enlightened_end.suffocation.description": "Повільно висмоктує кисень, як при утопленні.",
   "effect.enlightened_end.burdened.description": "Значно збільшує швидкість падіння.",
   "effect.enlightened_end.bouncy.description": "Змушує відскакувати від певних блоків, нівелюючи при цьому шкоду від падіння.",
-  "effect.enlightened_end.vitality.description": "Запобігає та усуває ефекти Отруєння, Висушування та Нудоти.",
+  "effect.enlightened_end.vitality.description": "Усуває та захищає від ефектів отруєння, висушування та нудоти.",
   "effect.enlightened_end.radiation_resistance.description": "Забезпечує стійкість до радіації.",
   "effect.enlightened_end.enderstride.description": "Випадково телепортує до місця, куди дивиться ціль.",
   "effect.enlightened_end.frigid.description": "Змушує замерзнути.",
