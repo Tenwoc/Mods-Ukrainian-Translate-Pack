@@ -1,21 +1,21 @@
 {
-  "name": "Bee Cage",
+  "name": "Клітка для бджіл",
   "icon": "productivebees:bee_cage",
   "category": "productivebees:items",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:bee_cage",
-      "text": "A bee cage can be used to capture bees for storing or for transport. To catch a bee simply right click the bee with the cage. Right click the filled cage on the ground to release the bee again.$(br2)Make sure to always keep a few cages on you when travelling in case you come across an interesting bee."
+      "text": "Клітку для бджіл можна використовувати для вилову бджіл з метою зберігання або транспортування. Щоб зловити бджолу, просто клацніть по ній ПКМ з кліткою в руці. Клацніть заповненою кліткою по землі ПКМ, щоб знову випустити бджолу.$(br2)Завжди тримайте при собі кілька кліток під час подорожей на випадок, якщо натрапите на цікаву бджолу."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "productivebees:bee_cage",
-      "text": "Easy to get early in the game"
+      "text": "Лего отримати на ранній стадії гри"
     },
     {
       "type": "patchouli:text",
-      "text": "Releasing a bee on a valid flower block will set the bees flower position to that block. Similarly, releasing a bee on a valid hive or nest while sneaking will set the bees home position to that hive or nest."
+      "text": "Якщо випустити бджолу на відповідний блок квітки, її положення квітки встановиться на цей блок. Так само якщо крадькома випустити бджолу на відповідний вулик або гніздо, ви встановите домашнє положення бджоли на цей вулик чи гніздо."
     }
   ]
 }

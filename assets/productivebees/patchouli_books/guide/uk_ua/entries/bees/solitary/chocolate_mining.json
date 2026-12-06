@@ -1,5 +1,5 @@
 {
-  "name": "Chocolate Mining Bee",
+  "name": "Шоколадна бджола-землерийка",
   "icon": "productivebees:spawn_egg_chocolate_mining_bee",
   "read_by_default": true,
   "sortnum": 5,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Chocolate Mining Bee",
+      "title": "Шоколадна бджола-землерийка",
       "text": "[Andrena scotica]",
       "anchor": "chocolate_mining"
     },

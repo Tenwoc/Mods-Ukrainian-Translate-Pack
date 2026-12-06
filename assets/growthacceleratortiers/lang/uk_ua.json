@@ -36,7 +36,7 @@
   "key.growthacceleratortiers.categories": "Growth Accelerator Tiers",
   "key.growthacceleratortiers.modifier": "Модифікатор",
   "tooltip.growthacceleratortiers.boosted_growth_accelerator": "Швидше за ваш звичайний прискорювач росту",
-  "tooltip.growthacceleratortiers.change_direction": "Застосуйте по ньому модифікатор спрямування, щоби змінити спрямування",
+  "tooltip.growthacceleratortiers.change_direction": "Застосуйте на ньому модифікатор спрямування, щоби змінити спрямування",
   "tooltip.growthacceleratortiers.conflicted": "Прискорювачі конфліктують!",
   "tooltip.growthacceleratortiers.cranked_growth_accelerator": "Не з'єднується з мережею, працює тільки від дерев'яного кривошипа",
   "tooltip.growthacceleratortiers.directional_growth_accelerator": "Змушує друзи рости у певному напрямку, устелено вверх"

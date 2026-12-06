@@ -1,13 +1,13 @@
 {
-  "name": "Ghostly Bee",
+  "name": "Примарна бджола",
   "icon": "minecraft:ghast_tear",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Ghostly Bee",
-      "text": "Found living in soul sand nests in the nether. Ghostly Bees prefer pollinating nearby soul sand.",
+      "title": "Примарна бджола",
+      "text": "Живе в гніздах із піску душ у Незері. Примарні бджоли полюбляють запилювати пісок душ поблизу.",
       "anchor": "ghostly"
     },
     {

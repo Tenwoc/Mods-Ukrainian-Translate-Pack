@@ -1,0 +1,35 @@
+{
+  "name": "Азалія",
+  "icon": "minecraft:flowering_azalea",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Azalea",
+      "tree_sapling": "minecraft:flowering_azalea"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Азалія — це рідкісне дерево, яке може з'являтися над біомом пишних печер, позначаючи його присутність на поверхні. Воно пускає своє коріння глибоко під землю, прямо в печеру знизу.",
+      "url": "https://minecraft.wiki/w/Azalea_tree",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Азалії — це квітучі кущі з роду рододендрон (Rhododendron). Азалії цвітуть навесні, а їхні квіти часто тримаються кілька тижнів. Акації тіньовитривалі та полюбляють рости біля дерев або під ними. Вони належать до родини вересових (Ericaceae). Любителі рослин займаються селекцією азалій уже сотні років.",
+      "url": "https://en.wikipedia.org/wiki/Azalea",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/azalea_shrub.png",
+        "bonsaitrees4:textures/patchouli/azalea_flower.png",
+        "bonsaitrees4:textures/patchouli/azalea_garden.png"
+      ]
+    }
+  ]
+}

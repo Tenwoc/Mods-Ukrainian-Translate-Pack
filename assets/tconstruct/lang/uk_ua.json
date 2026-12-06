@@ -702,7 +702,7 @@
   "fluid.tconstruct.molten_copper": "Розтоплена мідь",
   "fluid.tconstruct.flowing_molten_copper": "Текуча розтоплена мідь",
   "item.tconstruct.molten_copper_bucket": "Відро розтопленої міді",
-  "fluid.tconstruct.molten_copper.fluid_effect": "Розтоплена ​​мідь придатна для значного запасання повітря у тривалих підводних подорожах.",
+  "fluid.tconstruct.molten_copper.fluid_effect": "Розтоплена мідь придатна для значного запасання повітря у тривалих підводних подорожах.",
 
   "block.tconstruct.molten_cobalt_fluid": "Розтоплений кобальт",
   "fluid.tconstruct.molten_cobalt": "Розтоплений кобальт",
@@ -829,7 +829,7 @@
   "fluid.tconstruct.molten_platinum": "Розтоплена платина",
   "fluid.tconstruct.flowing_molten_platinum": "Текуча розтоплена платина",
   "item.tconstruct.molten_platinum_bucket": "Відро розтопленої платини",
-  "fluid.tconstruct.molten_platinum.fluid_effect": "Не впевнений, навіщо розтоплена ​​платина уповільнює швидкість добування ваших ворогів, але ви, ймовірно, можете розібратися, як це працює.",
+  "fluid.tconstruct.molten_platinum.fluid_effect": "Не впевнений, навіщо розтоплена платина уповільнює швидкість добування ваших ворогів, але ви, ймовірно, можете розібратися, як це працює.",
 
   "block.tconstruct.molten_tungsten_fluid": "Розтоплений вольфрам",
   "fluid.tconstruct.molten_tungsten": "Розтоплений вольфрам",
@@ -868,13 +868,13 @@
   "fluid.tconstruct.molten_bronze": "Розтоплена бронза",
   "fluid.tconstruct.flowing_molten_bronze": "Текуча розтоплена бронза",
   "item.tconstruct.molten_bronze_bucket": "Відро розтопленої бронзи",
-  "fluid.tconstruct.molten_bronze.fluid_effect": "Розтоплена ​​бронза – ідеальна темно-коричнева суміш, коли потрібно триматися подалі від битв та відлякувати фантомів.",
+  "fluid.tconstruct.molten_bronze.fluid_effect": "Розтоплена бронза – ідеальна темно-коричнева суміш, коли потрібно триматися подалі від битв та відлякувати фантомів.",
 
   "block.tconstruct.molten_brass_fluid": "Розтоплена латунь",
   "fluid.tconstruct.molten_brass": "Розтоплена латунь",
   "fluid.tconstruct.flowing_molten_brass": "Текуча розтоплена латунь",
   "item.tconstruct.molten_brass_bucket": "Відро розтопленої латуні",
-  "fluid.tconstruct.molten_brass.fluid_effect": "Розтоплена ​​латунь допомагає вам протистояти жару, а другий ковток безплатний, якщо ви правильно розрахуєте час.",
+  "fluid.tconstruct.molten_brass.fluid_effect": "Розтоплена латунь допомагає вам протистояти жару, а другий ковток безплатний, якщо ви правильно розрахуєте час.",
 
   "block.tconstruct.molten_electrum_fluid": "Розтоплений електрум",
   "fluid.tconstruct.molten_electrum": "Розтоплений електрум",
@@ -904,7 +904,7 @@
   "fluid.tconstruct.molten_steel": "Розтоплена сталь",
   "fluid.tconstruct.flowing_molten_steel": "Текуча розтоплена сталь",
   "item.tconstruct.molten_steel_bucket": "Відро розтопленої сталі",
-  "fluid.tconstruct.molten_steel.fluid_effect": "Розтоплена ​​сталь дає вам змогу розчищати ворогів навколо вас або розкидати скупчення ворогів.",
+  "fluid.tconstruct.molten_steel.fluid_effect": "Розтоплена сталь дає вам змогу розчищати ворогів навколо вас або розкидати скупчення ворогів.",
 
   "_comment": "Thermal Alloys",
 

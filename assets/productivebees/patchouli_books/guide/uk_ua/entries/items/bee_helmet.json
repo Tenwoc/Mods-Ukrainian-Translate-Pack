@@ -1,12 +1,12 @@
 {
-  "name": "Bee Helmet",
+  "name": "Бджолиний шолом",
   "icon": "productivebees:bee_nest_diamond_helmet",
   "category": "productivebees:items",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:bee_nest_diamond_helmet",
-      "text": "Press-fit a bee nest on your pretty diamond helmet to get it all sticky. Bees in the nest will surely become accustomed to you and might even defend your when you are in peril. Wearing this garment will also show your well intentions to other bees and keep them from attacking you."
+      "text": "Начепіть бджолине гніздо на свій гарненький алмазний шолом, щоб він увесь став липким. Бджоли в гнізді обов'язково звикнуть до вас і можуть навіть захистити, коли ви будете в небезпеці. Носіння цього убору також покаже ваші добрі наміри іншим бджолам і не дасть їм напасти на вас."
     },
     {
       "type": "patchouli:crafting",

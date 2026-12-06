@@ -53,7 +53,7 @@ navigation:
   </BoxAnnotation>
 
   <BoxAnnotation color="#dddddd" min="4 5 0" max="4.3 4 1" thickness=".05">
-        (5) Шина експорту №3: ​​Відфільтрована на кристал істинного кварцу, має 2 картки прискорення
+        (5) Шина експорту №3: Відфільтрована на кристал істинного кварцу, має 2 картки прискорення
         <Row><ItemImage id="certus_quartz_crystal" scale="2" /> <ItemImage id="speed_card" scale="2" /></Row>
   </BoxAnnotation>
 

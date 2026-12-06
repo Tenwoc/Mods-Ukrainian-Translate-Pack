@@ -1,5 +1,5 @@
 {
-  "name": "Green Carpenter Bee",
+  "name": "Зелена ксилокопа",
   "icon": "productivebees:spawn_egg_green_carpenter_bee",
   "read_by_default": true,
   "sortnum": 3,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Green Carpenter Bee",
+      "title": "Зелена ксилокопа",
       "text": "[Xylocopa aerata]",
       "anchor": "green_carpenter"
     },

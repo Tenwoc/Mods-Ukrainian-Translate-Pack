@@ -1,18 +1,18 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: Кристалічний збирач
-  icon: extendedae:crystal_assembler
+    parent: epp_intro/epp_intro-index.md
+    title: Кристалічний збирач
+    icon: extendedae:crystal_assembler
 categories:
-  - extended foundation
+- extended foundation
 item_ids:
-  - extendedae:crystal_assembler
+- extendedae:crystal_assembler
 ---
 
 # Кристалічний збирач
 
 <Row>
-<BlockImage id="extendedae:crystal_assembler" scale="8"></BlockImage>
+<BlockImage id="extendedae:crystal_assembler" p:working="true" scale="8"></BlockImage>
 </Row>
 
 Розширені пристрої ExtendedAE занадто складні для створення на верстаку — вам знадобиться кристалічний збирач для створення більшості з них.

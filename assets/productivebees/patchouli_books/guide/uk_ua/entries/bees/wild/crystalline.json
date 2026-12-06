@@ -1,13 +1,13 @@
 {
-  "name": "Crystalline Bee",
+  "name": "Кришталева бджола",
   "icon": "minecraft:quartz",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Crystalline Bee",
-      "text": "Found living in nether quartz nests in the nether. Crystalline Bees prefer pollinating something containing or made from nether quartz..",
+      "title": "Кришталева бджола",
+      "text": "Живе у кварцових гніздах в Незері. Кристалічні бджоли полюбляють запилювати те, що містить кварц Незеру або виготовлене з нього.",
       "anchor": "crystalline"
     },
     {

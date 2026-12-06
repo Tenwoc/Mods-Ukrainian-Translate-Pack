@@ -48,7 +48,7 @@
   "message.rftoolsbase.machine_infuser.gold": "Бонус для інфузії: зменшене енергоспоживання",
 
   "message.rftoolsbase.filter_module.header": "Цей модуль фільтру використовується в різних місцях (XNet, сховище, будівельник, майструвач тощо). Він може вказати блоку обробляти лише певні предмети",
-  "message.rftoolsbase.filter_module.gold": "Застосуйте крадькома по містилу, щоб налаштувати модуль на основі його вмісту, або застосуйте по блоку, щоб додати його до фільтра",
+  "message.rftoolsbase.filter_module.gold": "Застосуйте крадькома на містилі, щоб налаштувати модуль на основі його вмісту, або застосуйте на блоці, щоб додати його до фільтра",
   "message.rftoolsbase.filter_module.info": "Режим: ",
 
   "message.rftoolsbase.manual.header": "Цей посібник є інструкцією для всіх технологічних модів серії RFTools",
@@ -59,12 +59,12 @@
   "message.rftoolsbase.tablet_filled.header": "Планшет, який можна використовувати для пошуку віддалених інтерфейсів та інформації",
   "message.rftoolsbase.tablet_filled.gold": "Планшет з інформацією: застосуйте для виклику інформаційного інтерфейсу, застосуйте крадькома для виклику інтерфейсу планшета",
 
-  "message.rftoolsbase.smartwrench.header": "Основний розумний ключ. Застосуйте по повітрю, щоб змінити режим",
+  "message.rftoolsbase.smartwrench.header": "Основний розумний ключ. Використайте по повітрю, щоб змінити режим",
   "message.rftoolsbase.smartwrench.gold": "Використовуйте як звичайний ключ: ПКМ крадькома, щоб підбирати та ПКМ, щоб обертати",
   "message.rftoolsbase.smartwrench.info1": "Режим: ",
   "message.rftoolsbase.smartwrench.info2": "Блок: ",
 
-  "message.rftoolsbase.smartwrench_select.header": "Основний розумний ключ. Застосуйте по повітрю, щоб змінити режим",
+  "message.rftoolsbase.smartwrench_select.header": "Основний розумний ключ. Використайте по повітрю, щоб змінити режим",
   "message.rftoolsbase.smartwrench_select.gold": "Використовувати як обирач блоків: ПКМ крадькома, щоб вибрати основний блок, і ПКМ, щоб зв'язати інші блоки з основним",
   "message.rftoolsbase.smartwrench_select.info1": "Режим: ",
   "message.rftoolsbase.smartwrench_select.info2": "Блок: ",

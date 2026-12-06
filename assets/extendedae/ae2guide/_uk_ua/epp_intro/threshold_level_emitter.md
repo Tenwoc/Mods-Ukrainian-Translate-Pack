@@ -1,15 +1,15 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: ME Пороговий випромінювач рівня
-  icon: extendedae:threshold_level_emitter
+    parent: epp_intro/epp_intro-index.md
+    title: МЕ Пороговий випромінювач рівня
+    icon: extendedae:threshold_level_emitter
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:threshold_level_emitter
+- extendedae:threshold_level_emitter
 ---
 
-# ME Пороговий випромінювач рівня
+# МЕ Пороговий випромінювач рівня
 
 <GameScene zoom="8" background="transparent">
   <ImportStructure src="../structure/cable_threshold_level_emitter.snbt"></ImportStructure>

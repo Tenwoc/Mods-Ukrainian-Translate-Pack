@@ -1,12 +1,12 @@
 {
-  "name": "Advanced Hives",
+  "name": "Вдосконалені вулики",
   "icon": "productivebees:advanced_oak_beehive",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:advanced_oak_beehive",
-      "text": "$(l:hives/advanced_hives)See the chapter on advanced hives$(/l)."
+      "text": "$(l:hives/advanced_hives)Дивіться розділ про вдосконалені вулики$(/l)."
     }
   ]
 }

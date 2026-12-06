@@ -1,27 +1,27 @@
 {
-  "name": "Getting Started",
+  "name": "З чого почати",
   "icon": "minecraft:writable_book",
   "category": "productivebees:guide",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Productive Bees builds on top of vanilla bees. Some understanding of the vanilla system is assumed in this guide."
+      "text": "Productive Bees базується на звичайних ванільних бджолах. Цей посібник передбачає базове розуміння ванільної системи бджільництва."
     },
     {
       "type": "patchouli:text",
-      "text": "In addition to vanilla bees you'll come across a range of new bees living in well hidden $(l:hives/nests)nests$(/l) in different biomes around the overworld. These bees are solitary meaning they will not live in a hive. However, their genetics allow for breeding different types of bees, plus they look cool."
+      "text": "Окрім звичайних бджіл, ви зустрінете безліч нових видів, які живуть у добре прихованих $(l:hives/nests)гніздах$(/l) у різних біомах Верхнього світу. Ці бджоли є одиначками, тобто не живуть у вуликах. Проте їхня генетика дозволяє схрещувати різні види бджіл, та й виглядають вони чудово."
     },
     {
       "type": "patchouli:text",
-      "text": "First thing you need to find is a vanilla bee nest to get some honey bottles and honeycombs. The honey bottles are needed to craft $(l:items/bee_cage)Bee Cages$(/l) which makes it much easier to transport bees to your home."
+      "text": "Перше, що вам потрібно знайти — це ванільне бджолине гніздо, щоб отримати пляшки меду і стільники. Пляшки меду потрібні для створення $(l:items/bee_cage)кліток для бджіл$(/l), які значно спрощують транспортування бджіл до вашої оселі."
     },
     {
       "type": "patchouli:text",
-      "text": "Once you've collected enough honeycombs, build yourself an $(l:hives/advanced_hives)advanced beehive$(/l) and an $(l:hives/expansion_boxes)expansion box$(/l). The $(l:hives/advanced_hives)advanced beehive$(/l) allows you to look inside and keep an eye on your bees and what they produce."
+      "text": "Зібравши достатньо стільників, створіть собі $(l:hives/advanced_hives)вдосконалений вулик$(/l) та $(l:hives/expansion_boxes)надставку$(/l). $(l:hives/advanced_hives)Вдосконалений вулик$(/l) дає можливість зазирнути всередину та стежити за бджолами й тим, що вони виробляють."
     },
     {
       "type": "patchouli:text",
-      "text": "Some bees can only be found in other dimensions or obtained through breeding. Use JEI to look up the breeding recipes so you know which bees you need to find."
+      "text": "Деяких бджіл можна знайти лише в інших вимірах або отримати шляхом схрещування. Скористайтеся JEI, щоб переглянути рецепти розведення й дізнатися, яких бджіл вам потрібно шукати."
     }
   ]
 }

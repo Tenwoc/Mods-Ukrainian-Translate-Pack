@@ -1,5 +1,5 @@
 {
-  "name": "Mason Bee",
+  "name": "Бджола-осмія",
   "icon": "productivebees:spawn_egg_mason_bee",
   "read_by_default": true,
   "sortnum": 8,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Mason Bee",
+      "title": "Бджола-осмія",
       "text": "[Osmia lignaria]",
       "anchor": "mason"
     },

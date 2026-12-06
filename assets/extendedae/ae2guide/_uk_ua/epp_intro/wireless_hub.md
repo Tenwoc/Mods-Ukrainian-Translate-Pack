@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: МЕ Бездротовий хаб
-  icon: extendedae:wireless_hub
+    parent: epp_intro/epp_intro-index.md
+    title: МЕ Бездротовий хаб
+    icon: extendedae:wireless_hub
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:wireless_hub
+- extendedae:wireless_hub
 ---
 
 # МЕ Бездротовий хаб

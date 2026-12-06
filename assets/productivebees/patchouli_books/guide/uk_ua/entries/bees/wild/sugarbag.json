@@ -1,13 +1,13 @@
 {
-  "name": "Sugarbag Bee",
+  "name": "Цукровкова бджола",
   "icon": "minecraft:cocoa_beans",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Sugarbag Bee",
-      "text": "This little warm and moist bee can bee found in tropical areas. It produces a special type of super delicious comb.$(br)It can find it's way into cocoa beans even when grown outside of their natural climate.",
+      "title": "Цукровкова бджола",
+      "text": "Цю малу бджолу, що любить тепло й вологу, можна знайти в тропіках. Вона виробляє особливі, надзвичайно смачні стільники.$(br)Вона може знайти шлях до какао-бобів, навіть якщо вони вирощені за межами природного клімату.",
       "anchor": "sugarbag"
     },
     {

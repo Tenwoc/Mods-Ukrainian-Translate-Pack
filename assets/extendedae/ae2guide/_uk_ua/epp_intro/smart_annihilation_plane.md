@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: МЕ Розумна площина руйнування
-  icon: extendedae:smart_annihilation_plane
+    parent: epp_intro/epp_intro-index.md
+    title: МЕ Розумна площина руйнування
+    icon: extendedae:smart_annihilation_plane
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:smart_annihilation_plane
+- extendedae:smart_annihilation_plane
 ---
 
 # МЕ Розумна площина руйнування

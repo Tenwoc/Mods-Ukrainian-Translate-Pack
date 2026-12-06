@@ -1,5 +1,5 @@
 {
-  "name": "Dye Bee",
+  "name": "Барвникова бджола",
   "icon": "minecraft:red_dye",
   "read_by_default": true,
   "sortnum": 6,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Dye Bee",
-      "text": "Produces dye based on the flower it has pollinated."
+      "title": "Барвникова бджола",
+      "text": "Виробляє барвник залежно від квітки, яку вона запилила."
     },
     {
       "type": "patchouli:entity",

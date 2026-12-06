@@ -1,5 +1,5 @@
 {
-  "name": "Lumber Bee",
+  "name": "Бджола-лісовик",
   "icon": "minecraft:wooden_axe",
   "read_by_default": true,
   "sortnum": 3,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Lumber Bee",
-      "text": "Nibble on nearby wood and collects it in its hive."
+      "title": "Бджола-лісовик",
+      "text": "Обгризає деревину поблизу та збирає її у свій вулик."
     },
     {
       "type": "patchouli:entity",

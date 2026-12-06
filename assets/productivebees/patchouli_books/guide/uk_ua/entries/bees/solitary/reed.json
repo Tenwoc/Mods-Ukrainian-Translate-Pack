@@ -1,5 +1,5 @@
 {
-  "name": "Reed Bee",
+  "name": "Очеретяна бджола",
   "icon": "productivebees:spawn_egg_reed_bee",
   "read_by_default": true,
   "sortnum": 11,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Reed Bee",
+      "title": "Очеретяна бджола",
       "text": "[Exoneura robusta]",
       "anchor": "reed"
     },

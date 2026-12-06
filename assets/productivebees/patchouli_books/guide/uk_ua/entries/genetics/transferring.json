@@ -1,15 +1,15 @@
 {
-  "name": "Transferring Genes",
+  "name": "Перенесення генів",
   "icon": "productivebees:gene",
   "category": "productivebees:genetics",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "To transfer genes to a bee you will need to combine the gene with a honey treat. Feed the honey treat to the bee and it will have a chance, based on the purity of the gene, to acquire the new attribute."
+      "text": "Щоб перенести гени бджолі, вам потрібно поєднати ген із медовим смаколиком. Згодуйте його бджолі, і вона матиме шанс, залежно від чистоти гена, набути нового атрибута. Ген зі 100%-ою чистотою гарантовано передасть атрибути бджолі."
     },
     {
       "type": "patchouli:text",
-      "text": "The purity of the gene can be increased by combining two of the same genes or by putting more of the same gene onto a treat."
+      "text": "Чистоту гена можна підвищити, об'єднавши два однакових гени або помістивши більше однакових генів на смаколик."
     }
   ]
 }

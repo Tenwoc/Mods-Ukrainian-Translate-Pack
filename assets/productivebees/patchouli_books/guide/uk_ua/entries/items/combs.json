@@ -1,11 +1,11 @@
 {
-  "name": "Combs",
+  "name": "Стільники",
   "icon": "minecraft:honeycomb",
   "category": "productivebees:items",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bees living in advanced beehives will produce resource combs which can be put into a centrifuge to extract resources.$(br)Combs can also be compressed into comb blocks for easier storage."
+      "text": "Бджоли, які живуть у вдосконалених вуликах, вироблятимуть ресурсні стільники, які можна помістити в центрифугу для видобутку ресурсів.$(br)Стільники також можна стискати в блоки стільників для зручнішого зберігання."
     }
   ]
 }

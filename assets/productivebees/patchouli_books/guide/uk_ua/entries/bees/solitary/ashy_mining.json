@@ -1,5 +1,5 @@
 {
-  "name": "Ashy Mining Bee",
+  "name": "Попеляста бджола-землерийка",
   "icon": "productivebees:spawn_egg_ashy_mining_bee",
   "read_by_default": true,
   "sortnum": 1,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Ashy Mining Bee",
+      "title": "Попеляста бджола-землерийка",
       "text": "[Andrena cineraria]",
       "anchor": "ashy_mining"
     },

@@ -1,0 +1,35 @@
+{
+  "name": "Мангрове дерево",
+  "icon": "minecraft:mangrove_propagule",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Mangrove",
+      "tree_sapling": "minecraft:mangrove_propagule"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Мангрове дерево — це дерево з великою кроною та системою повітряних коренів, що зустрічається в мангрових болотах. Вони можуть рости у воді або на суходолі, а їхня деревина має яскраво-червоний колір.",
+      "url": "https://minecraft.wiki/w/Mangrove",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Мангр — це чагарник або дерево, що росте переважно в прибережних солоних або солонуватих водах. Мангри ростуть в екваторіальному кліматі, зазвичай уздовж узбереж і припливних річок. Вони мають особливі пристосування для поглинання додаткового кисню та виведення солі, що дозволяє їм витримувати умови, згубні для більшості рослин.",
+      "url": "https://en.wikipedia.org/wiki/Mangrove",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/mangrove_tree.png",
+        "bonsaitrees4:textures/patchouli/mangrove_roots.png",
+        "bonsaitrees4:textures/patchouli/mangrove_leaves.png"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "name": "Nomad Bee",
+  "name": "Бджола-кочівка",
   "icon": "productivebees:spawn_egg_nomad_bee",
   "read_by_default": true,
   "sortnum": 10,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Nomad Bee",
+      "title": "Бджола-кочівка",
       "text": "[Nomada marshamella]",
       "anchor": "nomad"
     },

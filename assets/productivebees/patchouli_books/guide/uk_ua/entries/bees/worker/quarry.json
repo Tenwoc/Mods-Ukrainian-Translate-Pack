@@ -1,5 +1,5 @@
 {
-  "name": "Quarry Bee",
+  "name": "Бджола-кам'яник",
   "icon": "minecraft:wooden_pickaxe",
   "read_by_default": true,
   "sortnum": 4,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Quarry Bee",
-      "text": "Nibble on nearby stone, sand or gravel and collects stone chips in its hive. Stone chips can be crafted into its counterpart block."
+      "title": "Бджола-кам'яник",
+      "text": "Обгризає камінь, пісок або гравій поблизу та збирає їх у свій вулик."
     },
     {
       "type": "patchouli:entity",

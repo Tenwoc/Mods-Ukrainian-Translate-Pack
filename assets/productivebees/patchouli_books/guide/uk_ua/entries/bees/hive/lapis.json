@@ -1,13 +1,13 @@
 {
-  "name": "Lapis Bee",
+  "name": "Лазуритова бджола",
   "icon": "minecraft:lapis_lazuli",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Lapis Bee",
-      "text": "Bred from a $(l:bees/hive/redstone)Redstone Bee$(/l) and a $(l:bees/solitary/blue_banded)Blue Banded Bee$(/l).",
+      "title": "Лазуритова бджола",
+      "text": "Виводиться схрещуванням $(l:bees/hive/redstone)редстоунової бджоли$(/l) та $(l:bees/solitary/blue_banded)бджоли-синьосмужки$(/l).",
       "anchor": "lapis"
     },
     {

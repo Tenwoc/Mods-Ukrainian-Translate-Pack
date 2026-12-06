@@ -1,12 +1,12 @@
 {
-  "name": "Nest Locator",
+  "name": "Гніздошукач",
   "icon": "productivebees:nest_locator",
   "category": "productivebees:items",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:nest_locator",
-      "text": "Can hone in on the faint buzzing of nearby nests. Shift right click the locator on a nest or a block of the type of nest you want to find. If you want to find a sand nest you can either right click a sand nest or a sand block. Right clicking again will locate any nearby nests of that type."
+      "text": "Може налаштовуватися на слабке дзижчання найближчих гнізд. Застосуйте крадькома гніздошукач на гнізді або блоці того типу гнізда, яке ви хочете знайти. Якщо ви хочете знайти піщане гніздо, можна клацнути ПКМ або по піщаному гнізду, або по блоку піску. Повторне клацання ПКМ знайде будь-які найближчі гнізда цього типу."
     },
     {
       "type": "patchouli:crafting",

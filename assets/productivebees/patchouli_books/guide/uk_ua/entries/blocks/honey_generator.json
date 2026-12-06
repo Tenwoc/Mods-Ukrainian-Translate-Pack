@@ -1,16 +1,16 @@
 {
-  "name": "Honey Generator",
+  "name": "Медовий генератор",
   "icon": "productivebees:honey_generator",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:honey_generator",
-      "text": "Burns honey to produce power. Honey can be piped in or honey bottles, blocks and buckets can be added in the GUI"
+      "text": "Спалює мед для виробництва енергії. Мед можна подавати трубами або завантажувати пляшечки з медом, блоки й відра через інтерфейс"
     },
     {
       "type": "patchouli:text",
-      "text": "A Honey Generator accepts two upgrades; A $(l:items/upgrades#productivity)Productivity upgrade$(/l) will lower the honey consumption. $(l:items/upgrades#speed)Speed upgrade$(/l) will increase the...speed."
+      "text": "Медовий генератор підтримує два модифікатори: $(l:items/upgrades#productivity)модифікатор: продуктивність$(/l) зменшить споживання меду, а $(l:items/upgrades#speed)модифікатор: швидкість$(/l) збільшить… швидкість."
     }
   ]
 }

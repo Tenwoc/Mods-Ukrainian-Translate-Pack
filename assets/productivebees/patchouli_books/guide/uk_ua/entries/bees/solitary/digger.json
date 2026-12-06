@@ -1,5 +1,5 @@
 {
-  "name": "Digger Bee",
+  "name": "Бджола-копач",
   "icon": "productivebees:spawn_egg_digger_bee",
   "read_by_default": true,
   "sortnum": 6,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Digger Bee",
+      "title": "Бджола-копач",
       "text": "[Anthophora urbana]",
       "anchor": "digger"
     },

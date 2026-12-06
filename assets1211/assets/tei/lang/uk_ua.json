@@ -2416,7 +2416,7 @@
   "jei.tooltip.liquid.flowing": "%s (рідина)",
   "jei.tooltip.transfer": "Перемістити предмети",
   "jei.tooltip.recipe.tag": "Приймає теґи: %s",
-  "jei.tooltip.recipe.slot.options": "Утримуйте кнопку, щоб%s закріпити цю підказку, а потім натисніть на складник, щоб переглянути рецепти.",
+  "jei.tooltip.recipe.slot.options": "Утримуйте %s, щоб закріпити цю підказку, а потім натисніть на складник, щоб переглянути рецепти.",
   "jei.tooltip.item.colors": "Кольори: %s",
   "jei.tooltip.item.search.aliases": "Пошук псевдонімів:",
   "jei.tooltip.shapeless.recipe": "Безформний рецепт",

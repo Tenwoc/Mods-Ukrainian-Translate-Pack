@@ -1,16 +1,16 @@
 {
-  "name": "Catcher",
+  "name": "Ловець",
   "icon": "productivebees:catcher",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:catcher",
-      "text": "Load it up with cages and it will catch any bee flying over it. You can put a flower or $(l:blocks/feeder)feeding slab$(/l) on top to attract bees."
+      "text": "Завантажте його клітками, і він ловитиме будь-яку бджолу, що пролітає над ним. Зверху можна поставити квітку або $(l:blocks/feeder)годівельну плиту$(/l), щоб приваблювати бджіл."
     },
     {
       "type": "patchouli:text",
-      "text": "The Catcher accepts three upgrades; A $(l:items/upgrades#babee)BaBee upgrade$(/l) will filter out adult bees and only catch BaBees. $(l:items/upgrades#filter)Filter upgrade$(/l) will make catch only the bees on the filter. A $(l:items/upgrades#range)Range upgrade$(/l) will increase the range. Multiple Range upgrades can be installed."
+      "text": "Ловець підтримує три модифікатори: $(l:items/upgrades#babee)модифікатор: бджоленя$(/l) відфільтровуватиме дорослих бджіл і ловитиме лише бджоленят; $(l:items/upgrades#filter)модифікатор: фільтр$(/l) дозволить ловити тільки бджіл із фільтра; $(l:items/upgrades#range)модифікатор: діапазон$(/l) збільшить дальність дії. Можна встановити кілька модифікаторів діапазону."
     }
   ]
 }

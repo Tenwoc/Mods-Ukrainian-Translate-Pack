@@ -1,0 +1,35 @@
+{
+  "name": "Дуб",
+  "icon": "minecraft:oak_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Oak",
+      "tree_sapling": "minecraft:oak_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Дуб — найпоширеніше дерево в грі, яке зустрічається в різноманітних біомах і представлене в кількох варіантах. Дуби бувають декількох різновидів із відмінними властивостями.",
+      "url": "https://minecraft.wiki/w/Oak",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Дуби — це листяні дерева або чагарники роду Quercus родини букових. Вони мають спірально розташовані листки, часто з лопатевими краями, і горіх, званий жолудем. Вони широко поширені в Північній півкулі. З екологічного погляду дуби є ключовими видами в середовищах існування від середземноморських напівпустель до субтропічних дощових лісів.",
+      "url": "https://en.wikipedia.org/wiki/Oak",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/oak_tree.png",
+        "bonsaitrees4:textures/patchouli/oak_acorns.png",
+        "bonsaitrees4:textures/patchouli/oak_tree_2.png"
+      ]
+    }
+  ]
+}

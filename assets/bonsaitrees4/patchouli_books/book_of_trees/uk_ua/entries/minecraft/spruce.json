@@ -1,0 +1,35 @@
+{
+  "name": "Смерека",
+  "icon": "minecraft:spruce_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Spruce",
+      "tree_sapling": "minecraft:spruce_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Смереки (ялини та сосни) — це дерева з темною корою та коричневою деревиною. Закономірності їхнього росту й вимоги подібні до берез, хоча зовні вони відрізняються. Здебільшого вони зустрічаються в біомі тайги.",
+      "url": "https://minecraft.wiki/w/Spruce",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Смерека — це дерево роду Picea, який налічує близько 40 видів хвойних вічнозелених дерев родини соснових (Pinaceae), поширених у помірних і бореальних (тайгових) регіонах Землі. Ялини — це великі дерева заввишки приблизно від 20 до 60 м (близько 60–200 футів) у зрілому віці, з кільчастим розгалуженням і конічною формою.",
+      "url": "https://en.wikipedia.org/wiki/Spruce",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/spruce_tree.png",
+        "bonsaitrees4:textures/patchouli/spruce_forest.png",
+        "bonsaitrees4:textures/patchouli/spruce_needles.png"
+      ]
+    }
+  ]
+}

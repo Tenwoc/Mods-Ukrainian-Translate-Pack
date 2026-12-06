@@ -1,5 +1,5 @@
 {
-  "name": "Blue Banded Bee",
+  "name": "Бджола-синьосмужка",
   "icon": "productivebees:spawn_egg_blue_banded_bee",
   "read_by_default": true,
   "sortnum": 2,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Blue Banded Bee",
+      "title": "Бджола-синьосмужка",
       "text": "[Amegilla cingulata]",
       "anchor": "blue_banded"
     },

@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: Ентроїзований злиток
-  icon: extendedae:entro_ingot
+    parent: epp_intro/epp_intro-index.md
+    title: Ентроїзований злиток
+    icon: extendedae:entro_ingot
 categories:
-  - entro system
+- entro system
 item_ids:
-  - extendedae:entro_ingot
+- extendedae:entro_ingot
 ---
 
 # Ентроїзований злиток

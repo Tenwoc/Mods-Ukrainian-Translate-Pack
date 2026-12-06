@@ -1,13 +1,13 @@
 {
-  "name": "Iron Bee",
+  "name": "Залізна бджола",
   "icon": "minecraft:iron_ingot",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Iron Bee",
-      "text": "Bred from a $(l:bees/wild/crystalline)Crystalline Bee$(/l) and an $(l:bees/solitary/ashy_mining)Ashy Mining Bee$(/l).",
+      "title": "Залізна бджола",
+      "text": "Виводиться схрещуванням $(l:bees/wild/crystalline)кришталевої бджоли$(/l) та $(l:bees/solitary/ashy_mining)попелястої бджоли-землерийки$(/l).",
       "anchor": "iron"
     },
     {

@@ -1,13 +1,13 @@
 {
-  "name": "Blazing Bee",
+  "name": "Пломенева бджола",
   "icon": "minecraft:blaze_powder",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Blazing Bee",
-      "text": "Bred from a $(l:bees/wild/magmatic)Magmatic Bee$(/l) and a $(l:bees/solitary/nomad)Nomad Bee$(/l).",
+      "title": "Пломенева бджола",
+      "text": "Виводиться схрещуванням $(l:bees/wild/magmatic)магматичної бджоли$(/l) та $(l:bees/solitary/nomad)бджоли-кочівки$(/l).",
       "anchor": "blazing"
     },
     {

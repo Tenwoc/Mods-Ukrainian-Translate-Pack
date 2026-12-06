@@ -1,0 +1,35 @@
+{
+  "name": "Береза",
+  "icon": "minecraft:birch_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Birch",
+      "tree_sapling": "minecraft:birch_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Береза — це дерево, схоже за висотою та листям на звичайний дуб, але зі світлою корою та блідою деревиною. Вищу, рідкісну березу можна зустріти в одвічних березових лісах.",
+      "url": "https://minecraft.wiki/w/Birch",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Береза — це тонколисте листяне дерево роду Betula родини березових (Betulaceae), до якої також належать вільха, ліщина та граб. Зазвичай це недовговічні рослини-піонери, поширені в Північній півкулі, зокрема в північних регіонах із помірним кліматом і в бореальних зонах.",
+      "url": "https://en.wikipedia.org/wiki/Birch",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/birch_forest.png",
+        "bonsaitrees4:textures/patchouli/birch_leaves.png",
+        "bonsaitrees4:textures/patchouli/birch_seeds.png"
+      ]
+    }
+  ]
+}

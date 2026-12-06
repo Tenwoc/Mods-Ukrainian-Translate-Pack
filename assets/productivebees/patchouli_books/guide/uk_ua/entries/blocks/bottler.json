@@ -1,16 +1,16 @@
 {
-  "name": "Bottler",
+  "name": "Розливач",
   "icon": "productivebees:bottler",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:bottler",
-      "text": "Used for bottling honey and other fluids. Honey can be pumped into the side or it can be placed next to a centrifuge to be filled automatically.$(br2)The bottler together with a piston can be used to bottle up bees as well, see $(l:genetics/transferring)genetics page$(/l)."
+      "text": "Використовується для розливу меду та інших рідин по пляшках. Мед можна закачувати збоку або розмістити розливач поряд із центрифугою для автоматичного наповнення.$(br2)Розливач разом із поршнем можна також використовувати для чавлення бджіл у пляшки, див. $(l:genetics/transferring)сторінку генетики$(/l)."
     },
     {
       "type": "multiblock",
-      "name": "Bottler with Centrifuge",
+      "name": "Розливач із центрифугою",
       "multiblock": {
         "mapping": {
           "H": "productivebees:centrifuge",

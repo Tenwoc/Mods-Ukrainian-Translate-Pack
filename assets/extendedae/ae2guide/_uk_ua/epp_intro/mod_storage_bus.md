@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: ME Модова шина зберігання
-  icon: extendedae:mod_storage_bus
+    parent: epp_intro/epp_intro-index.md
+    title: ME Модова шина зберігання
+    icon: extendedae:mod_storage_bus
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:mod_storage_bus
+- extendedae:mod_storage_bus
 ---
 
 # ME Модова шина зберігання

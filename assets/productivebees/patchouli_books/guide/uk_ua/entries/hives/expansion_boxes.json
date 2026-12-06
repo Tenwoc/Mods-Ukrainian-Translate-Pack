@@ -1,12 +1,12 @@
 {
-  "name": "Expansion Boxes",
+  "name": "Надставки",
   "icon": "productivebees:expansion_box_oak",
   "category": "productivebees:hives",
   "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Expansion boxes can be attached to advanced beehives to increase the bee capacity of the hive from 3 to 5. Expansion boxes can be placed on top of or next to the hive. Each hive can only have one expansion box."
+      "text": "Надставки можна прикріплювати до вдосконалених вуликів, щоб збільшити місткість вулика з 3 до 5 бджіл. Надставки можна встановлювати зверху або збоку від вулика. Кожен вулик може мати лише одну надставку."
     },
     {
       "type": "patchouli:crafting",
@@ -14,7 +14,7 @@
     },
     {
       "type": "multiblock",
-      "name": "Vertically Expanded",
+      "name": "Вертикальне розширення",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=up]",
@@ -42,7 +42,7 @@
     },
     {
       "type": "multiblock",
-      "name": "Horizontally Expanded",
+      "name": "Горизонтальне розширення",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=left]",

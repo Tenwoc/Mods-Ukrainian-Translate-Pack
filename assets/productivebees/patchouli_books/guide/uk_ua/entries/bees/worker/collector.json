@@ -1,5 +1,5 @@
 {
-  "name": "Collector Bee",
+  "name": "Бджола-збирач",
   "icon": "minecraft:hopper",
   "read_by_default": true,
   "sortnum": 5,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Collector Bee",
-      "text": "Collects items on the ground and puts them in its hive.$(br)Combine with the farmer bee for an automated farm."
+      "title": "Бджола-збирач",
+      "text": "Збирає предмети з землі та складає їх у свій вулик.$(br)Поєднайте з бджолою-фермером для автоматизації ферми."
     },
     {
       "type": "patchouli:entity",

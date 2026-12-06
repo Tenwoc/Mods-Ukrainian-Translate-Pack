@@ -1,13 +1,13 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: ME Бездротовий сполучник
-  icon: extendedae:wireless_connect
+    parent: epp_intro/epp_intro-index.md
+    title: ME Бездротовий сполучник
+    icon: extendedae:wireless_connect
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:wireless_connect
-  - extendedae:wireless_tool
+- extendedae:wireless_connect
+- extendedae:wireless_tool
 ---
 
 # ME Бездротовий сполучник
@@ -56,3 +56,4 @@ ME Бездротовий сполучник може поєднувати мі�
 МЕ Бездротові сполучники споживають більше енергії, коли знаходяться далі один від одного. Крива залежності вартості від відстані нелінійна, тому вартість енергії може бути дуже високою, якщо вони знаходяться занадто далеко один від одного.
 
 <ItemLink id="ae2:energy_card" /> може допомогти зекономити споживання енергії, кожна карта може зменшити витрати на 10%.
+

@@ -1,13 +1,13 @@
 {
-  "name": "Draconic Bee",
+  "name": "Драконова бджола",
   "icon": "productivebees:draconic_chunk",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Draconic Bee",
-      "text": "Rarely found living in obsidian pillars on the main island in the end. Draconic Bees pollinate by flying around in the end collecting nectar from the air. The will also nibble on dragon eggs if they get the chance.",
+      "title": "Драконова бджола",
+      "text": "Зрідка зустрічається в обсидіанових колонах на головному острові в Енді. Драконові бджоли запилюються, літаючи Ендом і збираючи нектар із повітря. За нагоди вони також не проти погризти яйце дракона.",
       "anchor": "draconic"
     },
     {

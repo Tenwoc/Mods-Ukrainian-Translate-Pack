@@ -1,12 +1,12 @@
 {
-  "name": "Bee Jar",
+  "name": "Банка для бджіл",
   "icon": "productivebees:jar_oak",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:jar_oak",
-      "text": "Show your bee collection to the world with this fancy glass container perfectly suited to hold a bee. Use a hopper or pipe to insert a $(l:items/bee_cage)bee cage$(/l) containing a bee of your choosing."
+      "text": "Покажіть свою колекцію бджіл усьому світу за допомогою цього вишуканого скляного контейнера, що ідеально підходить для бджоли. Використовуйте лійку або трубу, щоб вставити $(l:items/bee_cage)клітку для бджіл$(/l) з обраною бджолою."
     }
   ]
 }

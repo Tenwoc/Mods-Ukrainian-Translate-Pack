@@ -1,0 +1,35 @@
+{
+  "name": "Тропічне дерево",
+  "icon": "minecraft:jungle_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Jungle",
+      "tree_sapling": "minecraft:jungle_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Тропічні дерева варіюються від невисоких кущів до велетенських дерев заввишки до 31 блока. Їхня деревина має блідо-коричневе забарвлення.",
+      "url": "https://minecraft.wiki/w/Jungle_tree",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Диптерокарпові (Dipterocarpaceae) — родина з 16 родів і близько 695 відомих видів переважно низинних тропічних лісових дерев. Вони поширені пантропічно: від півночі Південної Америки до Африки, Сейшельських островів, Індії, Індокитаю, Індонезії, Малайзії та Філіппін.",
+      "url": "https://en.wikipedia.org/wiki/Dipterocarpaceae",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/jungle_forest.png",
+        "bonsaitrees4:textures/patchouli/jungle_size.png",
+        "bonsaitrees4:textures/patchouli/jungle_climber.png"
+      ]
+    }
+  ]
+}

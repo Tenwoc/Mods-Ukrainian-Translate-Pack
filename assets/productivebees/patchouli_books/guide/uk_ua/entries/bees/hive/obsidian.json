@@ -1,13 +1,13 @@
 {
-  "name": "Obsidian Bee",
+  "name": "Обсидіанова бджола",
   "icon": "minecraft:obsidian",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Obsidian Bee",
-      "text": "Bred from a $(l:bees/wild/magmatic)Magmatic Bee$(/l) and a $(l:bees/solitary/sweat)Sweat Bee$(/l).",
+      "title": "Обсидіанова бджола",
+      "text": "Виводиться схрещуванням $(l:bees/wild/magmatic)магматичної бджоли$(/l) та $(l:bees/solitary/sweat)галіктиди$(/l).",
       "anchor": "obsidian"
     },
     {

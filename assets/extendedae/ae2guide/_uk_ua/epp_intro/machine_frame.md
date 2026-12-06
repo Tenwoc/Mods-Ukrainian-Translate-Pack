@@ -15,5 +15,4 @@ item_ids:
 <BlockImage id="extendedae:machine_frame" scale="8"></BlockImage>
 </Row>
 
-Після того як ви навчились отримувати <ItemLink id="extendedae:entro_crystal" />, ви зможете створити свій перший розширений каркас машини.
-Ці каркаси є основою ExtendedAE, і більшість цільноблокових машин в ExtendedAE потребуватимуть їх.
+Після того як ви навчились отримувати <ItemLink id="extendedae:entro_crystal" />, ви зможете створити свій перший розширений каркас машини. Ці каркаси є основою ExtendedAE, і більшість цільноблокових машин в ExtendedAE потребуватимуть їх.

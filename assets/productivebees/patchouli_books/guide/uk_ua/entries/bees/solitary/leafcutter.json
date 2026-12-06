@@ -1,5 +1,5 @@
 {
-  "name": "Leafcutter Bee",
+  "name": "Бджола-мегахіл",
   "icon": "productivebees:spawn_egg_leafcutter_bee",
   "read_by_default": true,
   "sortnum": 7,
@@ -7,7 +7,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Leafcutter Bee",
+      "title": "Бджола-мегахіл",
       "text": "[Megachile brevis]",
       "anchor": "leafcutter"
     },

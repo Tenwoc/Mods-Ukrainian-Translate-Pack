@@ -36,7 +36,7 @@
   "itemGroup.xnet": "XNet",
   "message.xnet.shiftmessage": "<Натисніть Shift>",
   "message.xnet.facade.header": "Цей блок може імітувати інші блоки та використовуватися як фасад для кабелів XNet",
-  "message.xnet.facade.gold": "Застосуйте по блоку для імітування. Застосуйте на кабелі/з'єднувачі, щоб застосувати імітацію",
+  "message.xnet.facade.gold": "Застосуйте на блоці для імітування. Застосуйте на кабелі/з'єднувачі, щоб застосувати імітацію",
   "message.xnet.facade.info": "Імітує: ",
   "message.xnet.connector.header": "Розмістіть з'єднувач перед з блоком або машиною, яку слід під'єднати до мережі",
   "message.xnet.connector.info": "Макс. RF: ",

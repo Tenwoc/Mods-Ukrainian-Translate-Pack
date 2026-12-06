@@ -1,0 +1,13 @@
+{
+  "custommachinerycreate.gui.creation.components.contraption": "Приладина",
+  "custommachinerycreate.gui.creation.components.contraption.stress_impact": "Кінетичне навантаження",
+  "custommachinery.machine.component.contraption": "Приладина",
+  "custommachinerycreate.requirement.blazeburner.info": "Необхідний нагрів: %s",
+  "custommachinerycreate.requirement.contraption.info.speed.input": "Необхідна швидкість: %s об/хв",
+  "custommachinerycreate.requirement.contraption.info.speed.output": "Творена швидкість: %s об/хв",
+  "custommachinerycreate.requirement.contraption.info.stress.input": "Кінетичне навантаження: %s× об/хв",
+  "custommachinerycreate.requirement.contraption.info.stress.output": "Кінетична потужність: %s× об/хв",
+  "custommachinerycreate.requirement.contraption.info.scaling": "Швидкість обробки зростатиме зі швидкістю обертання",
+  "custommachinerycreate.requirement.contraption.error.speed.input": "Недостатня швидкість обертання: необхідно %s об/хв, але наявно %s об/хв",
+  "custommachinerycreate.requirement.contraption.error.stress.input": "Ця машина перенавантажена!"
+}

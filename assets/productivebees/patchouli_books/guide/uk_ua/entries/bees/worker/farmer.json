@@ -1,5 +1,5 @@
 {
-  "name": "Farmer Bee",
+  "name": "Бджола-фермер",
   "icon": "minecraft:wheat",
   "read_by_default": true,
   "sortnum": 1,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Farmer Bee",
-      "text": "Will harvest nearby crops and leave the produce on the ground. It operates in a 4 block radius around it's home hive which can be increased with range upgrades. If you have a mod that adds right click harvest, the bee will do exactly that."
+      "title": "Бджола-фермер",
+      "text": "Збиратиме врожай поблизу та залишатиме плоди на землі. Вона діє в радіусі 4 блоків навколо рідного вулика, який можна збільшити модифікаторами діапазону. Якщо у вас встановлено мод на збір натисканням ПКМ, бджола також буде ним користуватись."
     },
     {
       "type": "patchouli:entity",

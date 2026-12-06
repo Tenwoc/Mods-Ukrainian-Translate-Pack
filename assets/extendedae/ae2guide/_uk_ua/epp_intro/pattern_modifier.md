@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: Модифікатор шаблонів
-  icon: extendedae:pattern_modifier
+    parent: epp_intro/epp_intro-index.md
+    title: Модифікатор шаблонів
+    icon: extendedae:pattern_modifier
 categories:
-  - extended items
+- extended items
 item_ids:
-  - extendedae:pattern_modifier
+- extendedae:pattern_modifier
 ---
 
 # Модифікатор шаблонів
@@ -68,3 +68,4 @@ item_ids:
 У цьому режимі ви можете коміювати будь-який заданий шаблон.
 
 ![PM7](../pic/pm3.png)
+

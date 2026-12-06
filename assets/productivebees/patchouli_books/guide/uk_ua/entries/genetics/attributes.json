@@ -1,49 +1,49 @@
 {
-  "name": "Bee Attributes",
+  "name": "Атрибути бджіл",
   "icon": "productivebees:gene",
   "category": "productivebees:genetics",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bee attributes can be transferred from one bee to another by putting the isolated gene on a honey treat and feeding it to the bee. $(br)See the page on $(l:genetics/collecting#crystalline)collecting genes$(/l)."
+      "text": "Атрибути бджіл можна передавати від однієї бджоли до іншої, помістивши ізольований ген на медовий смаколик та згодувавши його бджолі. $(br)Див. сторінку про $(l:genetics/collecting#crystalline)збирання генів$(/l)."
     },
     {
       "type": "patchouli:text",
-      "title": "Productivity",
-      "text": "Bees with higher level of productivity will produce more combs per trip.$(br2)Levels are:$(br)Normal$(br)Medium$(br)High$(br)Very High"
+      "title": "Продуктивність",
+      "text": "Бджоли з вищим рівнем продуктивності вироблятимуть більше стільників за один виліт.$(br2)Рівні:$(br)Нормальна$(br)Середня$(br)Висока$(br)Дуже висока"
     },
     {
       "type": "patchouli:text",
-      "title": "Weather Tolerance",
-      "text": "Normally bees will retreat to the safety of their hive during rain and thunderstorms. Bees can become tolerant to harsh weather conditions by leaving them leashed outside during bad weather. Beware though that they have a risk of taking damage and dying until they become accustomed so keep an eye on them and honey treats on hand."
+      "title": "Погодна толерантність",
+      "text": "Зазвичай бджоли ховаються в безпечний вулик під час дощу та грози. Бджоли можуть набути стійкості до суворих погодних умов, якщо залишити їх на повідці надворі під час негоди. Майте на увазі, що вони можуть зазнати шкоди й загинути, доки не звикнуть, тому наглядайте за ними та тримайте медові ласощі під рукою."
     },
     {
       "type": "patchouli:text",
-      "text": "Levels are:$(br)None - can only work in clear weather$(br)Rain - can work during rain$(br)Any - can work in any weather"
+      "text": "Рівні:$(br)Відсутня — працює лише за ясної погоди$(br)Дощ — може працювати під час дощу$(br)Повна — може працювати за будь-якої погоди"
     },
     {
       "type": "patchouli:text",
-      "title": "Beehavior",
-      "text": "Most bees only work during the day, but this can be changed. Leash a Diurnal bee to something during night and it has a chance to turn Nocturnal$(br)Leash a Nocturnal bee during day and it has a chance to turn Metaturnal$(br)Be careful though as they can take damage with leashed in an environment they are not accustomed to"
+      "title": "Активність",
+      "text": "Більшість бджіл працюють лише вдень, але це можна змінити. Прив'яжіть денну бджолу до чогось на ніч, і вона матиме шанс стати нічною$(br)Прив'яжіть нічну бджолу вдень, і вона матиме шанс стати цілодобовою$(br)Будьте обережні, оскільки вони можуть зазнати шкоди, бувши прив'язаними в середовищі, до якого не звикли."
     },
     {
       "type": "patchouli:text",
-      "text": "Levels are:$(br)Diurnal - works only during daytime$(br)Nocturnal - works only during nighttime$(br)Metaturnal - works all day and night"
+      "text": "Рівні:$(br)Денна — працює лише вдень$(br)Нічна — працює лише вночі$(br)Цілодобова — працює і вдень, і вночі"
     },
     {
       "type": "patchouli:text",
-      "title": "Endurance",
-      "text": "Affects the bee's max health.$(br)With a high endurance the bee has a chance to not lose its stinger when attacking.$(br)Levels are:$(br)Weak$(br)Normal$(br)Medium$(br)Strong"
+      "title": "Витривалість",
+      "text": "Впливає на максимальне здоров'я бджоли.$(br)За високої витривалості бджола має шанс не втратити жало під час атаки.$(br)Рівні:$(br)Низька$(br)Нормальна$(br)Середня$(br)Висока"
     },
     {
       "type": "patchouli:text",
-      "title": "Temper",
-      "text": "Bees have different temper, some will attack on sight and others will avoid harmful interaction altogether. A bee that has been fed a lot of honey treats will improve it's temper.$(br)Levels are:$(br)Passive$(br)Normal$(br)Aggressive$(br)Hostile"
+      "title": "Темперамент",
+      "text": "Бджоли мають різні характери: деякі атакуватимуть, щойно вас побачать, а інші взагалі уникатимуть шкідливої взаємодії. Бджола, яку нагодували великою кількістю медових ласощів, покращить свій темперамент.$(br)Рівні:$(br)Пасивний$(br)Нормальний$(br)Агресивний$(br)Ворожий"
     },
     {
       "type": "patchouli:text",
-      "title": "Effects",
-      "text": "Some bees can apply effects to nearby players, both positive and negative."
+      "title": "Ефекти",
+      "text": "Деякі бджоли можуть накладати ефекти на гравців поблизу — як позитивні, так і негативні."
     }
   ]
 }

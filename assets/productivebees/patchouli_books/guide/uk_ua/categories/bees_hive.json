@@ -1,6 +1,6 @@
 {
-  "name": "Hive Bees",
-  "description": "Hive bees, like the vanilla bee, lives in hives and produce honey and resources. They have to live in $(l:hives/advanced_hives)advanced hives$(/l) to produce resource combs. Most hive bees are bred from solitary bees and other hive bees but some are made by giving a specific item to a bee or by crafting spawn eggs. All bee recipes and flower requirements can be found in JEI.",
+  "name": "Вуликові бджоли",
+  "description": "Вуликові бджоли (наприклад, ванільна бджола) живуть у вуликах і виробляють мед та інші ресурси. Щоб отримувати стільники з ресурсами, їм необхідні $(l:hives/advanced_hives)вдосконалені вулики$(/l). Більшість вуликових бджіл можна вивести шляхом схрещування бджіл-одиначок або інших вуликових бджіл; деяких же можна отримати, давши бджолі певний предмет, або ж створивши яйце виклику. Усі рецепти виведення бджіл і вимоги щодо квітів можна знайти в JEI.",
   "icon": "productivebees:adv_breed_bee",
   "parent": "productivebees:bees"
 }

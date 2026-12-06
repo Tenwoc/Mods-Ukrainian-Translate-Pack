@@ -1,6 +1,6 @@
 {
-  "name": "Professional Bees",
-  "description": "Besides the bees producing resources there are a few bees with special tasks.",
+  "name": "Професійні бджоли",
+  "description": "Окрім бджіл, що виробляють ресурси, є кілька бджіл з особливою поведінкою.",
   "icon": "minecraft:wooden_hoe",
   "parent": "productivebees:bees"
 }

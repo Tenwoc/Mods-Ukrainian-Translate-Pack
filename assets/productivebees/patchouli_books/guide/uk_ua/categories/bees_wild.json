@@ -1,6 +1,6 @@
 {
-  "name": "Wild Bees",
-  "description": "Wild bees, like solitary bees, live in nests found around the world but unlike solitary bees they will gladly move into a hive as well. Wild bees live primarily in the nether and the end.",
+  "name": "Дикі бджоли",
+  "description": "Дикі бджоли, як і бджоли-одиначки, живуть у гніздах, які трапляються по всьому світу, але, на відміну від бджіл-одиначок, вони залюбки оселяться й до вулика. Дикі бджоли мешкають переважно в Незері та Енді.",
   "icon": "minecraft:lily_of_the_valley",
   "parent": "productivebees:bees"
 }

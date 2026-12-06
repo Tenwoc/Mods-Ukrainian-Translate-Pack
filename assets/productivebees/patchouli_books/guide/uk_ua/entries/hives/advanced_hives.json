@@ -1,5 +1,5 @@
 {
-  "name": "Advanced Hives",
+  "name": "Вдосконалені вулики",
   "icon": "productivebees:advanced_oak_beehive",
   "category": "productivebees:hives",
   "sortnum": 2,
@@ -7,20 +7,20 @@
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:advanced_oak_beehive",
-      "text": "Productive bees expand on the vanilla hive with an Advanced Hive. Unlike the vanilla hive, the advanced hive does not require a campfire nearby to be harvestable it can be broken and moved with the bees still inside without the use of silk touch."
+      "text": "Productive Bees розширює ванільний вулик, додаючи вдосконалений вулик. На відміну від ванільного вулика, цей не потребує багаття поруч для збирання врожаю, а також його можна розбити й перенести разом із бджолами всередині без використання Шовкового дотику."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "productivebees:hives/advanced_oak_beehive",
-      "text": "There are many variants of advanced beehives available depending on other woods are available in your pack."
+      "text": "Доступно багато варіантів вдосконалених вуликів залежно від того, які інші види деревини є у вашій збірці."
     },
     {
       "type": "patchouli:text",
-      "text": "Advanced Hives features a GUI from where you can see which bees are currently inside the hive as well as take out any produced resources. Advanced Hives can be further upgraded using an $(l:hives/expansion_boxes)expansion box$(/l). Attaching an $(l:hives/expansion_boxes)expansion box$(/l) will increase the bee capacity from 3 to 5 and allow $(l:items/upgrades)upgrades$(/l) to be installed."
+      "text": "Вдосконалені вулики мають інтерфейс, де можна побачити, які бджоли зараз у вулику, а також забрати вироблені ресурси. Вдосконалені вулики можна додатково розширити за допомогою $(l:hives/expansion_boxes)надставки$(/l). Приєднання $(l:hives/expansion_boxes)надставки$(/l) збільшить місткість бджіл із 3 до 5 та дозволить встановлювати $(l:items/upgrades)модифікатори$(/l)."
     },
     {
       "type": "patchouli:text",
-      "text": "If you're tired of waiting for the bees to finish their job and get out of the hive, you can whack the hive or nest with a stick to force it out, losing all production progress. This only works if it's safe for the bees to exit."
+      "text": "Якщо ви втомилися чекати, поки бджоли завершать свою роботу та вийдуть із вулика, ви можете вдарити по вулику чи гнізду палицею, щоб вигнати їх та перервати їхню роботу. Це працює лише тоді, коли для бджіл безпечно вийти назовні."
     }
   ]
 }

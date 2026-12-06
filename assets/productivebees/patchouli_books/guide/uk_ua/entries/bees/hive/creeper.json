@@ -1,13 +1,13 @@
 {
-  "name": "CreeBee",
+  "name": "Кріперова бджола",
   "icon": "minecraft:gunpowder",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "CreeBee",
-      "text": "Obtained by feeding a block of TNT to a vanilla bee.",
+      "title": "Кріперова бджола",
+      "text": "Можна отримати, згодувавши ванільній бджолі динаміт.",
       "anchor": "creeper"
     },
     {

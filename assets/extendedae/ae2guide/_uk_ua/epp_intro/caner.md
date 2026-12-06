@@ -1,12 +1,12 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: ME Герметизатор
-  icon: extendedae:caner
+    parent: epp_intro/epp_intro-index.md
+    title: ME Герметизатор
+    icon: extendedae:caner
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:caner
+- extendedae:caner
 ---
 
 # ME Герметизатор
@@ -23,7 +23,7 @@ ME Герметизатор – це машина, яка «консервує»
 
 Усталено він наповнює лише рідини, але зі встановленням доповнень він буде здатний наповнювати й інші речовини.
 
-### Підтримувані доповнення:
+## Підтримувані доповнення:
 
 - Applied Flux
 - Applied Mekanistics
@@ -52,6 +52,7 @@ ME Герметизатор – це машина, яка «консервує»
 Підзарядка планшета енергії (з доповненням Applied Flux):
 
 ![P1](../pic/fill_energy.png)
+
 
 ## Спорожнення
 

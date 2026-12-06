@@ -1,0 +1,35 @@
+{
+  "name": "Темний дуб",
+  "icon": "minecraft:dark_oak_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Dark Oak",
+      "tree_sapling": "minecraft:dark_oak_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Темний дуб — це дерево з темною корою та деревиною. Це темний різновид дуба. Темні дуби мають товсті стовбури й зустрічаються в біомі темного лісу.",
+      "url": "https://minecraft.wiki/w/Dark_oak",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Дуби є важливою частиною твердолистяних лісів; деякі види ростуть у товаристві з вересовими в дубово-вересових лісах. Викопні рештки дубів датуються середнім еоценом. У культурі дуб є символом сили та виступає національним деревом багатьох країн.",
+      "url": "https://en.wikipedia.org/wiki/Oak",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/dark_oak_tree.png",
+        "bonsaitrees4:textures/patchouli/dark_oak_leaves.png",
+        "bonsaitrees4:textures/patchouli/dark_oak_tree_2.png"
+      ]
+    }
+  ]
+}

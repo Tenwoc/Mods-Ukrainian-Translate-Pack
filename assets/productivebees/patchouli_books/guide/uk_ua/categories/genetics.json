@@ -1,5 +1,5 @@
 {
-  "name": "Genetics",
-  "description": "There should bee some info here about bee genetics and how to mess with them.",
+  "name": "Генетика",
+  "description": "Тут має бути інформація про генетику бджіл і те, як із нею працювати. $(o)Перше правило клубу генознавців: не говорити про євгеніку.$()",
   "icon": "productivebees:gene"
 }

@@ -1,20 +1,20 @@
 {
-  "name": "Feeding Slab",
+  "name": "годівельна плита",
   "icon": "productivebees:feeder",
   "category": "productivebees:blocks",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivebees:feeder",
-      "text": "Can be used as a collection point for feeding bees. It holds 3 item blocks. When Lumber or Quarry bees feed from this it will produce from a random item in the feeder."
+      "text": "Може використовуватися як точка збору для годування бджіл. Вміщує 3 блоки предметів. Коли бджоли-лісовики або кам'яники харчуються тут, вони вироблятимуть ресурси з випадкового предмета в годівниці."
     },
     {
       "type": "patchouli:text",
-      "text": "Feeding slabs can be honeylogged giving the bees an excellent place to dip their toes and recover from a long day of works, aka it gives them regeneration."
+      "text": "Годівельні плити можна залити медом, даруючи бджолам чудове місце, щоб занурити лапки та відновитися після важкого робочого дня (тобто це дає їм регенерацію)."
     },
     {
       "type": "patchouli:text",
-      "text": "Since a $(l:items/upgrades#simulator)simulated hive$(/l) only has 1 flowerblock position, feeding slabs work very well with them, letting you have up to 3 different bees working in the hive."
+      "text": "Оскільки $(l:items/upgrades#simulator)симульований вулик$(/l) має місце лише для 1 блоку квітів, годівельні плити чудово поєднуються з ними, дозволяючи тримати у вулику до 3 різних видів бджіл."
     }
   ]
 }

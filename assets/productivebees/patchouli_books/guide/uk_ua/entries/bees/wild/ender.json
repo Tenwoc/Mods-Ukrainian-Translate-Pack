@@ -1,13 +1,13 @@
 {
-  "name": "Ender Bee",
+  "name": "Бджола Енду",
   "icon": "minecraft:ender_pearl",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Ender Bee",
-      "text": "Found living in end stone nests on end islands. Ender Bees prefer pollinating the locally flora of chorus plants.",
+      "title": "Бджола Енду",
+      "text": "Живе в гніздах із каменю Енду на островах Енду. Бджоли Енду воліють запилювати місцеві рослини хорусу.",
       "anchor": "ender"
     },
     {

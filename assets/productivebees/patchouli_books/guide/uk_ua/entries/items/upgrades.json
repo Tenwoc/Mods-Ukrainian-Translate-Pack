@@ -1,17 +1,17 @@
 {
-  "name": "Upgrades",
+  "name": "Модифікатори",
   "icon": "productivelib:upgrade_base",
   "category": "productivebees:items",
   "pages": [
     {
       "type": "patchouli:spotlight",
       "item": "productivelib:upgrade_base",
-      "text": "Upgrades can be put into machines and hives to increase their functionality or improve the performance"
+      "text": "Модифікатори можна вставляти в приистрої та вулики для розширення їхньої функціональності або підвищення продуктивності"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "productivelib:upgrades/base_pb",
-      "text": "The base of all the other upgrades."
+      "text": "Основа для всіх інших модифікаторів."
     },
     {
       "type": "patchouli:crafting",
@@ -21,7 +21,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, the BaBee upgrade will give a small chance for the bees living inside the hive to breed and produce new offspring without your involvement. Note that bees which can't breed normally do not work with this upgrade. $(br)When installed in a $(l:blocks/catcher)catcher$(/l), only BaBees will be caught and put in cages."
+      "text": "Якщо встановити модифікатор бджоленя у вулик, бджоли, що в ньому живуть, отримають невеликий шанс розмножуватися й давати потомство без вашої участі. Зауважте: бджоли, які не здатні до звичайного розмноження, з цим покращенням не працюють. $(br)Якщо встановити модифікатор в $(l:blocks/catcher)ловець$(/l), у клітки потраплятимуть лише бджоленя."
     },
     {
       "type": "patchouli:crafting",
@@ -31,7 +31,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, the productivity upgrade will increase the number of combs a bee produces per trip. Multiple productivity upgrades can be installed."
+      "text": "Якщо встановити модифікатор продуктивності у вулик, він збільшить кількість стільників, які бджола створює за один виліт. Кілька таких покращень працюватимуть разом."
     },
     {
       "type": "patchouli:crafting",
@@ -41,7 +41,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, the Speed upgrade will decrease the time a bee spends inside the hive. $(br)When installed in a $(l:blocks/centrifuge)centrifuge$(/l) or an $(l:blocks/incubator)incubator$(/l), it will increase the operation speed"
+      "text": "Якщо встановити модифікатор швидкости у вулик, він скорочуватиме час, який бджола проводить усередині вулика. $(br)При встановленні в $(l:blocks/centrifuge)центрифугу$(/l) або $(l:blocks/incubator)інкубатор$(/l) модифікатор збільшує швидкість роботи."
     },
     {
       "type": "patchouli:crafting",
@@ -51,7 +51,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Right click on a bee to add it to the filter. Put the filter in a crafting grid to clear it. When installed in a hive, only bees specified on the filter will be allowed to enter. $(br)When installed in a catcher, only the bees specified on the filter will be picked up."
+      "text": "Клацніть ПКМ по бджолі, щоб додати її до фільтра. Помістіть фільтр у сітку майстрування, щоб очистити його. Якщо встановити фільтр у вулик, до нього зможуть потрапити лише ті бджоли, що вказані у фільтрі. $(br)Якщо встановити його в ловця, він збиратиме лише тих бджіл, які вказані у фільтрі."
     },
     {
       "type": "patchouli:crafting",
@@ -61,17 +61,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, the operating range of Farmer and Collector/Hoarder bees is increased by 1 per upgrade, from default 4. When installed in a catcher, the Range upgrade will expand the area of operation by 1 block in all directions. Multiple range upgrades can be installed."
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "productivelib:upgrades/anti_teleport",
-      "text": "",
-      "anchor": "anti_teleport"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "When installed in a hive, bees that can teleport will no longer teleport when living in the hive with the upgrade."
+      "text": "При встановленні у вулику радіус дії бджіл-фермерів та бджіл-збирачів/накопичувачів збільшується на 1 за кожне покращення (початкове значення — 4). При встановленні в ловця, модифікатор діапазону дії розширює зону роботи на 1 блок у всіх напрямках. Кілька таких покращень працюватимуть разом."
     },
     {
       "type": "patchouli:crafting",
@@ -81,7 +71,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, a small sample of pollinating bees will be extracted with each visit. It shouldn't bee hurting them at all. Multiple can be installed in the same hive for improved rate."
+      "text": "Якщо встановити у вулик, модифікатор відбиратиме невеликий генетичний зразок у бджіл під час кожного їхнього візиту. Це жодним чином їм не зашкодить. Для підвищення ефективності в одному вулику можна розмістити кілька таких модифікаторів."
     },
     {
       "type": "patchouli:crafting",
@@ -91,7 +81,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, bees will produce full comb blocks instead of honeycombs."
+      "text": "При встановленні у вулик бджоли створюватимуть суцільні блоки стільників замість звичайних стільників."
     },
     {
       "type": "patchouli:crafting",
@@ -101,11 +91,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When installed in a hive, bees will no longer come out of the hive, their flower trip will instead be simulated for better server performance. The bees flower block or feeding slab with flower blocks must be placed at the foot of the hive, not blocking the front, but right below that."
+      "text": "Якщо бджоли знаходяться у вулику, вони більше не вилітатимуть назовні; натомість їхні польоти до квітів будуть симулюватися, щоб покращити продуктивність сервера. Блок із квіткою (або годівельна плита з такими блоками) має бути розміщений біля основи вулика — безпосередньо під ним, не перекриваючи вхід."
     },
     {
       "type": "multiblock",
-      "name": "Simulated Hive",
+      "name": "Симульований вулик",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=up]",
@@ -133,7 +123,7 @@
     },
     {
       "type": "multiblock",
-      "name": "Simulated Hive",
+      "name": "Симульований вулик",
       "multiblock": {
         "mapping": {
           "H": "productivebees:advanced_oak_beehive[expanded=left,facing=east]",

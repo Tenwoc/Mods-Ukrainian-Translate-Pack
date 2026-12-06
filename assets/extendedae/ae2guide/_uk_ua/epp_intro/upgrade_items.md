@@ -1,17 +1,17 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: Вдосконалення МЕ пристроїв
-  icon: extendedae:pattern_provider_upgrade
+    parent: epp_intro/epp_intro-index.md
+    title: Вдосконалення МЕ пристроїв
+    icon: extendedae:pattern_provider_upgrade
 categories:
-  - extended items
+- extended items
 item_ids:
-  - extendedae:pattern_provider_upgrade
-  - extendedae:interface_upgrade
-  - extendedae:io_bus_upgrade
-  - extendedae:pattern_terminal_upgrade
-  - extendedae:drive_upgrade
-  - extendedae:wireless_connector_upgrade
+- extendedae:pattern_provider_upgrade
+- extendedae:interface_upgrade
+- extendedae:io_bus_upgrade
+- extendedae:pattern_terminal_upgrade
+- extendedae:drive_upgrade
+- extendedae:wireless_connector_upgrade
 ---
 
 # Вдосконалення МЕ пристроїв
@@ -45,8 +45,8 @@ item_ids:
 
 ## Список покращень
 
-|                                Вдосконалення                                 |                         Цільовий пристрій                          |                            Розширений пристрій                             |
-| :--------------------------------------------------------------------------: | :----------------------------------------------------------------: | :------------------------------------------------------------------------: |
+|                                   Вдосконалення                                    |                           Цільовий пристрій                            |                              Розширений пристрій                               |
+|:----------------------------------------------------------------------------:|:------------------------------------------------------------------:|:--------------------------------------------------------------------------:|
 |  <ItemImage id="extendedae:pattern_provider_upgrade" scale="3"></ItemImage>  |    <ItemImage id="ae2:pattern_provider" scale="3"></ItemImage>     |   <ItemImage id="extendedae:ex_pattern_provider" scale="3"></ItemImage>    |
 |  <ItemImage id="extendedae:pattern_provider_upgrade" scale="3"></ItemImage>  | <ItemImage id="ae2:cable_pattern_provider" scale="3"></ItemImage>  | <ItemImage id="extendedae:ex_pattern_provider_part" scale="3"></ItemImage> |
 |     <ItemImage id="extendedae:interface_upgrade" scale="3"></ItemImage>      |        <ItemImage id="ae2:interface" scale="3"></ItemImage>        |       <ItemImage id="extendedae:ex_interface" scale="3"></ItemImage>       |

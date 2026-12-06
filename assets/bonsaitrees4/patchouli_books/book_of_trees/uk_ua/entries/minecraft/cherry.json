@@ -1,0 +1,35 @@
+{
+  "name": "Вишня",
+  "icon": "minecraft:cherry_sapling",
+  "category": "bonsaitrees4:minecraft",
+  "pages": [
+    {
+      "type": "bonsaitrees4:tree",
+      "tree_name": "Cherry",
+      "tree_sapling": "minecraft:cherry_sapling"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "У Minecraft",
+      "text": "Вишні мають виразне рожеве листя та вигнуті гілки, що певною мірою нагадують акацію. Вони з'являються природним чином лише в біомі вишневого гаю.",
+      "url": "https://minecraft.wiki/w/Cherry",
+      "link_text": "Minecraft Wiki"
+    },
+    {
+      "type": "patchouli:link",
+      "title": "На Землі",
+      "text": "Вишневий цвіт, або сакура — це квіти дерев підроду Cerasus роду Prunus. Назва «сакура» зазвичай стосується квітів декоративних вишневих дерев, як-от сортів Prunus serrulata, а не дерев, що вирощуються заради плодів. Вони поширені у Східній Азії, особливо в Японії, де їх окультурили та вивели безліч сортів.",
+      "url": "https://en.wikipedia.org/wiki/Cherry_blossom",
+      "link_text": "Wikipedia"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "bonsaitrees4:textures/patchouli/cherry_tree.png",
+        "bonsaitrees4:textures/patchouli/cherry_leaves.png",
+        "bonsaitrees4:textures/patchouli/cherry_tea.png"
+      ]
+    }
+  ]
+}

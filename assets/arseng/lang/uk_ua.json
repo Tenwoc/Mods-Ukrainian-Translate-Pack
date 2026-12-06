@@ -1,0 +1,19 @@
+{
+  "block.arseng.me_source_jar": "МЕ Джерельна банка",
+  "block.arseng.source_acceptor": "МЕ Джерельний конвертер",
+  "item.arseng.cable_source_acceptor": "МЕ Джерельний конвертер",
+  "item.arseng.portable_source_cell_16k": "16К Портативна джерельна комірка",
+  "item.arseng.portable_source_cell_1k": "1К Портативна джерельна комірка",
+  "item.arseng.portable_source_cell_256k": "256К Портативна джерельна комірка",
+  "item.arseng.portable_source_cell_4k": "4К Портативна джерельна комірка",
+  "item.arseng.portable_source_cell_64k": "64К Портативна джерельна комірка",
+  "item.arseng.source_cell_housing": "Корпус джерельної МЕ комірки",
+  "item.arseng.source_p2p_tunnel": "Джерельний P2P тунель",
+  "item.arseng.source_storage_cell_16k": "16К МЕ Джерельна комірка",
+  "item.arseng.source_storage_cell_1k": "1К МЕ Джерельна комірка",
+  "item.arseng.source_storage_cell_256k": "256К МЕ Джерельна комірка",
+  "item.arseng.source_storage_cell_4k": "4К МЕ Джерельна комірка",
+  "item.arseng.source_storage_cell_64k": "64К МЕ Джерельна комірка",
+  "item.arseng.spell_p2p_tunnel": "P2P тунель заклять",
+  "itemGroup.arseng": "Ars Énergistique"
+}

@@ -1,13 +1,13 @@
 {
-  "name": "Gold Bee",
+  "name": "Золота бджола",
   "icon": "minecraft:gold_ingot",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Gold Bee",
-      "text": "Bred from a $(l:bees/wild/crystalline)Crystalline Bee$(/l) and an $(l:bees/solitary/mason)Mason Bee$(/l).",
+      "title": "Золота бджола",
+      "text": "Виводиться схрещуванням $(l:bees/wild/crystalline)кришталевої бджоли$(/l) та $(l:bees/solitary/mason)бджоли-осмії$(/l).",
       "anchor": "gold"
     },
     {

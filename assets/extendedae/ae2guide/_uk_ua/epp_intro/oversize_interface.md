@@ -1,13 +1,13 @@
 ---
 navigation:
-  parent: epp_intro/epp_intro-index.md
-  title: ME Надвеликий інтерфейс
-  icon: extendedae:oversize_interface
+    parent: epp_intro/epp_intro-index.md
+    title: ME Надвеликий інтерфейс
+    icon: extendedae:oversize_interface
 categories:
-  - extended devices
+- extended devices
 item_ids:
-  - extendedae:oversize_interface
-  - extendedae:oversize_interface_part
+- extendedae:oversize_interface
+- extendedae:oversize_interface_part
 ---
 
 # ME Надвеликий інтерфейс

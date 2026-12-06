@@ -32,12 +32,12 @@
     "message.rftoolsstorage.storage_scanner.gold": "Бонус влиття: зменшене енергоспоживання",
 
     "message.rftoolsstorage.storage_control_module.header": "Цей модуль екрана дає змогу відстежувати 9 різних предметів за допомогою сканера сховища. Цей модуль також можна поєднати з планшетом для віддаленого доступу до системи, керованої сканером сховища",
-    "message.rftoolsstorage.storage_control_module.gold": "Застосуйте крадькома по сканеру сховища, щоб встановити ціль для цього модуля сховища",
+    "message.rftoolsstorage.storage_control_module.gold": "Застосуйте крадькома на сканері сховища, щоб встановити ціль для цього модуля сховища",
     "message.rftoolsstorage.storage_control_module.uses": "Енергоспоживання: ",
     "message.rftoolsstorage.storage_control_module.info": "Сканер сховища: ",
 
     "message.rftoolsstorage.dump_module.header": "Модуль для екрана, який дає змогу вивантажувати велику кількість предметів у пов'язаний сканер сховища",
-    "message.rftoolsstorage.dump_module.gold": "Застосуйте крадькома по сканеру сховища, щоб встановити ціль для цього модуля вивантаження",
+    "message.rftoolsstorage.dump_module.gold": "Застосуйте крадькома на сканері сховища, щоб встановити ціль для цього модуля вивантаження",
     "message.rftoolsstorage.dump_module.uses": "Енергоспоживання: ",
     "message.rftoolsstorage.dump_module.info": "Сканер сховища: ",
 

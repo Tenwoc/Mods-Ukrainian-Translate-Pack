@@ -1,0 +1,14 @@
+{
+  "morphtool.sudo_name": "Мінливий інструмент (%s)",
+  "item.morphtool.tool": "Мінливий інструмент",
+  "morphtool.misc.shift_for_info": "§7↓ §bShift§7 — інфо",
+  "morphtool.configuration.title": "Титульна сторінка",
+  "morphtool.configuration.offhand_morph.tooltip": "Перетворювати тільки в іншій руці",
+  "morphtool.configuration.section.morphtool.common.toml.title": "Конфігурація Morph-o-Tool",
+  "morphtool.configuration.blacklist_mods": "Моди у чорному списку",
+  "morphtool.configuration.offhand_morph": "Перетворення в іншій руці",
+  "morphtool.configuration.whitelist_items": "Моди у білому списку",
+  "morphtool.configuration.whitelist_names": "Назви у білому списку",
+  "morphtool.configuration.mod_aliasses": "Псевдоніми модів",
+  "morphtool.configuration.allow_all_items": "Показати усі предмети"
+}

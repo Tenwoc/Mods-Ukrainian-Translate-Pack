@@ -1,13 +1,13 @@
 {
-  "name": "Coal Bee",
+  "name": "Вугільна бджола",
   "icon": "minecraft:coal",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Coal Bee",
-      "text": "Bred from a $(l:bees/hive/redstone)Blazing Bee$(/l) and a $(l:bees/solitary/leafcutter)Leafcutter Bee$(/l).",
+      "title": "Вугільна бджола",
+      "text": "Виводиться схрещуванням $(l:bees/hive/redstone)пломеневої бджоли$(/l) та $(l:bees/solitary/leafcutter)Бджоли-мегахіла$(/l).",
       "anchor": "coal"
     },
     {

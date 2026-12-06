@@ -6511,7 +6511,7 @@
     "options.graphics.warning.renderer": "Виявлений рендерер: [%s]",
     "options.graphics.warning.title": "Графічний пристрій не підтримується",
     "options.graphics.warning.vendor": "Виявлений постачальник: [%s]",
-    "options.graphics.warning.version": "Виявлена ​​версія OpenGL: [%s]",
+    "options.graphics.warning.version": "Виявлена версія OpenGL: [%s]",
     "options.graphicsApi": "Графічний API",
     "options.graphicsApi.default": "Усталений",
     "options.graphicsApi.opengl": "OpenGL",

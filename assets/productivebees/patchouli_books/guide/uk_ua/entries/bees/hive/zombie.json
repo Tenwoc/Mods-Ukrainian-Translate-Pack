@@ -1,13 +1,13 @@
 {
-  "name": "ZomBee",
+  "name": "Зомбджола",
   "icon": "minecraft:rotten_flesh",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "ZomBee",
-      "text": "Will move in to an advanced hive if the hive is left empty in the dark.",
+      "title": "Зомбджола",
+      "text": "Переселиться у вдосконалений вулик, якщо залишити його порожнім у темряві.",
       "anchor": "zombie"
     },
     {

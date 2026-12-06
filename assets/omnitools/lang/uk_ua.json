@@ -1,0 +1,22 @@
+{
+  "item.omnitools.omni_wrench": "Омніключ",
+  "itemGroup.omnitools": "OmniTools",
+  "key.omnitools.cycle_mode": "Перемкнути режим інструмента",
+  "key.categories.gameplay": "Ігровий процес",
+  "key.categories.omnitools": "Управління OmniTools",
+  "toolmode.omnitools.wrench": "Режим ключа",
+  "toolmode.omnitools.link": "Режим зв'язування [без тегу гайкового ключа]",
+  "toolmode.omnitools.rename": "Режим перейменування [кварцовий ніж]",
+  "message.omnitools.mode_switched": "§6[OmniTool] §rРежим змінено на: §e%s",
+  "message.omnitools.vajra_mining_speed": "§6[OmniTool] §rШвидкість добування: §e%s",
+  "message.omnitools.vajra_pickup_mode": "§6[OmniTool] §rАвтопідбір: §e%s",
+  "message.omnitools.vajra_pickup_mode_on": "Увімк",
+  "message.omnitools.vajra_pickup_mode_off": "Вимк",
+  "tooltip.omnitools.omni_wrench.main": "Багатофункціональний омніінструмент, що замінює багато окремих гайкових ключів.",
+  "tooltip.omnitools.omni_wrench.controls": "Призначте клавішу в налаштуваннях керування (типово: лівий Alt) для перемикання режимів.",
+  "omnitools.compat.draconicevolution": "[OmniTools] Draconic Evolution",
+  "omnitools.compat.extendedae": "[OmniTools] ExtendedAE",
+  "omnitools.compat.powah": "[OmniTools] Powah",
+  "omnitools.compat.entangled": "[OmniTools] Entangled",
+  "item.omnitools.omni_vajra": "Омніварджа"
+}

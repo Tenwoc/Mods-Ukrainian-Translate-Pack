@@ -1,13 +1,13 @@
 {
-  "name": "Redstone Bee",
+  "name": "Редстоунова бджола",
   "icon": "minecraft:redstone",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Redstone Bee",
-      "text": "Bred from a $(l:bees/wild/glowing)Glowing Bee$(/l) and an $(l:bees/solitary/chocolate_mining)Chocolate Mining Bee$(/l).",
+      "title": "Редстоунова бджола",
+      "text": "Виводиться схрещуванням $(l:bees/wild/glowing)сяйної бджоли$(/l) та $(l:bees/solitary/chocolate_mining)шоколадної бджоли-землерийки$(/l).",
       "anchor": "redstone"
     },
     {

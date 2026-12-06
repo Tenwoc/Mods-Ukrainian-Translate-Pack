@@ -1,5 +1,5 @@
 {
-  "name": "Hoarder Bee",
+  "name": "Бджола-складальниця",
   "icon": "minecraft:shulker_shell",
   "read_by_default": true,
   "sortnum": 6,
@@ -7,8 +7,8 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Hoarder Bee",
-      "text": "Collects items on the ground and puts them in its hive, it's a cooler and better $(l:bees/worker/collector)Collector Bee$(/l).$(br)Combine with the farmer bee for an automated farm."
+      "title": "Бджола-складальниця",
+      "text": "Збирає предмети з землі та складає їх у свій вулик — це крутіша та краща $(l:bees/worker/collector)бджола-збирач$(/l).$(br)Поєднайте з бджолою-фермером для автоматизації ферми."
     },
     {
       "type": "patchouli:entity",

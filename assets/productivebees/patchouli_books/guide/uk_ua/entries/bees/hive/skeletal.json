@@ -1,13 +1,13 @@
 {
-  "name": "Skeletal Bee",
+  "name": "Скелетна бджола",
   "icon": "minecraft:bone_meal",
   "read_by_default": true,
   "category": "productivebees:bees_hive",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Skeletal Bee",
-      "text": "Will move in to an advanced hive if the hive is left empty in the dark.",
+      "title": "Скелетна бджола",
+      "text": "Переселиться у вдосконалений вулик, якщо залишити його порожнім у темряві.",
       "anchor": "skeletal"
     },
     {

@@ -1,13 +1,13 @@
 {
-  "name": "Glowing Bee",
+  "name": "Сяйна бджола",
   "icon": "minecraft:glowstone_dust",
   "read_by_default": true,
   "category": "productivebees:bees_wild",
   "pages": [
     {
       "type": "patchouli:text",
-      "title": "Glowing Bee",
-      "text": "Found living in glowing nests in the nether. Glowing Bees prefer pollinating glowing blocks like glowstone or lamps.",
+      "title": "Сяйна бджола",
+      "text": "Живе у світлокам'яних гніздах у Незері. Сяйні бджоли воліють запилювати сяйні блоки, як-от світлокамінь або лампи.",
       "anchor": "glowing"
     },
     {
