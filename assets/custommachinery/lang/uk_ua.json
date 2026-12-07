@@ -130,7 +130,7 @@
   "custommachinery.gui.creation.appearance.status.paused": "Властивості, що застосовуються, лише коли машину призупинено",
   "custommachinery.gui.creation.appearance.reset.title": "Скинути властивості",
   "custommachinery.gui.creation.appearance.reset.tooltip": "Скинути всі властивості для цього вигляду",
-  "custommachinery.gui.creation.appearance.reset.text": "Усі властивості для вигляду %s буде скинуто до типових значень",
+  "custommachinery.gui.creation.appearance.reset.text": "Усі властивості для вигляду %s буде скинуто до усталених значень",
   "custommachinery.gui.creation.appearance.ambient_sound": "Фоновий звук",
   "custommachinery.gui.creation.appearance.ambient_sound.tooltip": "Відкрити налаштування фонового звуку",
   "custommachinery.gui.creation.appearance.ambient_sound.play": "Відтворити/Зупинити",

@@ -115,7 +115,7 @@
   "tooltip.travelerscompass.settings.priority_mode.normal.desc": "Спочатку шукати пріоритетні предмети, а потім інші",
   "tooltip.travelerscompass.settings.priority_mode.inverted.desc": "Спочатку шукати не пріоритетні предмети",
   "tooltip.travelerscompass.settings.reset": "Скинути налаштування",
-  "tooltip.travelerscompass.settings.reset.desc": "Скинути усі налаштування компаса до типових",
+  "tooltip.travelerscompass.settings.reset.desc": "Скинути усі налаштування компаса до усталених",
   "tooltip.travelerscompass.settings.height_marker": "Позначка висоти",
   "tooltip.travelerscompass.settings.height_marker.desc": "Показує вертикальний напрям до цілі (вище/нижче)",
   "tooltip.travelerscompass.settings.sound_ping": "Звук знаходження",

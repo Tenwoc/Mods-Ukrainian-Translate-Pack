@@ -804,7 +804,7 @@
   "config.twilightforest.magic_trees": "Чарівні дерева",
   "config.twilightforest.magic_trees.tooltip": "Налаштування всього, що пов'язано з чарівними деревами.",
   "config.twilightforest.manual_travellers_wings_gradual_glide": "Ручне поступове планерування",
-  "config.twilightforest.manual_travellers_wings_gradual_glide.tooltip": "Коли цей параметр вимкнено, повільне падіння є типовим. Утримуючи клавішу крадькома, ви падаєте з нормальною швидкістю. Якщо цей параметр увімкнено, нормальне падіння є типовим. Утримуючи клавішу крадькома, активується повільне падіння.",
+  "config.twilightforest.manual_travellers_wings_gradual_glide.tooltip": "Коли цей параметр вимкнено, повільне падіння є усталеним. Утримуючи клавішу крадькома, ви падаєте з нормальною швидкістю. Якщо цей параметр увімкнено, нормальне падіння є усталеним. Утримуючи клавішу крадькома, активується повільне падіння.",
   "config.twilightforest.max_portal_size": "Макс. розмір порталу",
   "config.twilightforest.max_portal_size.tooltip": "Максимальна кількість води, які мод перевіряє під час створення порталу. Дуже високі цифри можуть спричинити проблеми з продуктивністю.",
   "config.twilightforest.mining_range": "Дальність дерева шахтаря",

@@ -457,7 +457,7 @@
   "tooltip.oritech.fluid_empty": "Порожньо",
   "tooltip.oritech.fluid_content_tank_tooltip": "%fВ %s",
   "tooltip.oritech.jetpack_fuel": "%f/%f мВ %s",
-  "tooltip.oritech.progress_indicator": "%d / %d тактів\n(типово %d тактів)",
+  "tooltip.oritech.progress_indicator": "%d / %d тактів\n(усталено %d тактів)",
   "title.oritech.catalyst.stable": "Стабільний",
   "title.oritech.catalyst.stabilized": "Стабілізований",
   "title.oritech.catalyst.semi_stable": "Напівстабільний",

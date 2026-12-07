@@ -144,7 +144,7 @@
   "config.entity_texture_features.player_skin_editor.coat_style.7": "Подовж. куртки: копія, Стів, вся штанина",
   "config.entity_texture_features.player_skin_editor.coat_style.8": "Подовж. куртки: перем., Стів, вся штанина",
   "config.entity_texture_features.player_skin_editor.coat_style.none": "Подовження куртки: ВИМК.",
-  "config.entity_texture_features.player_skin_editor.coat_style.tooltip": "Ця функція надає параметри розширення,\nяк Minecraft промальовує\nшар «Куртку» вашого скіну\n(другий шар, який плаває над вашим тілом)\nі дає йому змогу опускатися на 8 пікселів нижче.\nТипове використання може бути для курток,\nсуконь, сільських роб і халатів.\nТекстурування надзвичайно просте,\nякщо цю функцію ввімкнено,\n копіюватиме або переміщатиметься вміст верхньої частини\nніг плавучих шарів скіну та\nвикористовуйте їх для створення розширення.",
+  "config.entity_texture_features.player_skin_editor.coat_style.tooltip": "Ця функція надає параметри розширення,\nяк Minecraft промальовує\nшар «Куртку» вашого скіну\n(другий шар, який плаває над вашим тілом)\nі дає йому змогу опускатися на 8 пікселів нижче.\nУсталене використання може бути для курток,\nсуконь, сільських роб і халатів.\nТекстурування надзвичайно просте,\nякщо цю функцію ввімкнено,\n копіюватиме або переміщатиметься вміст верхньої частини\nніг плавучих шарів скіну та\nвикористовуйте їх для створення розширення.",
   "config.entity_texture_features.player_skin_editor.crouch_message": "Відкривайте це меню у різних позах, щоб побачити їх тут",
   "config.entity_texture_features.player_skin_editor.emissive_enable.button": "Сяйні пікселі: ",
   "config.entity_texture_features.player_skin_editor.emissive_enable.tooltip": "Умикає вибір сяйних пікселів на скіні",

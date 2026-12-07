@@ -166,7 +166,7 @@
   "agricraft.command.seed_distinct": "Видано насіння культури %s з характеристиками %s",
 
   "config.agricraft.core": "Ядро",
-  "config.agricraft.core.register_packs_by_default": "Реєструвати пакети сумісності модів типово",
+  "config.agricraft.core.register_packs_by_default": "Реєструвати пакети сумісності модів усталено",
   "config.agricraft.core.crop_sticks_prevent_trampling": "Опори для рослин запобігають топтанню",
   "config.agricraft.core.plant_off_crop_sticks": "Рослини поза опорами",
   "config.agricraft.core.crop_sticks_collide": "Колізія опор для рослин",

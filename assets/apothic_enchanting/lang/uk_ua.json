@@ -5,12 +5,12 @@
     "apothic_enchanting:max_eterna.desc": "Максимальний обсяг Етерни, який ви можете використовувати на столі зачарування.",
 
     "block.apothic_enchanting.hellshelf": "Пеклополиця",
-    "block.apothic_enchanting.infused_hellshelf": "Просякнута пеклополиця",
+    "block.apothic_enchanting.infused_hellshelf": "Чаровита пеклополиця",
     "block.apothic_enchanting.blazing_hellshelf": "Пломенева пеклополиця",
     "block.apothic_enchanting.glowing_hellshelf": "Сяйна пеклополиця",
 
     "block.apothic_enchanting.seashelf": "Мореполиця",
-    "block.apothic_enchanting.infused_seashelf": "Просякнута мореполиця",
+    "block.apothic_enchanting.infused_seashelf": "Чаровита мореполиця",
     "block.apothic_enchanting.crystal_seashelf": "Кристалічна мореполиця",
     "block.apothic_enchanting.heart_seashelf": "Кована серцем мореполиця",
 
@@ -23,7 +23,7 @@
     "block.apothic_enchanting.soul_touched_sculkshelf": "Душе-торкнута скалкополиця",
 
     "block.apothic_enchanting.endshelf": "Ендополиця",
-    "block.apothic_enchanting.infused_endshelf": "Просякнута ендополиця",
+    "block.apothic_enchanting.infused_endshelf": "Чаровита ендополиця",
     "block.apothic_enchanting.pearl_endshelf": "Перламутрова ендополиця",
     "block.apothic_enchanting.draconic_endshelf": "Драконічна ендополиця",
 
@@ -156,7 +156,7 @@
     "item.apothic_enchanting.improved_scrap_tome": "Том відмінної утилізації",
     "item.apothic_enchanting.extraction_tome": "Том вилучення",
     "item.apothic_enchanting.warden_tendril": "Вусик боронителя",
-    "item.apothic_enchanting.infused_breath": "Просякнуте дихання дракона",
+    "item.apothic_enchanting.infused_breath": "Чаровите дихання дракона",
     "item.apothic_enchanting.flimsy_ender_lead": "Хиткий повідець Енду",
     "item.apothic_enchanting.flimsy_ender_lead.desc": "Може захоплювати та переміщувати тварин",
     "item.apothic_enchanting.ender_lead": "Повідець Енду",
@@ -309,7 +309,7 @@
     "advancements.apothic_enchanting.hellshelf.desc": "Отримайте пеклополицю.",
     
     "advancements.apothic_enchanting.upgrade_hellshelf": "Заволодіння пеклом",
-    "advancements.apothic_enchanting.upgrade_hellshelf.desc": "Покращте просякнуту пеклополицю.",
+    "advancements.apothic_enchanting.upgrade_hellshelf.desc": "Покращте чаровиту пеклополицю.",
     
     "advancements.apothic_enchanting.deepshelf": "Заглиблення в темряву",
     "advancements.apothic_enchanting.deepshelf.desc": "Активуйте дрімотну глибополицю.",
@@ -318,7 +318,7 @@
     "advancements.apothic_enchanting.sculkshelf.desc": "Створіть скалкополицю з вусика Боронителя.",
     
     "advancements.apothic_enchanting.endshelf": "Чарувальник, що вбиває драконів",
-    "advancements.apothic_enchanting.endshelf.desc": "Отримайте просякнуте дихання дракона, та створіть ендополицю.",
+    "advancements.apothic_enchanting.endshelf.desc": "Отримайте чаровите дихання дракона, та створіть ендополицю.",
     
     "advancements.apothic_enchanting.upgrade_endshelf": "Фінальна книжкова полиця",
     "advancements.apothic_enchanting.upgrade_endshelf.desc": "Покращте ендополицю до драконічної ендополиці.",
@@ -327,13 +327,13 @@
     "advancements.apothic_enchanting.seashelf.desc": "Отримайте мореполицю.",
     
     "advancements.apothic_enchanting.infuse_seashelf": "Просякнення моря",
-    "advancements.apothic_enchanting.infuse_seashelf.desc": "Отримайте просякнуту мореполицю через просякнення чарами.",
+    "advancements.apothic_enchanting.infuse_seashelf.desc": "Отримайте чаровиту мореполицю через просякнення чарами.",
     
     "advancements.apothic_enchanting.upgrade_seashelf": "Сон у холодному поту",
-    "advancements.apothic_enchanting.upgrade_seashelf.desc": "Покращте просякнуту мореполицю.",
+    "advancements.apothic_enchanting.upgrade_seashelf.desc": "Покращте чаровиту мореполицю.",
     
     "advancements.apothic_enchanting.infuse_hellshelf": "Просякнення пекла",
-    "advancements.apothic_enchanting.infuse_hellshelf.desc": "Отримайте просякнуту пеклополицю через просякнення чарами.",
+    "advancements.apothic_enchanting.infuse_hellshelf.desc": "Отримайте чаровиту пеклополицю через просякнення чарами.",
 
     "advancements.apothic_enchanting.shieldench": "Чарувальник щитів",
     "advancements.apothic_enchanting.shieldench.desc": "Зачаруйте щит.",

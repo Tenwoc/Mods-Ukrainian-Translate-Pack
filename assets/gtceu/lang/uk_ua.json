@@ -3747,7 +3747,7 @@
   "gtceu.placeholder_info.cmp.0": "Повертає 1 або 0 на основі виразу в його аргументах",
   "gtceu.placeholder_info.cmp.1": "Використання:",
   "gtceu.placeholder_info.cmp.2": "  {cmp <a> <operator> <b>} -> 1 або 0, оператор є одним із >, <, >=, <=, ==, !=",
-  "gtceu.placeholder_info.color.0": "Повертає текст з другого аргументу, розфарбований кольором з першого аргументу. Можна використовувати всі типові кольори чату minecraft.",
+  "gtceu.placeholder_info.color.0": "Повертає текст з другого аргументу, розфарбований кольором з першого аргументу. Можна використовувати всі усталені кольори чату minecraft.",
   "gtceu.placeholder_info.color.1": "Використання:",
   "gtceu.placeholder_info.color.2": "  {color <color> <text>} -> кольоровий текст",
   "gtceu.placeholder_info.combine.0": "Об'єднує всі свої аргументи в один рядок (шляхом екранування всіх пробілів між аргументами)",
