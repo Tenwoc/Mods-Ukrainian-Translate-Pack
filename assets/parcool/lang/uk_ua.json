@@ -119,7 +119,7 @@
   "parcool.command.message.success.setStaminaConsumption": "Встановити мінімальне споживання витривалости гравцем %d на %s на %d",
   "parcool.command.message.success.setPermissionInfiniteStamina": "Встановити дозвіл на нескінченну витривалість для гравця %d на %d",
   "parcool.command.message.success.setPermissionOfAction": "Встановити дозвіл гравцеві %d на дію %s на %d",
-  "parcool.command.message.success.setLimitationToDefault": "Встановити обмеження гравця %d до усталеного значення",
+  "parcool.command.message.success.setLimitationToDefault": "Встановити обмеження гравця %d до типового значення",
   "parcool.command.message.success.enableLimitation": "Увімкнути обмеження %d гравця",
   "parcool.command.message.success.disableLimitation": "Вимкнути обмеження гравця %d",
   "parcool.command.message.success.deleteLimitation": "Видалити обмеження : %d",

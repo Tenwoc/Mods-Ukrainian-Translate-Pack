@@ -8,7 +8,7 @@
   "fastquit.config.general.showSavingTime.toastsOnly": "Тільки сповіщення",
   "fastquit.config.performance.backgroundPriority.1": "1 (мінімальне)",
   "fastquit.config.performance.backgroundPriority.2": "2 (рекомендоване)",
-  "fastquit.config.performance.backgroundPriority.5": "5 (усталене)",
+  "fastquit.config.performance.backgroundPriority.5": "5 (типове)",
   "fastquit.config.performance.backgroundPriority.10": "10 (максимальне)",
   "fastquit.config.compat.allowMultipleServers.disabledForCompat": "§cTЦя опція відключена, щоб уникнути проблем з наступними модами:\n%s",
 

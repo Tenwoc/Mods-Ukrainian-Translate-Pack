@@ -7,7 +7,7 @@
   "pack_action.resourcepackoverrides.reload_settings.title": "Перезавантажити налаштування",
   "pack_action.resourcepackoverrides.restore_defaults.description": "Утримуйте %s для відновлення",
   "pack_action.resourcepackoverrides.restore_defaults.success": "Відновлено!",
-  "pack_action.resourcepackoverrides.restore_defaults.title": "Відновити усталені пакети",
+  "pack_action.resourcepackoverrides.restore_defaults.title": "Відновити типові пакети",
   "pack_action.resourcepackoverrides.toggle_debug.description": "Утримуйте %s для перемикання",
   "pack_action.resourcepackoverrides.toggle_debug.success": "Увімкнено!",
   "pack_action.resourcepackoverrides.toggle_debug.title": "Перемкнути Id пакетів"

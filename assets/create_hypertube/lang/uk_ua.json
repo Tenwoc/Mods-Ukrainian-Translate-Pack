@@ -45,7 +45,7 @@
   "create_hypertube.ponder.entrance.text_3": "Чим швидше оберти, тим більша початкова швидкість.",
   "create_hypertube.ponder.entrance.text_4": "Ви можете змінити режим входу, застосувавши гайковий ключ.",
   "create_hypertube.ponder.accelerator.header": "Прискорювач гіпертруби",
-  "create_hypertube.ponder.accelerator.text_1": "Усталено прискорювачі гіпертруби збільшують швидкість істот, що подорожують гіпертрубою.",
+  "create_hypertube.ponder.accelerator.text_1": "Типово прискорювачі гіпертруби збільшують швидкість істот, що подорожують гіпертрубою.",
   "create_hypertube.ponder.accelerator.text_2": "Ви можете перемкнути режим на ГАЛЬМУВАННЯ, натиснувши ПКМ по прискорювачу.",
   "create_hypertube.ponder.splitter.header": "Трійник гіпертруби",
   "create_hypertube.ponder.splitter.text_1": "Трійник гіпертруби може поєднуватися із трьома гіпертрубами, розгалужуючи кілька шляхів.",

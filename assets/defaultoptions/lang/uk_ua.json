@@ -1,7 +1,7 @@
 {
-  "defaultoptions.configuration.title": "Усталені параметри",
-  "defaultoptions.configuration.defaultDifficulty": "Усталена складність",
-  "defaultoptions.configuration.defaultDifficulty.tooltip": "Усталена складність, вибрана для новостворених світів.",
+  "defaultoptions.configuration.title": "Типові параметри",
+  "defaultoptions.configuration.defaultDifficulty": "Типова складність",
+  "defaultoptions.configuration.defaultDifficulty.tooltip": "Типова складність, вибрана для новостворених світів.",
   "defaultoptions.configuration.lockDifficulty": "Зафіксувати складність",
   "defaultoptions.configuration.lockDifficulty.tooltip": "Встановіть значення true, якщо складність для нових світів має бути зафіксована на певному сталому значенні. Гравці не зможуть розблокувати її без зовнішніх інструментів! Можливо, це погана ідея. Я не рекомендую. Чому я додаю цю опцію?"
 }

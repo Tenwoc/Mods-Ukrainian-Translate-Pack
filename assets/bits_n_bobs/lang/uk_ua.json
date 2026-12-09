@@ -75,7 +75,7 @@
   "block.bits_n_bobs.chain_pulley": "Ланцюгова лебідка",
   "block.bits_n_bobs.chain_pulley_magnet": "Лебідковий магніт",
   "block.bits_n_bobs.chain_rope": "Лебідковий ланцюг",
-  "block.bits_n_bobs.chair.tooltip.behaviour1": "Садить гравця в _крісло_. Натисніть _клавішу «Крастися»_, щоб злізти (усталено Shift).",
+  "block.bits_n_bobs.chair.tooltip.behaviour1": "Садить гравця в _крісло_. Натисніть _клавішу «Крастися»_, щоб злізти (типово Shift).",
   "block.bits_n_bobs.chair.tooltip.condition1": "ПКМ по кріслу",
   "block.bits_n_bobs.chair.tooltip.summary": "Присядьте та насолоджуйтеся поїздкою! Прив'язує гравця до рухомої _приладини_. Можна використати як прості меблі, а також пофарбувати з естетичною метою — виглядає навіть крутіше, ніж сидіння. Змінює _форму_ та _положення спинки_ залежно від навколишніх факторів.",
   "block.bits_n_bobs.cogwheel_chain_carriage": "Візок ланцюгової шестерні",

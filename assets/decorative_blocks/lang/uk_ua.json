@@ -75,7 +75,7 @@
   "wiki.decorative_blocks.support.behavior3": "§3Приховати/відобразити сторону",
   "wiki.decorative_blocks.seat": "§3ПКМ крадькома у повітрі, щоб перемикнути між станами.",
   "wiki.decorative_blocks.stepladder": "§3ПКМ крадькома у повітрі, щоб перемикнути між станами.",
-  "wiki.decorative_blocks.copy1": "§3Усталено вставляє, ПКМ крадькома щоб скопіювати.",
+  "wiki.decorative_blocks.copy1": "§3Типово вставляє, ПКМ крадькома щоб скопіювати.",
   "wiki.decorative_blocks.copy2": "§3Скопійовано: %s",
   "message.decorative_blocks.invalid_bonfire_activator_config": "Сталася помилка в конфігурації під час активації багаття!",
   "key.decorative_blocks.switch_item_state": "Перемикач стану предмета"

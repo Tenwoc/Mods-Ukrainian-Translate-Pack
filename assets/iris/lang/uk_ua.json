@@ -56,7 +56,7 @@
   "options.iris.importSettings.tooltip": "Імпортувати налаштування з файлу",
   "options.iris.exportSettings.tooltip": "Експортувати налаштування у файл",
   "options.iris.mustDisableFullscreen": "Будь ласка, спершу вимкніть повноекранний режим!",
-  "options.iris.setToDefault": "Встановити усталені значення?",
+  "options.iris.setToDefault": "Встановити типові значення?",
   "options.iris.profile": "Профіль",
   "options.iris.profile.custom": "Користувацький",
   "options.iris.shadowDistance": "Макс. відстань тіней",

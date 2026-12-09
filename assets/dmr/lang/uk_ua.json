@@ -208,7 +208,7 @@
   "dmr.config.server.base_speed": "Базова швидкість",
   "dmr.config.server.base_speed.tooltip": "Базова швидкість руху для всіх драконів.",
   "dmr.config.server.dragon_egg_spawn_chance": "Шанс появи яєць дракона",
-  "dmr.config.server.dragon_egg_spawn_chance.tooltip": "Множник шансів появи яєць дракона в джерелах здобичі. 0 вимикає появу, 1 - усталений шанс, 2 подвоює шанс.",
+  "dmr.config.server.dragon_egg_spawn_chance.tooltip": "Множник шансів появи яєць дракона в джерелах здобичі. 0 вимикає появу, 1 - стандартний шанс, 2 подвоює шанс.",
   "dmr.config.server.dragon_history_size": "Розмір історії дракона",
   "dmr.config.server.dragon_history_size.tooltip": "Максимальна кількість драконів, яких потрібно відстежувати в історії драконів. Це дає змогу відкликати відсутніх драконів за допомогою команд. Більші значення можуть збільшити розмір файлу світу.",
   "dmr.config.server.enable_blank_egg": "Увімкнути чисте яйце",

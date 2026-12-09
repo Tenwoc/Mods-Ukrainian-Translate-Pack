@@ -41,12 +41,12 @@
 
   "healpgood.main.config.seasonalHearts": "Вигляд сердець",
   "healpgood.main.enum.seasonalHearts.VANILLA": "Динамічний",
-  "healpgood.main.enum.seasonalHearts.NOSEASON": "Усталений",
+  "healpgood.main.enum.seasonalHearts.NOSEASON": "Типовий",
   "healpgood.main.enum.seasonalHearts.CHRISTMAS": "Різдвяний",
   "healpgood.main.enum.seasonalHearts.PRIDE": "Місяць гордості",
   "healpgood.main.enum.seasonalHearts.APRIL": "День дурня",
   "healpgood.main.enum.seasonalHearts.HALLOWEEN": "Геловін",
-  "healpgood.main.config.seasonalHearts.desc": "Цей вибір визначатиме зовнішній вигляд §dсердець§r.\n\n§2Динамічний§r змінює вигляд сердець залежно від пори року.\n\n§2Усталений§r зберігає звичайний вигляд сердець.\n\nУсі інші варіанти вмикають сезонні текстури протягом усього року",
+  "healpgood.main.config.seasonalHearts.desc": "Цей вибір визначатиме зовнішній вигляд §dсердець§r.\n\n§2Динамічний§r змінює вигляд сердець залежно від пори року.\n\n§2Типовий§r зберігає звичайний вигляд сердець.\n\nУсі інші варіанти вмикають сезонні текстури протягом усього року",
 
   "healpgood.main.config.category": "Healing Pretty Good",
   "healpgood.hearts.config.category": "Серця",
@@ -70,9 +70,9 @@
   "healpgood.main.config.heartLanternX.desc": "Максимальна §2горизонтальна відстань§r, на якій ви можете перебувати від §dліхтаря-серця§r, щоб отримувати регенерацію",
   "healpgood.main.config.heartLanternY.desc": "Максимальна §2вертикальна відстань§r, на якій ви можете перебувати від §dЛіхтаря-серця§r, щоб отримувати регенерацію",
 
-  "healpgood.hearts.config.regularDropChance.desc": "§2Усталений шанс§r, з яким моб скидає серця після смерті",
-  "healpgood.hearts.config.passiveAugment.desc": "Ця величина §cвіднімається§r від §2усталеного шансу скидання§r, якщо моб є пасивним",
-  "healpgood.hearts.config.healthAugment.desc": "Ця величина буде помножена на §dзагальний запас здоров’я§r моба, а потім додана до §2усталеного шансу скидання§r",
+  "healpgood.hearts.config.regularDropChance.desc": "§2Стандартний шанс§r, з яким моб скидає серця після смерті",
+  "healpgood.hearts.config.passiveAugment.desc": "Ця величина §cвіднімається§r від §2типового шансу скидання§r, якщо моб є пасивним",
+  "healpgood.hearts.config.healthAugment.desc": "Ця величина буде помножена на §dзагальний запас здоров’я§r моба, а потім додана до §2типового шансу скидання§r",
   "healpgood.hearts.config.healthToHearts.desc": "Це значення використовується для визначення §dкількості здоров’я§r, необхідної для випадання §2додаткових сердець.§r\n\n§dЗдоров’я§r §a/ Кількість§r = §bСерця\n\n\n§cВстановлення цього параметра на 0 запобігає випаданню додаткових сердець",
   "healpgood.hearts.config.chanceDecay.desc": "Кожного разу, коли моб скидає §2додаткове серце§r, шанс на випадання наступного §cзменшується§r на цю величину!",
 

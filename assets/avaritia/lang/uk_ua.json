@@ -191,7 +191,7 @@
     "config.avaritia.shovel_break_range": "Досяжність руйнування лопатою",
     "config.avaritia.shovel_break_range.tooltip": "Досяжність для руйнування лопатою нескінченності",
     "config.avaritia.singularity_time_required": "Необхідний час сингурярності",
-    "config.avaritia.singularity_time_required.tooltip": "Усталений необхідний час сингурярності",
+    "config.avaritia.singularity_time_required.tooltip": "Стандартний необхідний час сингурярності",
     "config.avaritia.slot_stack_limit": "Ліміт розміру стосу",
     "config.avaritia.slot_stack_limit.tooltip": "Максимальна кількість предметів у слоті",
     "config.avaritia.sub_arrow_damage": "Додаткова шкода стріл",

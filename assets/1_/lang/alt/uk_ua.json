@@ -750,7 +750,7 @@
    "rpo.mutp.textCategory.create_feets": "Create: «Стопи» або «Стопи»",
    "rpo.mutp.textCategory.create_feets.splav": "Стоп",
    "rpo.mutp.textCategory.create_feets.stop": "Стоп",
-   "rpo.mutp.textCategory.create_feets.tooltip": "В офіційному перекладі Create використовується термін «Стоп» для перекладу слова «Alloy».\nMUTP усталено змінює це на «Стоп». Ви можете повернути оригінальний переклад.",
+   "rpo.mutp.textCategory.create_feets.tooltip": "В офіційному перекладі Create використовується термін «Стоп» для перекладу слова «Alloy».\nMUTP типово змінює це на «Стоп». Ви можете повернути оригінальний переклад.",
    "rpo.mutp.textCategory.occultism_new.old": "1.21.1",
    "rpo.mutp.textCategory.stopy_for_all": "Стопи усім",
    "rpo.mutp.textCategory.stopy_for_all.splav": "Стоп",

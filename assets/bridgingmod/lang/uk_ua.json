@@ -27,7 +27,7 @@
 
     "config.bridgingmod.option.enableBridgingAssist": "Увімкнути мостове розміщення",
     "config.bridgingmod.option.enableBridgingAssist.description.0": "Чи має бути активним мостове розміщення, подібне до основи? Фактично вмикає/вимикає більшість функцій мода.\n",
-    "config.bridgingmod.option.enableBridgingAssist.description.1": "Це також прив’язано до клавіші в налаштуваннях керування (усталено ',')",
+    "config.bridgingmod.option.enableBridgingAssist.description.1": "Це також прив’язано до клавіші в налаштуваннях керування (типово ',')",
     "config.bridgingmod.option.enableBridgingAssist.description.2": "^ також відоме як розміщення з обходом, подібно до Quark",
     "config.bridgingmod.option.minBridgeDistance": "Мінімальна вдстань мостового розміщення",
     "config.bridgingmod.option.minBridgeDistance.description.0": "На якій відстані повинен знаходитися блок від вас, щоб його можна було з’єднати.",
@@ -90,7 +90,7 @@
     "config.bridgingmod.option.enableNonSolidReplace.description.0": "Дає змогу мостовому розміщенню замінювати 'замінні' блоки, такі як висока трава та вода.",
     "config.bridgingmod.option.perspectiveLock": "Блокування перспективи",
     "config.bridgingmod.option.perspectiveLock.description.0": "Як повинні розраховуватися позиції розміщення? Чи повинно це копіювати вашу поточну перспективу (тобто від першої та третьої особи. F5), чи завжди використовувати лінію огляду голови гравця?\n",
-    "config.bridgingmod.option.perspectiveLock.description.1": "Якщо ви використовуєте 'Free View' або 'Better Third Person' і вам не подобається усталена поведінка, спробуйте змінити цей параметр.",
+    "config.bridgingmod.option.perspectiveLock.description.1": "Якщо ви використовуєте 'Free View' або 'Better Third Person' і вам не подобається стандартна поведінка, спробуйте змінити цей параметр.",
     "config.bridgingmod.option.bridgingSnapStrength": "Сила притягнення мостового розміщення",
     "config.bridgingmod.option.bridgingSnapStrength.description.0": "⚠ Експериментально! Ця функція дуже мало тестувалася і дивно працює на близьких краях.\n",
     "config.bridgingmod.option.bridgingSnapStrength.description.1": "Змінює розмір хітбоксу, що використовується при мостовому розміщенні, менші значення роблять його менш чутливим.\n",

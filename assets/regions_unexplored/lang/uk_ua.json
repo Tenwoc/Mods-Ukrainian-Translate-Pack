@@ -825,7 +825,7 @@
   "config.regions_unexplored.category.regions": "Регіони",
   "config.regions_unexplored.category.vanilla_changes": "Зміни ванільної гри",
   "config.regions_unexplored.category.worldgen_surface_rules": "Правила генерації світу на поверхні",
-  "config.regions_unexplored.default": "Усталено: ",
+  "config.regions_unexplored.default": "Типово: ",
   "config.regions_unexplored.option.badlands_saguaros": "Сагуаро у безплідних землях",
   "config.regions_unexplored.option.badlands_saguaros.tooltip": "Кактуси сагуаро генеруватимуться у безплідних землях та лісистих безплідних землях.",
   "config.regions_unexplored.option.badlands_steppe_grass": "Степова трава у безплідних землях",

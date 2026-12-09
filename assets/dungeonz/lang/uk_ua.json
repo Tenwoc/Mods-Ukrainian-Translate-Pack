@@ -87,7 +87,7 @@
     "hud.dungeonz.dungeon_countdown": "%s",
 
     "dungeon.op_screen.dungeon_type": "Тип підземелля",
-    "dungeon.op_screen.default_difficulty": "Усталена складність",
+    "dungeon.op_screen.default_difficulty": "Типова складність",
     "dungeon.op_screen.gate_block_id": "Ідентифікатор блоку воріт",
     "dungeon.op_screen.gate_particle_id": "Ідентифікатор ефекту воріт",
     "dungeon.op_screen.gate_unlock_item_id": "Ідентифікатор предмета для відкриття воріт",

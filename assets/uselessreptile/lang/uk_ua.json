@@ -170,7 +170,7 @@
   "config.uselessreptile.option.enableCameraOffset.@Tooltip": "Вмикає зміщення камери від третьої особи під час їзди на драконі.\nЯкщо вимкнено, зміщення не застосовуватимуться.",
   "config.uselessreptile.option.enableCrosshair.@Tooltip": "Вмикає перехрестя прицілу від третьої особи під час їзди на драконі.",
   "config.uselessreptile.option.autoThirdPerson.@Tooltip": "Автоматично перемикає перспективу під час початку та зупинки їзди на драконі.",
-  "config.uselessreptile.option.disableNamedEntityModels.@Tooltip": "Запобігає застосуванню спеціальних текстур і моделей та використовує усталені налаштування.",
+  "config.uselessreptile.option.disableNamedEntityModels.@Tooltip": "Запобігає застосуванню спеціальних текстур і моделей та використовує типові налаштування.",
   "config.uselessreptile.option.disableEmissiveTextures.@Tooltip": "Запобігає промальовуванню сяйного шару на драконі.",
   "config.uselessreptile.option.attackBoxesInDebug.@Tooltip": "Вмикає промальовування меж блоків атаки дракона, коли ввімкнено налагодження хітбоксу.",
   "config.uselessreptile.option.lightningChaserThunderstormSpawnChance.@Tooltip": "Імовірність появи Переслідувача блискавок щоразу, коли гра намагається його створити під час грози",

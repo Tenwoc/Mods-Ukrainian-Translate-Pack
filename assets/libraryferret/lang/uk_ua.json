@@ -22,7 +22,7 @@
   "comment._________group________________.useless": "_____________________________________________",
   "block.libraryferret.unbreakable_gold_beacon": "Незнищенний золотий маяк",
   "gui.libraryferret.false": "ні",
-  "gui.libraryferret.props.default_value": "Усталено: %s",
+  "gui.libraryferret.props.default_value": "Типово: %s",
   "gui.libraryferret.props.description.boolean.creative.enable_item_group_ferret": "Увімкніть або вимкніть групу \"Ferret item\" у творчому меню. Щоб повністю вимкнути предмети/блоки, скористайтеся кастомним датапаком або модом KubeJS/Crafttweaker.",
   "gui.libraryferret.props.type_value": "Тип: %s",
   "gui.libraryferret.search": "Пошук",

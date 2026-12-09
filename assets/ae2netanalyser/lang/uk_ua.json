@@ -17,7 +17,7 @@
   "gui.ae2netanalyser.network_analyser.NODE.DENSE": "Щіль. вузол",
   "gui.ae2netanalyser.network_analyser.NODE.MISSING": "Поза мереж.",
   "gui.ae2netanalyser.network_analyser.channel.INFINITE": "Канали: Нескінченні",
-  "gui.ae2netanalyser.network_analyser.channel.DEFAULT": "Канали: Усталено",
+  "gui.ae2netanalyser.network_analyser.channel.DEFAULT": "Канали: Типово",
   "gui.ae2netanalyser.network_analyser.channel.X2": "Канали: x2",
   "gui.ae2netanalyser.network_analyser.channel.X3": "Канали: x3",
   "gui.ae2netanalyser.network_analyser.channel.X4": "Канали: x4",

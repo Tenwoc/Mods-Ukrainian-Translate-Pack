@@ -1,5 +1,5 @@
 {
-  "config.jade.plugin_tesseract.remove_default": "Tesseract - Видалити усталену інформацію",
+  "config.jade.plugin_tesseract.remove_default": "Tesseract - Видалити базову інформацію",
   "config.jade.plugin_tesseract.tesseract": "Tesseract - Інформація",
   "gui.tesseract.add": "Створити",
   "gui.tesseract.add.add": "Створити",

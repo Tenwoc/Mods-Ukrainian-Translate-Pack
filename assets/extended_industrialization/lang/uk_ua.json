@@ -315,8 +315,8 @@
   "text.extended_industrialization.tool_switched_fortune": "Увімкнено режим Удачі!", 
   "text.extended_industrialization.tool_switched_looting": "Увімкнено режим Грабунку!", 
   "text.extended_industrialization.tool_switched_silk_touch": "Увімкнено режим Шовкового дотику!", 
-  "text.extended_industrialization.universal_transformer_from_tier_input": "Оболонка для рівня кабелю, з якого конвертувати (усталено LV).", 
-  "text.extended_industrialization.universal_transformer_to_tier_input": "Оболонка для рівня кабелю, до якого конвертувати (усталено LV).", 
+  "text.extended_industrialization.universal_transformer_from_tier_input": "Оболонка для рівня кабелю, з якого конвертувати (типово LV).", 
+  "text.extended_industrialization.universal_transformer_to_tier_input": "Оболонка для рівня кабелю, до якого конвертувати (типово LV).", 
   "text.extended_industrialization.voltage_value_for_cost": "  - %s: %s за %s", 
   "text.extended_industrialization.waste_collector_help": "При розміщенні під тваринами збирає нечистоти.", 
   "text.extended_industrialization.windings_tesla_tower_tier": "Дає змогу вежі Тесла передавати до %s у межах %s блоків з пасивним витоком %s." 

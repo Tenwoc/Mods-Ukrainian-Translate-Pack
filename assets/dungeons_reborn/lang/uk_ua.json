@@ -80,5 +80,5 @@
   "toggle.dungeons_reborn.target_players": "Цільові гравці",
   "toggle.dungeons_reborn.teammate_only": "Тільки товариш по команді",
 
-  "command.dungeons_reborn.resetgamerules": "Скинути %s ігрових правил Dungeons Reborn до усталених значень"
+  "command.dungeons_reborn.resetgamerules": "Скинути %s ігрових правил Dungeons Reborn до типових значень"
 }

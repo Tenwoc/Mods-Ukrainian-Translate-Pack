@@ -94,7 +94,7 @@
 
   "option.immersive_aircraft.general": "Загальні налаштування",
   "option.immersive_aircraft.separateCamera": "Використовувати окремі налаштування виду в літаках.",
-  "option.immersive_aircraft.useThirdPersonByDefault": "Усталено використовувати перегляд від третьої особи.",
+  "option.immersive_aircraft.useThirdPersonByDefault": "Типово використовувати перегляд від третьої особи.",
   "option.immersive_aircraft.enableTrails": "Фантастичні парові сліди.",
   "option.immersive_aircraft.enableAnimatedSails": "Анімовані вітрила.",
   "option.immersive_aircraft.renderDistance": "Відстань промальовування у блоках.",

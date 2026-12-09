@@ -83,7 +83,7 @@
   "create_dragons_plus.fragile_fluid_tank.effect.water": "Гасить вогонь та зволожує або охолоджує придатні блоки",
   "create_dragons_plus.ponder.air_current_interact_with_block.header": "Потоки повітря купних обробок з симульованих приладин",
   "create_dragons_plus.ponder.air_current_interact_with_block.text_1": "Потоки повітря купних обробок з симульованих приладин мажуть впливати на блоки",
-  "create_dragons_plus.ponder.air_current_interact_with_block.text_2": "Дія повітряного потоку купного топлення усталено вимкнена, щоб не дати новачкам випадково спалити своє житло",
+  "create_dragons_plus.ponder.air_current_interact_with_block.text_2": "Дія повітряного потоку купного топлення типово вимкнена, щоб не дати новачкам випадково спалити своє житло",
   "create_dragons_plus.ponder.bulk_coloring.header": "Купне фарбування",
   "create_dragons_plus.ponder.bulk_coloring.text_1": "Проходячи через рідкий барвник, повітряний потік стає знаряддям для фарбування",
   "create_dragons_plus.ponder.bulk_coloring.text_2": "Подібно до купного топлення та копчення, купне фарбування автоматично отримує сумісність із певними рецептами із використанням барвників",

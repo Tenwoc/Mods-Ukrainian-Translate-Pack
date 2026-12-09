@@ -15,7 +15,7 @@
   "_comment": "# не переводити рядки між лапками, вони використовуються у коді",
   "jer.config.hiddenTabs.description": "Вкладки, додані JER: 'dungeon', 'enchantment', 'mob', 'villager', 'worldgen' та 'plant'",
 
-  "_comment": "#Усталені виміри",
+  "_comment": "#Типові виміри",
   "jer.dim.all": "Всі",
   "jer.dim.minecraft:overworld": "Верхній світ",
   "jer.dim.minecraft:the_nether": "Незер",

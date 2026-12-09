@@ -17,7 +17,7 @@
 	"globalxp.configuration.renderCustomName": "Відображення користувацького імені",
 	"globalxp.configuration.renderCustomName.tooltip": "Чи повинно користувацька назва блоку досвіду відображатися над ним",
 	"globalxp.configuration.xpForComparator": "Досвід для компаратора",
-	"globalxp.configuration.xpForComparator.tooltip": "Обсяг досвіду, необхідний для того, щоби компаратор вивів сигнал силою 1. Усталено, сигнал буде максимальним при досяганні 30 рівнів.",
+	"globalxp.configuration.xpForComparator.tooltip": "Обсяг досвіду, необхідний для того, щоби компаратор вивів сигнал силою 1. Типово, сигнал буде максимальним при досяганні 30 рівнів.",
 	"globalxp.configuration.pickupXP": "Підбирання досвіду",
 	"globalxp.configuration.pickupXP.tooltip": "Чи повинен блок досвіду підбирати сфери досвіду навколо себе",
 	"globalxp.configuration.pickupRange": "Дальність підбирання",

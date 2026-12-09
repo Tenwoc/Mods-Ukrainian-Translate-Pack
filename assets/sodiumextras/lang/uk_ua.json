@@ -126,7 +126,7 @@
   "sodium.extras.options.zoom.easing.desc": "Згладжування прогресу анімації буде підвищено до цієї експоненти для згладжування. Більші числа будуть відчуватися швидшими. Рекомендується також збільшити `zoomSmoothnessMs` при збільшенні цього параметра. Встановіть значення `1`, щоб вимкнути.",
   "sodium.extras.options.zoom.quadratics.title": "Використовувати квадратичні функції",
   "sodium.extras.options.zoom.quadratics.desc": "Відсоток масштабування буде піднесений до квадрата перед застосуванням, якщо `true`. Робить різницю в поля зору більш рівномірною. Якщо ви не розумієте, як це працює, краще залишити це значення.",
-  "sodium.extras.options.zoom.default.title": "Усталене збільшення",
+  "sodium.extras.options.zoom.default.title": "Стандартне збільшення",
   "sodium.extras.options.zoom.default.desc": "Відсоток початкового масштабування.",
   "sodium.extras.options.zoom.toggle.title": "Режим перемикання",
   "sodium.extras.options.zoom.toggle.desc": "Якщо `true`, клавіша збільшення буде діяти як перемикач. Якщо `false`, збільшення буде активним тільки під час утримання клавіші.",

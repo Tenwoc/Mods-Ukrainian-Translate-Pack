@@ -37,7 +37,7 @@
   "stellarity.config.enabled": "Увімкнено",
   "stellarity.config.disabled": "Вимкнено",
   "stellarity.config.click_to_edit": "Натисніть, щоб редагувати",
-  "stellarity.config.default": "Усталено: %s",
+  "stellarity.config.default": "Типово: %s",
 
   "stellarity.config.join_message.title": "Повідомлення про приєднання",
   "stellarity.config.join_message.description": "Чи надсилати коротке повідомлення про завантаження Stellarity при вході в цей світ. Розробникам модпаків пропонується перевірити додаток «Вимкнути повідомлення про приєднання глобально»!",

@@ -11,7 +11,7 @@
   "ftbpackcompanion.key.category": "Pack Companion",
   "ftbpackcompanion.key.open_action_pad": "Відкрити Панель дій",
   "ftbpackcompanion.key.rotate_pos": "Повернути шаблон",
-  "ftbpackcompanion.shaders_notice.no_shaders.description": "Шейдери включені до цього пакета, але усталено вимкнені. Бажаєте їх увімкнути? Шейдери можуть бути ресурсомісткими, викликати проблеми з деякими модами та можуть бути несумісними з вашим обладнанням.",
+  "ftbpackcompanion.shaders_notice.no_shaders.description": "Шейдери включені до цього пакета, але типово вимкнені. Бажаєте їх увімкнути? Шейдери можуть бути ресурсомісткими, викликати проблеми з деякими модами та можуть бути несумісними з вашим обладнанням.",
   "ftbpackcompanion.shaders_notice.no_shaders.title": "Без шейдерів",
   "ftbpackcompanion.shaders_notice.shaders.description": "Якщо ви хочете використовувати шейдери, ви можете увімкнути їх тут, щоб відчути збірку із яскравим виглядом та атмосферою. \nЯкщо виникнуть будь-які проблеми, ви завжди зможете вимкнути їх пізніше в налаштуваннях відео.",
   "ftbpackcompanion.shaders_notice.shaders.title": "Шейдери",

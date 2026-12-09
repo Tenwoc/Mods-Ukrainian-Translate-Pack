@@ -215,7 +215,7 @@
   "gui.draconicevolution.flow_gate.flow": "Потік",
   "gui.draconicevolution.flow_gate.flow.info": "Реальний потік буде варіюватися між двома вказаними значеннями залежно від сили сигналу редстоуна, що подається на блок.",
   "gui.draconicevolution.flow_gate.overridden": "Перевизначення",
-  "gui.draconicevolution.flow_gate.overridden.info": "Усталені елементи керування вимкнуті комп’ютером.",
+  "gui.draconicevolution.flow_gate.overridden.info": "Стандартні елементи керування вимкнуті комп’ютером.",
   "gui.draconicevolution.flow_gate.redstone_high": "Високий сигнал редстоуну",
   "gui.draconicevolution.flow_gate.redstone_high.info": "Потік буде пропущений при отриманні сигналу редстоуну в 15 одиниць.",
   "gui.draconicevolution.flow_gate.redstone_low": "Низький сигнал редстоуну",

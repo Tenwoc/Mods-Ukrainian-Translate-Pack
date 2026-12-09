@@ -258,7 +258,7 @@
   "ui.irons_jewelry.quality.description": "Коли %s використовується як основна деталь у ювелірному виробі, ефективність усіх ефектів множиться на %s",
   "ui.irons_jewelry.bonus_type.description": "Коли предмет надає ефект: %s, використання %s забезпечує ефект: %s.",
   "ui.irons_jewelry.bonus_type.parameter_description": "Використовує %s матеріала.",
-  "ui.irons_jewelry.artisan_scroll_description.unlocked": "Шаблон %s є усталено відкритим, і може бути миттєво використаний у майструванні %s",
+  "ui.irons_jewelry.artisan_scroll_description.unlocked": "Шаблон %s є типово відкритим, і може бути миттєво використаний у майструванні %s",
   "ui.irons_jewelry.artisan_scroll_description.locked": "Шаблон %s заблоковано — спочатку треба знайти та вивчити %s.",
   "ui.irons_jewelry.artisan_scroll_description.unknown": "Додаткової інформації щодо пошуку цього шаблона немає"
 }

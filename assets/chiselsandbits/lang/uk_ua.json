@@ -358,7 +358,7 @@
   "mod.chiselsandbits.config.settings.placement.color.not-fitting.comment": "Колір невдачі через те, що блок не помістився",
   "mod.chiselsandbits.config.settings.placement.color.missing-bits-or-space.comment": "Колір невдачі через брак фрагментів або місця",
   "mod.chiselsandbits.config.settings.chiseling-previews.comment": "Налаштовує попередній перегляд Висікання та розміщення.",
-  "mod.chiselsandbits.config.settings.chiseling-previews.default.comment": "Налаштовує попередній перегляд Висікання та усталене розміщення.",
+  "mod.chiselsandbits.config.settings.chiseling-previews.default.comment": "Налаштовує попередній перегляд Висікання та стандартне розміщення.",
   "mod.chiselsandbits.config.settings.chiseling-previews.default.colors.comment": "Налаштовує кольори контурів, які мають Висікання і попередній перегляд розміщення.",
   "mod.chiselsandbits.config.settings.chiseling-previews.default.colors.chiseling.comment": "Колір для контуру попереднього перегляду Висікання.",
   "mod.chiselsandbits.config.settings.chiseling-previews.default.colors.placement.comment": "Колір для контуру попереднього перегляду розміщення.",

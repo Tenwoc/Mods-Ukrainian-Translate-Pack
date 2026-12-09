@@ -384,7 +384,7 @@
   "text.autoconfig.legacies_and_legends.option.misc.wandering_trader_trades": "Торги мандрівного крамаря",
   "text.autoconfig.legacies_and_legends.option.misc.wandering_trader_trades.@Tooltip": "Чи повинні мандрівні крамарі мати покращені торги та здатні продавати предмети з Legacies and Legends.",
   "text.autoconfig.legacies_and_legends.option.misc.no_creeper_discs": "Вимкнути платівки кріпера",
-  "text.autoconfig.legacies_and_legends.option.misc.no_creeper_discs.@Tooltip": "Чи забороняти кріперам скидати платівки C418 на користь їхнього пошуку лише у відповідних структурах. Усталено вимкнено.",
+  "text.autoconfig.legacies_and_legends.option.misc.no_creeper_discs.@Tooltip": "Чи забороняти кріперам скидати платівки C418 на користь їхнього пошуку лише у відповідних структурах. Типово вимкнено.",
 
   "text.autoconfig.legacies_and_legends.option.integrations": "Інтеграція модів",
   "text.autoconfig.legacies_and_legends.option.integrations.bloom": "Bloom",

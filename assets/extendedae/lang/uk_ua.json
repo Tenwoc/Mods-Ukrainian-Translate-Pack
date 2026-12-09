@@ -500,7 +500,7 @@
   "wireless_advanced.cleared": "Всі збережені підключення очищено",
   "gui.expatternprovider.precise_export_bus.exact": "Точна кількість",
   "gui.expatternprovider.precise_export_bus.batch": "Пакетний вихід",
-  "gui.expatternprovider.precise_storage_bus.default": "Усталений",
+  "gui.expatternprovider.precise_storage_bus.default": "Типовий",
   "gui.expatternprovider.precise_storage_bus.greater_equal": "Показувати більше або рівно",
   "gui.expatternprovider.precise_storage_bus.greater": "Показувати більше",
   "gui.expatternprovider.precise_storage_bus.equal": "Показувати рівно",

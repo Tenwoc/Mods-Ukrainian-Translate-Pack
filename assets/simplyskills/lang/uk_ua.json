@@ -326,13 +326,13 @@
 
 
   "text.autoconfig.simplyskills.option.client.enableAscendancy":                                             "Увімкнути дерево навичок Вознесіння",
-  "text.autoconfig.simplyskills.option.client.enableAscendancy.@Tooltip":                                    "Усталено увімкнено, дерево Вознесіння\nрозблоковується після витрачання максимальної кількості балів\nу базовому дереві навичок і відкриває довгострокову прогресію.",
+  "text.autoconfig.simplyskills.option.client.enableAscendancy.@Tooltip":                                    "Типово увімкнено, дерево Вознесіння\nрозблоковується після витрачання максимальної кількості балів\nу базовому дереві навичок і відкриває довгострокову прогресію.",
   "text.autoconfig.simplyskills.option.client.treeResetOnDeath":                                             "Скинути дерева навичок після смерті",
   "text.autoconfig.simplyskills.option.client.treeResetOnDeath.@Tooltip":                                    "Скидає всі дерева навичок Simply Skills після смерті. \nПри цьому стираються всі вкладені очки та досвід.",
   "text.autoconfig.simplyskills.option.client.treeExpLossOnDeath":                                             "Втрачати досвід дерева навичок при смерті",
   "text.autoconfig.simplyskills.option.client.treeExpLossOnDeath.@Tooltip":                                    "Віднімає відсоток поточного досвіду після смерті з усіх дерев навичок. \nЗначення віднімається від поточного досвіду і ніколи не буде меншим за 0.",
-  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees":                                   "Вимкнути усталені дерева навичок",
-  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees.@Tooltip":                          "Вимикає усталені дерева 'Видобуток' і 'Бій', \nякі постачаються разом з навичками Puffish.",
+  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees":                                   "Вимкнути типові дерева навичок",
+  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees.@Tooltip":                          "Вимикає типові дерева 'Видобуток' і 'Бій', \nякі постачаються разом з навичками Puffish.",
   "text.autoconfig.simplyskills.option.client.enableBuildSharing":                                           "Увімкнути спільний доступ до збірки",
   "text.autoconfig.simplyskills.option.client.enableBuildSharing.@Tooltip":                                  "Дає змогу гравцям використовувати хроніки навичок, \nстворені іншими гравцями.",
   "text.autoconfig.simplyskills.option.client.skillChronicleCooldown":                                        "Перезаряджання хроніки навичок",
@@ -1530,7 +1530,7 @@
   "text.skills.berserkerSignatureBerserkingLeapPull.description": "§7Руйнівний стрибок тепер притягує ворогів, що знаходяться поблизу, замість того, щоб відкидати їх назад.",
 
   "text.skills.necromancerSignatureSummoningRitual.title": "Сигнатурна здібність: §6[Ритуал виклику]§7",
-  "text.skills.necromancerSignatureSummoningRitual.description": "§7\nВиконує ритуал, щоб викликати неживого міньйона.\n\nУсталено ця здатність викликає §fСтрахоблиска§7 - повітряного міньйона, який атакує ворогів і завдає їм фізичної шкоди в ближньому бою.\n\nШкода міньйона залежить від вашої сили закляття душі. Міньйони успадковують частину вашого максимального здоров'я.\n\nДія міньйонів закінчується через 120 секунд і їх потрібно викликати знову.\n\n§a120 секунд перезаряджання§7",
+  "text.skills.necromancerSignatureSummoningRitual.description": "§7\nВиконує ритуал, щоб викликати неживого міньйона.\n\nТипово ця здатність викликає §fСтрахоблиска§7 - повітряного міньйона, який атакує ворогів і завдає їм фізичної шкоди в ближньому бою.\n\nШкода міньйона залежить від вашої сили закляття душі. Міньйони успадковують частину вашого максимального здоров'я.\n\nДія міньйонів закінчується через 120 секунд і їх потрібно викликати знову.\n\n§a120 секунд перезаряджання§7",
 
   "text.skills.necromancerNecroticFortification.title": "§f[Некротичне укріплення]",
   "text.skills.necromancerNecroticFortification.description": "§7Міньйони тепер успадковують половину ваших атрибутів броні та міцності броні.",

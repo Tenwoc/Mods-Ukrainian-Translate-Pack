@@ -740,16 +740,16 @@
   "config.stellaris.oxygenConfig": "Налаштування кисню",
 
   "config.stellaris.enableOxygenSystem": "Система кисню",
-  "config.stellaris.enableOxygenSystem.desc": "Увімкнення (true), або вимкнення (false) системи кисню. Усталено true.",
+  "config.stellaris.enableOxygenSystem.desc": "Увімкнення (true), або вимкнення (false) системи кисню. Типово true.",
 
   "config.stellaris.oxygenCheckInterval": "Інтервал перевірки кисню",
-  "config.stellaris.oxygenCheckInterval.desc": "Проміжок часу у тактах, через який відбувається перевірка кисню. Усталено 20 тактів (1 секунда).",
+  "config.stellaris.oxygenCheckInterval.desc": "Проміжок часу у тактах, через який відбувається перевірка кисню. Типово 20 тактів (1 секунда).",
 
   "config.stellaris.maxOxygenRoomSize": "Максимальний розмір окисненого приміщення",
-  "config.stellaris.maxOxygenRoomSize.desc": "Максимальний розмір приміщення, яке можна заповнити киснем. Усталено 32 блоки.",
+  "config.stellaris.maxOxygenRoomSize.desc": "Максимальний розмір приміщення, яке можна заповнити киснем. Типово 32 блоки.",
 
   "config.stellaris.oxygenDamage": "Шкода від кисню",
-  "config.stellaris.oxygenDamage.desc": "Шкода, яку отримують сутності кожну секунду, коли немає кисню. Усталено 2 (1 серце).",
+  "config.stellaris.oxygenDamage.desc": "Шкода, яку отримують сутності кожну секунду, коли немає кисню. Типово 2 (1 серце).",
 
 
 
@@ -757,11 +757,11 @@
   "config.stellaris.dieselGeneratorFuelTime.desc": "Час у тактах, протягом якого дизельний генератор опрацьовує 10 мВ дизелю.",
 
   "config.stellaris.rocketTpHeight": "Висота телепортації ракети",
-  "config.stellaris.rocketTpHeight.desc": "Висота, на якій ракета відкриває екран телепортації. Усталено 600 блоків.",
+  "config.stellaris.rocketTpHeight.desc": "Висота, на якій ракета відкриває екран телепортації. Типово 600 блоків.",
 
   "config.stellaris.orbitTeleportationYCoord": "Координата Y телепортації на орбіті",
   "config.stellaris.orbitTeleportationYCoord.desc": "Координата Y, на яку буде телепортовано гравця при використанні функції телепортації на орбіту.",
 
   "config.stellaris.radiationCheckInterval": "Інтервал перевірки радіації",
-  "config.stellaris.radiationCheckInterval.desc": "Проміжок часу у тактах, через який відбувається перевірка радіації. Усталено 100 тактів (5 секунд)."
+  "config.stellaris.radiationCheckInterval.desc": "Проміжок часу у тактах, через який відбувається перевірка радіації. Типово 100 тактів (5 секунд)."
 }

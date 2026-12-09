@@ -21,5 +21,5 @@
   "command.babyfy.single" : "Дитяфіковано %s",
   "command.babyfy.multiple" : "Дитяфіковано %s сутностей",
   "command.config.set" : "%s встановлено на %s",
-  "command.config.reset": "скинути всі налаштування %s до усталених"
+  "command.config.reset": "скинути всі налаштування %s до типових"
 }

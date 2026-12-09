@@ -47,7 +47,7 @@
   "mininggadgets.tooltip.screen.blacklist": "Список знищення",
   "mininggadgets.tooltip.screen.block_break_style": "Стиль зламу",
   "mininggadgets.tooltip.screen.blue": "Синій",
-  "mininggadgets.tooltip.screen.delay_explain": "Керує частотою генерування частинок заморожування\nУсталено це одна частинка кожного такту, щоб зменшити\nкількість частинок, додайте більше затримки",
+  "mininggadgets.tooltip.screen.delay_explain": "Керує частотою генерування частинок заморожування\nТипово це одна частинка кожного такту, щоб зменшити\nкількість частинок, додайте більше затримки",
   "mininggadgets.tooltip.screen.edit_filters": "Редагування фільтрів",
   "mininggadgets.tooltip.screen.fade": "Зникнення",
   "mininggadgets.tooltip.screen.freeze_delay": "Затримка заморожування",

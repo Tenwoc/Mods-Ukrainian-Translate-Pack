@@ -17,7 +17,7 @@
   "config.ding.prop.pitch.name": "(Завантаження) Висота звуку",
   "config.ding.prop.pitch.desc": "Висота звуку (при завантаженні Minecraft)",
   "config.ding.prop.category.name": "(Завантаження) Категорія звуку",
-  "config.ding.prop.category.desc": "Категорія звуку для звуку, який буде відтворюватися після завершення завантаження Minecraft. EG: \"ambient\" або \"music\". Усталено \"master\", якщо Ding не може знайти вашу категорію.",
+  "config.ding.prop.category.desc": "Категорія звуку для звуку, який буде відтворюватися після завершення завантаження Minecraft. EG: \"ambient\" або \"music\". Типово \"master\", якщо Ding не може знайти вашу категорію.",
 
   "config.ding.prop.playOnWorld.name": "Відтворювати звук при завантаженні світу",
   "config.ding.prop.playOnWorld.desc": "Увімкнути звук під час завантаження світу після підключення до сервера. Потребує перезапуску гри при зміні цього параметра.",
@@ -28,7 +28,7 @@
   "config.ding.prop.pitchWorld.name": "(Завантаження світу) Висота звуку",
   "config.ding.prop.pitchWorld.desc": "Висота звуку (коли світ завантажується після підключення до сервера)",
   "config.ding.prop.categoryWorld.name": "(Завантаження світу) Категорія звуку",
-  "config.ding.prop.categoryWorld.desc": "Категорія звуку для звуку, який буде відтворюватися після завершення завантаження світу (після з’єднання з сервером). EG: \"ambient\" або \"music\". Усталено \"master\", якщо Ding не може знайти вашу категорію.",
+  "config.ding.prop.categoryWorld.desc": "Категорія звуку для звуку, який буде відтворюватися після завершення завантаження світу (після з’єднання з сервером). EG: \"ambient\" або \"music\". Типово \"master\", якщо Ding не може знайти вашу категорію.",
 
   "config.ding.prop.playOnResourcesReload.name": "Відтворення звуку - перезавантаження ресурсів",
   "config.ding.prop.playOnResourcesReload.desc": "Увімкнути звук, коли ресурси завершать перезавантаження. Потребує перезапуску гри при зміні цього параметра.",
@@ -39,5 +39,5 @@
   "config.ding.prop.pitchResourcesReload.name": "(Перезавантаження ресурсів) Висота звуку",
   "config.ding.prop.pitchResourcesReload.desc": "Висота звуку (коли ресурси завершать перезавантаження)",
   "config.ding.prop.categoryResourcesReload.name": "(Перезавантаження ресурсів) Категорія звуку",
-  "config.ding.prop.categoryResourcesReload.desc": "Категорія звуку для звуку, який відтворюватиметься після завершення перезавантаження ресурсів. EG: \"ambient\" або \"music\". Усталено: \"master\", якщо Ding не може знайти вашу категорію."
+  "config.ding.prop.categoryResourcesReload.desc": "Категорія звуку для звуку, який відтворюватиметься після завершення перезавантаження ресурсів. EG: \"ambient\" або \"music\". Типово: \"master\", якщо Ding не може знайти вашу категорію."
 }

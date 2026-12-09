@@ -4127,10 +4127,10 @@
   "command.tconstruct.materials.success.set.single": "Встановлено матеріал %s в %s у %s",
   "command.tconstruct.materials.success.set.multiple": "Встановлено матеріал %s в %s у %s сутностей",
   "command.tconstruct.materials.failure.invalid_index": "Індекс %s занадто великий для предмета %s",
-  "command.tconstruct.materials.success.stats.default": "Усталені властивості %s:",
+  "command.tconstruct.materials.success.stats.default": "Типові властивості %s:",
   "command.tconstruct.materials.success.stats.material": "%s властивості %s:",
   "command.tconstruct.materials.failure.invalid_stats": "Для %s не зареєстровано властивостей %s",
-  "command.tconstruct.materials.success.traits.default": "Усталені риси для %s:",
+  "command.tconstruct.materials.success.traits.default": "Типові риси для %s:",
   "command.tconstruct.materials.success.traits.stat": "%s риси для %s:",
   "command.tconstruct.materials.failure.no_traits": "Без рис",
 

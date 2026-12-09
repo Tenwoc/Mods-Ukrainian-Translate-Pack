@@ -33,7 +33,7 @@
   "libx.config.gui.resource_list.entry_mode": "Режим: %s",
   "libx.config.gui.resource_list.entry_mode_allow": "Дозволити",
   "libx.config.gui.resource_list.entry_mode_deny": "Заборонити",
-  "libx.config.gui.resource_list.entry_mode_default": "Усталено",
+  "libx.config.gui.resource_list.entry_mode_default": "Типово",
   "libx.config.gui.resource_list.new": "Новий запис",
   "libx.config.gui.component.title": "Текстовий компонент",
   "libx.config.gui.component.no_edit": "Цей тип компонентів не можна редагувати.",

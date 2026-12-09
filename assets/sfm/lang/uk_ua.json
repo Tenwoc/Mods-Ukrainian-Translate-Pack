@@ -124,7 +124,7 @@
   "gui.sfm.program_editor_config.intellisense.off": "Вимкнений",
   "gui.sfm.program_editor_config.line_numbers": "Номери рядків",
   "gui.sfm.program_editor_config.preferred_editor": "Бажаний редактор",
-  "gui.sfm.program_editor_config.preferred_editor.v1": "V1 (Усталений)",
+  "gui.sfm.program_editor_config.preferred_editor.v1": "V1 (Типовий)",
   "gui.sfm.program_editor_config.preferred_editor.v2": "V2",
   "gui.sfm.program_editor_config.title": "Налаштування редактора програм",
   "gui.sfm.program_template_picker.warning1": "Натискання \"Готово\" на наступному екрані перезапише вашу поточну програму!",

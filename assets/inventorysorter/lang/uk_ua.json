@@ -66,7 +66,7 @@
   "inventorysorter.config.sortPriorityRules.match.reset": "Очистити збіг",
   "inventorysorter.config.sortPriorityRules.position": "Позиція",
   "inventorysorter.config.sortPriorityRules.position.first": "Перша",
-  "inventorysorter.config.sortPriorityRules.position.default": "Усталена",
+  "inventorysorter.config.sortPriorityRules.position.default": "Типова",
   "inventorysorter.config.sortPriorityRules.position.last": "Остання",
   "inventorysorter.config.sortPriorityRules.position.ignore": "Ігнорувати",
   "inventorysorter.config.sortPriorityRules.error": "Недійсне правило: %s",

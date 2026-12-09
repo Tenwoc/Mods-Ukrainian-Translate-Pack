@@ -204,7 +204,7 @@
     "configuration.projecte.mapping.mapper.crafting.decorated_pot.tooltip": "Генерує перетворення для усього розмаїття оздоблених горщиків.",
     "configuration.projecte.mapping.mapper.crafting.fallback": "Резервний варіант",
     "configuration.projecte.mapping.mapper.crafting.fallback.button": "Редагувати резервний варіант",
-    "configuration.projecte.mapping.mapper.crafting.fallback.tooltip": "Резервний варіант для обробки усталених рецептів, що розширюють ICraftingRecipe, AbstractCookingRecipe, SingleItemRecipe або SmithingRecipe. Це перехоплюватиме модифіковані розширення класів стандартних рецептів, і якщо зіставлення VanillaRecipeTypes вимкнено, це зіставлення все одно перехоплюватиме стандартні рецепти.",
+    "configuration.projecte.mapping.mapper.crafting.fallback.tooltip": "Резервний варіант для обробки типових рецептів, що розширюють ICraftingRecipe, AbstractCookingRecipe, SingleItemRecipe або SmithingRecipe. Це перехоплюватиме модифіковані розширення класів стандартних рецептів, і якщо зіставлення VanillaRecipeTypes вимкнено, це зіставлення все одно перехоплюватиме стандартні рецепти.",
     "configuration.projecte.mapping.mapper.crafting.mark_handled": "Позначити спеціальні рецепти обробленими",
     "configuration.projecte.mapping.mapper.crafting.mark_handled.button": "Редагувати особливі рецепти",
     "configuration.projecte.mapping.mapper.crafting.mark_handled.tooltip": "Це зіставлення насправді нічого не зіставляє, а просто позначає класи рецептів як оброблені, якщо ми або надаємо для них процесор, або вони є рекурсивними (наприклад, рецепти клонування мап).",

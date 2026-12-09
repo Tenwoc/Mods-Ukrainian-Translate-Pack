@@ -14,7 +14,7 @@
     "text.firstperson.option.firstperson.xOffset.tooltip": "Переміщує тіло відносно камери вперед і назад",
     "text.firstperson.option.firstperson.sneakXOffset": "Зміщення по x під час присідання",
     "text.firstperson.option.firstperson.sneakXOffset.tooltip": "Переміщує тіло відносно камери вперед-назад під час присідання",
-    "text.firstperson.option.firstperson.enabledByDefault": "Усталено увімкнено",
+    "text.firstperson.option.firstperson.enabledByDefault": "Типово увімкнено",
     "text.firstperson.option.firstperson.enabledByDefault.tooltip": "Стандартний стан мода FirstPerson після запуску гри",
     "text.firstperson.option.firstperson.sitXOffset": "Зміщення по x під час сидіння",
     "text.firstperson.option.firstperson.sitXOffset.tooltip": "Переміщення тіла відносно камери вперед-назад у положенні сидячи",

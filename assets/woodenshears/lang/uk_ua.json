@@ -6,5 +6,5 @@
   "text.autoconfig.woodenshears.option.DURABILITY.@Tooltip[1]": "Визначає максимальну міцність дерев'яних ножиць.",
   "text.autoconfig.woodenshears.option.DURABILITY.@Tooltip[2]": "§7§o0: деактивує міцність",
   "text.autoconfig.woodenshears.option.DURABILITY.@Tooltip[3]": "§7§oМін: 0; Макс: 10000",
-  "text.autoconfig.woodenshears.option.DURABILITY.@Tooltip[4]": "§7§oУсталено: 50"
+  "text.autoconfig.woodenshears.option.DURABILITY.@Tooltip[4]": "§7§oТипово: 50"
 }

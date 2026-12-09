@@ -480,7 +480,7 @@
   "farmersdelight.configuration.enableRopeReeling": "Змотування мотузки",
   "farmersdelight.configuration.enableRopeReeling.tooltip": "Якщо увімкнено, гравці зможуть змотувати мотузку знизу вгору, крадучись і використовуючи порожню руку на ній.",
   "farmersdelight.configuration.canvasSignDarkBackgroundList": "Брезентові таблички з темним тлом",
-  "farmersdelight.configuration.canvasSignDarkBackgroundList.tooltip": "Список кольорів фарби, які при використанні як колір тла брезентової таблички мають усталено відображати білий текст при розміщенні.\n\nФарби:\n[\"white\", \"orange\", \"magenta\", \"light_blue\", \"yellow\", \"lime\", \"pink\", \"gray\", \"light_gray\", \"cyan\", \"purple\", \"blue\", \"brown\", \"green\", \"red\", \"black\"]",
+  "farmersdelight.configuration.canvasSignDarkBackgroundList.tooltip": "Список кольорів фарби, які при використанні як колір тла брезентової таблички мають типово відображати білий текст при розміщенні.\n\nФарби:\n[\"white\", \"orange\", \"magenta\", \"light_blue\", \"yellow\", \"lime\", \"pink\", \"gray\", \"light_gray\", \"cyan\", \"purple\", \"blue\", \"brown\", \"green\", \"red\", \"black\"]",
 
   "farmersdelight.configuration.richSoilBoostChance": "Шанс підсилення від родючого ґрунту",
   "farmersdelight.configuration.richSoilBoostChance.tooltip": "Шанс (у десятковому відсотку) того, що родючий ґрунт надасть поштовх кісткового борошна культурі, посадженій на ньому. Встановіть 0.0, щоб вимкнути.",
@@ -508,7 +508,7 @@
   "farmersdelight.configuration.enableStackableSoupItems": "Стекуємі супи",
   "farmersdelight.configuration.enableStackableSoupItems.tooltip": "Якщо увімкнено, будь-який BowlFoodItem зі списку нижче можна складати в стек до 16, подібно до страв Farmer's Delight.",
   "farmersdelight.configuration.soupItemList": "Предмети-супи",
-  "farmersdelight.configuration.soupItemList.tooltip": "Список цільових харчових предметів. Вони повинні розширювати клас BowlFoodItem у коді, щоб на них діяло. Усталено — ванільні супи та рагу.",
+  "farmersdelight.configuration.soupItemList.tooltip": "Список цільових харчових предметів. Вони повинні розширювати клас BowlFoodItem у коді, щоб на них діяло. Типово — ванільні супи та рагу.",
 
   "farmersdelight.configuration.generateFDChestLoot": "Генерація лута з мода у скринях",
   "farmersdelight.configuration.generateFDChestLoot.tooltip": "Якщо увімкнено, нові пули лута будуть додані до скарбів скринь по всій грі, що містять предмети з цього мода (мотузки, культури, інструменти тощо).",

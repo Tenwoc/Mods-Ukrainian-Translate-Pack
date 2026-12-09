@@ -345,7 +345,7 @@
 	"jade.south": "Південь",
 	"jade.east": "Схід",
 	"jade.west": "Захід",
-	"jade.default": "Усталений",
+	"jade.default": "Типовий",
 	"jade.unavailable": "Недоступний",
 	"jade.slim": "Стрункий",
 	"config.jade.plugin_minecraft.furnace": "Уміст печі",

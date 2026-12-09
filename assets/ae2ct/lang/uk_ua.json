@@ -17,5 +17,5 @@
   "ae2ct.screenshot.exception": "Ее вдалося зробити знімок, причина: %s",
   "ae2ct.openscreen.plannull": "Очікуємо завершення підрахунку вироблення",
   "gui.ae2ct.ShowMissingOnly": "Показати тільки відсутні",
-  "gui.ae2ct.ShowMissingOnlyByDefault": "Усталено показувати відсутнє"
+  "gui.ae2ct.ShowMissingOnlyByDefault": "Типово показувати відсутнє"
 }

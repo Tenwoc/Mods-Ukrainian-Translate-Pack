@@ -36,7 +36,7 @@
   "kiwi.config.debug.NBTTooltip.desc": "Показує NBT предмета в розширених підказках (F3+H) під час утримання Shift",
   "kiwi.config.debug.printDataComponentsWhenCopy": "Друкувати компоненти даних під час копіювання",
   "kiwi.config.debug.printDataComponentsWhenCopy.desc": "",
-  "kiwi.config.debug.showTranslatedTagsByDefault": "Усталено показувати перекладені теґи",
+  "kiwi.config.debug.showTranslatedTagsByDefault": "Типово показувати перекладені теґи",
   "kiwi.config.debug.showTranslatedTagsByDefault.desc": "",
   "kiwi.config.debug.tagsPerPage": "Теґи на сторінці",
   "kiwi.config.debug.tagsPerPage.desc": "Кількість теґів, що відображаються на сторінці в розширених підказках",

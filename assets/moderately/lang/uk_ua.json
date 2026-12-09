@@ -99,7 +99,7 @@
   "effect.tomeofblood.serene.description": "Надає додаткову LP, коли ціль жертвує своєю кров'ю.",
   "effect.tomeofblood.vulnerable.description": "Збільшує шкоду, отриману від усіх джерел.",
   "effect.tomeofblood.marked": "Позначений",
-  "effect.tomeofblood.marked.description": "Ціль отримує збільшену шкоду від Гліфа розумного гніву і завдає AOE при ударі.",
+  "effect.tomeofblood.marked.description": "Ціль отримує збільшену шкоду від Гліфа розумного гніву і завдає атаку по площі.",
 
   "effect.bloodmagic.flight.description": "Надає можливість використовувати творчий політ.",
   "effect.bloodmagic.spectral_sight.description": "Освітлює сусідніх істот, ніби вони мають ефект світіння.",

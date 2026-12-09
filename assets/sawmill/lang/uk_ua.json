@@ -32,7 +32,7 @@
   "sawmill.configuration.general.repurposed_structures_compat": "Сумісність з Repurposed Structures",
   "sawmill.configuration.general.repurposed_structures_compat.description": "Керує появою структури для сумісності з модом Repurposed Structures.",
   "sawmill.configuration.general.create_saw_compat": "Сумісність з пилою Create",
-  "sawmill.configuration.general.create_saw_compat.description": "Копіює рецепти теслярної пили до механічної пили з моду Create. Усталено вимкнено: пила обирає випадковий відповідний рецепт, тому з колоди може вийти будь-який продукт обробки.",
+  "sawmill.configuration.general.create_saw_compat.description": "Копіює рецепти теслярної пили до механічної пили з моду Create. Типово вимкнено: пила обирає випадковий відповідний рецепт, тому з колоди може вийти будь-який продукт обробки.",
   "sawmill.configuration.general.carpenter_house_spawn_rate": "Ймовірність появи домівки тесляра",
   "sawmill.configuration.general.carpenter_house_spawn_rate.description": "Множник, що застосовується до ваги появи будинків тесляра у селах. Вищі значення роблять їх поширенішими порівняно з іншими будинками в селі. Встановіть значення 0, щоб повністю вимкнути їхню генерацію. Не впливає на села з моду Repurposed Structures — для них використовуйте датапак"
 }

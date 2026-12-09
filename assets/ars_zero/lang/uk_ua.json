@@ -157,8 +157,8 @@
   "ars_zero.glyph_name.glyph_effect_convergence": "Конвергенція",
   "ars_zero.glyph_desc.glyph_effect_convergence": "Створює потужну точку конвергенції, яку можна посилити іншими ефектами.",
   "ars_nouveau.glyph_name.effect_convergence": "Конвергенція",
-  "ars_zero.effect_augment_desc.effect_convergence_glyph_explosion": "Мегабум: Створює величезний вибух, якому необхідно спочатку набрати сили. Вогнева сила впливає на швидкість заряду, радіус вибуху та займання (на 8+ перетворюється на згасний вибух вогню душ). AOE визначає радіус. Посилення збільшує шкоду (блокам/сутностям). Послаблення зменшує шкоду та радіус.",
-  "ars_zero.effect_augment_desc.effect_convergence_glyph_conjure_water": "Священний заклик води: Заповнює велику площу водою знизу догори. Водна сила впливає на швидкість розміщення. AOE визначає радіус. Мана витрачається за кожний розміщений блок.",
+  "ars_zero.effect_augment_desc.effect_convergence_glyph_explosion": "Мегабум: Створює величезний вибух, якому необхідно спочатку набрати сили. Вогнева сила впливає на швидкість заряду, радіус вибуху та займання (на 8+ перетворюється на згасний вибух вогню душ). ЕП визначає радіус. Посилення збільшує шкоду (блокам/сутностям). Послаблення зменшує шкоду та радіус.",
+  "ars_zero.effect_augment_desc.effect_convergence_glyph_conjure_water": "Священний заклик води: Заповнює велику площу водою знизу догори. Водна сила впливає на швидкість розміщення. ЕП визначає радіус. Мана витрачається за кожний розміщений блок.",
 
   "ars_zero.glyph_name.effect_geometrize": "Геометризація",
   "ars_zero.glyph_desc.effect_geometrize": "Виконує спрямоване закляття у формі геометричної структури. Потребує поєднання з іншими гліфами.",
@@ -170,7 +170,7 @@
 
   "ars_zero.glyph_name.augment_cube": "Структура — Куб",
   "ars_zero.glyph_desc.augment_cube": "Формує геометрію у вигляді куба.",
-  "ars_nouveau.augment_desc.effect_geometrize_augment_cube": "Генерує кубічні форми (усталено). При сплющенні створює квадрати.",
+  "ars_nouveau.augment_desc.effect_geometrize_augment_cube": "Генерує кубічні форми (типово). При сплющенні створює квадрати.",
 
   "ars_zero.glyph_name.augment_hollow": "Структура — Порожнистість",
   "ars_zero.glyph_desc.augment_hollow": "Видаляє нутрощі геометричної форми.",

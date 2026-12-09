@@ -824,7 +824,7 @@
   "tooltip.ad_astra.redstone_control.on_when_not_powered": "Працювати, коли не заживлено",
   "tooltip.ad_astra.redstone_control.on_when_powered": "Працювати, коли заживлено",
   "tooltip.ad_astra.requirement": "%s/%s %s",
-  "tooltip.ad_astra.reset_to_default": "Скинути до усталених",
+  "tooltip.ad_astra.reset_to_default": "Скинути до типових",
   "tooltip.ad_astra.shift_description": "Утримуйте Shift, щоби побачити більше інформації",
   "tooltip.ad_astra.side_config": "Налаштування сторін",
   "tooltip.ad_astra.space_station_land": "Приземлитися на космічній станції в %s на [%s, %s]",
