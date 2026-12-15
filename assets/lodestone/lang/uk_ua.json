@@ -1,7 +1,7 @@
 {
-  "attribute.name.lodestone.magic_damage": "Магічна шкода",
-  "attribute.name.lodestone.magic_proficiency": "Магічна майстерність",
-  "attribute.name.lodestone.magic_resistance": "Магічна стійкість",
+  "attribute.name.lodestone.magic_damage": "магічної шкоди",
+  "attribute.name.lodestone.magic_proficiency": "магічної майстерности",
+  "attribute.name.lodestone.magic_resistance": "магічної стійкости",
   "command.lodestone.devsetup": "Налаштування світу для спокійної розробки",
   "command.lodestone.screenshake": "Команда виконана успішно, насолоджуйтесь ефектом тремтіння екрана.",
   "command.lodestone.worldevent.list.count": "Є %s активних світових подій",
