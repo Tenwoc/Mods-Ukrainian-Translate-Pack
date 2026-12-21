@@ -1,0 +1,20 @@
+{
+  "block.jumbofurnace.jumbo_furnace": "Гігантська піч",
+  "emi.category.jumbofurnace.jumbo_smelting": "Гігантське витоплення",
+  "item.jumbofurnace.jumbo_furnace": "Гігантська піч",
+  "item.jumbofurnace.jumbo_furnace_jei": "Гігантська піч",
+  "container.jumbofurnace.jumbo_furnace": "Гігантська піч",
+  "gui.jumbofurnace.category.jumbo_smelting": "Гігантське витоплення",
+  "gui.jumbofurnace.category.jumbo_furnace_upgrade": "Покращення гігантської печі",
+  "gui.jumbofurnace.category.multiblock_building": "Побудування конструкції",
+  "jumbofurnace.jumbo_furnace_info_tooltip": "Розмістіть 27 печей кубом 3×3×3, щоб сформувати гігантську піч",
+  "jumbofurnace.jumbo_furnace_upgrade_info": "Зазначені вище предмети можна розмістити в слоті для покращення гігантської печі, щоб збільшити кількість предметів, які вона може витоплювати одночасно.",
+  "jumbofurnace.advancements.story.assemble_jumbo_furnace.title": "Гігантська піч",
+  "jumbofurnace.advancements.story.assemble_jumbo_furnace.description": "Розмістіть 27 печей кубом 3×3×3, щоб сформувати гігантську піч",
+  "jumbofurnace.advancements.story.obtain_jumbo_furnace.title": "Зовні виглядає меншою",
+  "jumbofurnace.advancements.story.obtain_jumbo_furnace.description": "Отримайте гігантську піч у вигляді предмета (ймовірно, витопивши 27 печей у гігантській печі)",
+  "jumbofurnace.advancements.story.upgrade_jumbo_furnace.title": "Усередині видається більшою",
+  "jumbofurnace.advancements.story.upgrade_jumbo_furnace.description": "Покращте гігантську піч гігантською піччю",
+  "jumbofurnace.advancements.story.fully_upgrade_jumbo_furnace.title": "Більше печей боку печей",
+  "jumbofurnace.advancements.story.fully_upgrade_jumbo_furnace.description": "Повністю вдоскональте гігантську піч повним стосом із 64 гігантських печей"
+}

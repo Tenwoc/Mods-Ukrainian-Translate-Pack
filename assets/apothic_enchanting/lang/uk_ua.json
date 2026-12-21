@@ -98,7 +98,7 @@
     "info.apothic_enchanting.percent_at_most": "Але не більше: %s%%",
     "info.apothic_enchanting.eterna_exact": "Потрібно точно: %s/%s",
     "info.apothic_enchanting.percent_exact": "Потрібно точно: %s%%",
-    "recipes.apothic_enchanting.infusion": "Просякнення чарами",
+    "recipes.apothic_enchanting.infusion": "Чароувиття",
     "info.apothic_enchanting.book_range": "Діапазон потужності: [%s, %s]",
     "info.apothic_enchanting.discoverable": "Можливо відкрити",
     "info.apothic_enchanting.discoverable.not": "Неможливо відкрити",
@@ -112,7 +112,7 @@
     "info.apothic_enchanting.filtering_shelf2": "Надає етерну та аркану залежно від кількості вкладених книг.",
     "info.apothic_enchanting.limit": "[Межа: %s]",
 
-    "enchantment.apothic_enchanting.infusion": "Просякнення",
+    "enchantment.apothic_enchanting.infusion": "Чароувиття",
     "enchantment.apothic_enchanting.infusion.desc": "Заповнювач для створення чар",
     
     "enchantment.apothic_enchanting.mounted_strike": "Удар верхи",
@@ -257,7 +257,7 @@
     "info.apothic_enchanting.library": "Бібліотека зачарувань - це блок, в якому зберігаються чари. Вставивши зачаровану книгу, ви покладете її до бібліотеки. Клацання ЛКМ на збереженому заклятті витягне один рівень закляття. Клацання з утриманням Shift витягне максимальний доступний рівень.",
     "info.apothic_enchanting.runes": "Відкриття рун",
     "info.apothic_enchanting.no_clue": "Відкриття ніяких рун",
-    "info.apothic_enchanting.runes_all": "Відкриття усіх рун",
+    "info.apothic_enchanting.runes_all": "Відкриття всіх рун",
     "info.apothic_enchanting.arcana_bonus": "Таємничі можливості",
     "info.apothic_enchanting.weights_changed": "Змінено вагу рідкісності",
     "info.apothic_enchanting.min_enchants": "Мінімум %s зачарувань",
@@ -266,7 +266,7 @@
     "info.apothic_enchanting.power_range": "Діапазон потужності: %s to %s",
     "info.apothic_enchanting.item_ench": "Зачаровуваність предмета: %s",
     "info.apothic_enchanting.num_clues": "Підказки зачарування: %s",
-    "info.apothic_enchanting.infusion_failed": "Критерії просякнення не дотримані",
+    "info.apothic_enchanting.infusion_failed": "Критерії чароувиття не дотримані",
     "info.apothic_enchanting.anvil_at": "Кування на рівні %s",
     "info.apothic_enchanting.anvil_xp_cost": "Чиста вартість досвіду: %s",
 
@@ -326,14 +326,14 @@
     "advancements.apothic_enchanting.seashelf": "Чистота морів",
     "advancements.apothic_enchanting.seashelf.desc": "Отримайте мореполицю.",
     
-    "advancements.apothic_enchanting.infuse_seashelf": "Просякнення моря",
-    "advancements.apothic_enchanting.infuse_seashelf.desc": "Отримайте чаровиту мореполицю через просякнення чарами.",
+    "advancements.apothic_enchanting.infuse_seashelf": "Чароувиття моря",
+    "advancements.apothic_enchanting.infuse_seashelf.desc": "Отримайте чаровиту мореполицю через чароувиття.",
     
     "advancements.apothic_enchanting.upgrade_seashelf": "Сон у холодному поту",
     "advancements.apothic_enchanting.upgrade_seashelf.desc": "Покращте чаровиту мореполицю.",
     
-    "advancements.apothic_enchanting.infuse_hellshelf": "Просякнення пекла",
-    "advancements.apothic_enchanting.infuse_hellshelf.desc": "Отримайте чаровиту пеклополицю через просякнення чарами.",
+    "advancements.apothic_enchanting.infuse_hellshelf": "Чароувиття пекла",
+    "advancements.apothic_enchanting.infuse_hellshelf.desc": "Отримайте чаровиту пеклополицю через чароувиття.",
 
     "advancements.apothic_enchanting.shieldench": "Чарувальник щитів",
     "advancements.apothic_enchanting.shieldench.desc": "Зачаруйте щит.",
