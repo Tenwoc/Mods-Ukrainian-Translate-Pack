@@ -1,5 +1,5 @@
 {
-  "block.buildinggadgets2.render_block": "Відображати блок (НЕ КОРИСТУЙТЕСЬ ЦИМ)",
+  "block.buildinggadgets2.render_block": "Перехідний блок (НЕ КОРИСТУЙТЕСЬ НИМ)",
   "block.buildinggadgets2.template_manager": "Менеджер шаблонів",
   "buildinggadgets2.buttons.copy": "Копіювати",
   "buildinggadgets2.buttons.load": "Завантажити",
