@@ -1,0 +1,23 @@
+{
+  "name": "Ритуальні камені",
+  "icon": "bloodmagic:waterritualstone",
+  "category": "bloodmagic:rituals",
+  "extra_recipe_mappings": {
+    "bloodmagic:airritualstone": 0,
+    "bloodmagic:fireritualstone": 0,
+    "bloodmagic:waterritualstone": 0,
+    "bloodmagic:earthritualstone": 0,
+    "bloodmagic:duskritualstone": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Ритуальні камені$() — полотно, на якому ви креслитимете свої $(item)ритуали$(). Вони ще й ефектні на вигляд, і їх можна вручну фарбувати різними $(l:bloodmagic:rituals/ritual_diviner)стихійними інструментами накреслення$(). $(br2)Колись ці інструменти мали міцність, але тепер вічні! Радійте: прикрашайте базу $(fire)ритуальними каменями вогню$() досхочу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:ritual_stone_blank",
+      "recipe2": "bloodmagic:ritual_stone_master"
+    }
+  ]
+}

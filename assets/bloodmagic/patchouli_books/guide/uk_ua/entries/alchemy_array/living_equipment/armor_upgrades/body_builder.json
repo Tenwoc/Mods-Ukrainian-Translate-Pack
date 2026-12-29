@@ -1,0 +1,15 @@
+{
+  "name": "Атлетична статура",
+  "icon": "minecraft:cooked_beef",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: дає стійкість до відкидання та додаткове здоров’я. Максимум — 100% стійкості та 10 половинок сердець. $(br2)Тренується: коли їсте. $(br2)Найбільший рівень: 5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:knockback_resist"
+    }
+  ]
+}

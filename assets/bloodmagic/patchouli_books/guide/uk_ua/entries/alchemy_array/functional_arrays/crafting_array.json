@@ -1,0 +1,15 @@
+{
+  "name": "Створення за допомогою масивів",
+  "icon": "bloodmagic:divinationsigil",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(1)Алхімічні масиви створення$() — одні з найпростіших. Вони вписують $(item)основу$() в $(item)каталізатор$(), перетворюючи обидва на корисний предмет (після невеличкої гарної анімації)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Деякі з цих предметів можна створити $(l:bloodmagic:alchemy_array/sigil/divination)з дуже простих інгредієнтів$(/l), для інших же потрібні додаткові кроки."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ефекти Blood Magic",
+  "description": "Ці ефекти можна створити лише доторком справжнього сангвіманта.",
+  "icon": "bloodmagic:simplecatalyst",
+  "parent": "bloodmagic:alchemy_table/potion_flasks"
+}

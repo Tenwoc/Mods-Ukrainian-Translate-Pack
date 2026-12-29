@@ -1,0 +1,6 @@
+{
+  "name": "Алхімічні масиви",
+  "description": "Алхімічні масиви — це прості ефекти, що виникають із кіл, накреслених на землі $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)таємничим попелом.$(/l) Їх легко створити, і вони стають у пригоді як на початку, так і пізніше в грі.",
+  "icon": "bloodmagic:arcaneashes",
+  "sortnum": 2
+}

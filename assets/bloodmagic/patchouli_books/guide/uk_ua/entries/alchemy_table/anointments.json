@@ -1,0 +1,21 @@
+{
+  "name": "Мазі",
+  "icon": "bloodmagic:melee_anointment",
+  "category": "bloodmagic:alchemy_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Мазі$() — це фактично $(item)зілля$() для інструментів, зброї та навіть $(l:bloodmagic:demon_will/demonic_items/explosive_charges)зарядів$(). Натисніть [$(k:use)], тримаючи $(item)мазь$() в одній руці, і її буде нанесено на предмет в іншій, якщо це можливо. Не кожна мазь підходить до будь-якого спорядження! $(br2)На відміну від $(item)зіль$(), $(item)мазі$() не мають часу дії: вони поступово стираються з використанням інструмента чи зброї."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Флакон зі сланцем",
+      "recipe": "bloodmagic:alchemytable/slate_vial",
+      "text": "Міцний флакон, здатний утримати суміші, які інакше не втримати."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Мазь$() можна також нанести на відповідний предмет у ковальському столі. Це особливо зручно для дворучної зброї чи $(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)в інших випадках, коли вам бракує рук$(). $(item)Мазь$() тут замінює ковальський шаблон."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Зависання",
+  "icon": "minecraft:cobweb",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Зависання»$() не дає цілі стрибати, падати чи будь-як зазнавати дії гравітації. Проте вона може рухатися, ковзаючи, наче по пласкій нескінченній кризі. $(br2)Виготовляється з зілля $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/gravity)«Гравітація»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Зависання (3:00)",
+      "a.recipe": "bloodmagic:flask/gravity_to_suspended",
+      "b.heading": "Зависання (8:00)",
+      "b.recipe": "bloodmagic:flask/length_suspended",
+      "c.heading": "Зависання (21:20)",
+      "c.recipe": "bloodmagic:flask/length_average_suspended"
+    }
+  ]
+}

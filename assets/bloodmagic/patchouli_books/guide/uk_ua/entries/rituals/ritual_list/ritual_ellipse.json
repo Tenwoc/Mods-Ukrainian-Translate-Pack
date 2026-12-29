@@ -1,0 +1,31 @@
+{
+  "name": "Фокус еліпсоїда",
+  "icon": "minecraft:bucket",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Фокус еліпсоїда",
+      "multiblock_id": "bloodmagic:ellipsoid",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "ellipsoid"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Цей ритуал суто естетичний, для юного, але лінивого будівничого, що живе в кожному з нас. Особливо добрий для складних форм, як-от величний золотий купол над вашим лігвом зла. ...У вас же воно є, правда?"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "ellipsoid",
+      "page_type": "chest"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "ellipsoid",
+      "page_type": "spheroidRange"
+    }
+  ]
+}

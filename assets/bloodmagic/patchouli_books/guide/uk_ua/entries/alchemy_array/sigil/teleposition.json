@@ -1,0 +1,19 @@
+{
+  "name": "Знак телепозиції",
+  "icon": "bloodmagic:telepositionsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Телепортує користувача до зв’язаного телепозера за $(blood)1000 ОЖ$() за раз. Клацнувши крадькома по телепозеру зі знаком у руці, можна запам’ятати його місце та вимір і потім швидко втекти додому. $(br2)Тільки випадково не пересуньте телепозер..."
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Реагент телепозиції",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_teleposition",
+      "array.heading": "Знак телепозиції",
+      "array.recipe": "bloodmagic:array/telepositionsigil",
+      "array.text": "$(italic)Тепер ти мене бачиш...!$()"
+    }
+  ]
+}

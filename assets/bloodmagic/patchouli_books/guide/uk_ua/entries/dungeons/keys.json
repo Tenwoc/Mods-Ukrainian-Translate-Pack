@@ -1,0 +1,36 @@
+{
+  "name": "Ключі підземелля",
+  "icon": "bloodmagic:simplekey",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:mineentrancekey": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Ключі$() — початковий спосіб пересуватися $(thing)підземеллями$(). Їх знаходять у скринях підземель $(thing)Виміру демонів$() або створюють. Найпростіші — $(item)залізні ключі$(), що з’являються в $(thing)Передпокої$() та на найближчих рівнях самого $(thing)Виміру демонів$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Згодом, обшукуючи підземелля, ви можете натрапити на $(thing)просторове спотворення$(). Воно веде або до унікального ключа, який не можна створити, або до дверей, які відмикає лише той ключ. Просторові спотворення виникають тільки в самому Вимірі демонів, у передпокоях їх не буває."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:mineentrancekey",
+      "title": "Шахти",
+      "text": "Вхід до $(thing)Шахт$() відмикає лише $(thing)ключ бригадира$(), який не можна створити, а всі дальші двері — $(thing)ключі шахтаря$(). У шахтах є $(l:bloodmagic:dungeons/demonite)демонітова руда$() та рідкісніша здобич, але й випробування відповідні."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Залізний ключ",
+      "recipe": "bloodmagic:soulforge/simple_key",
+      "text": "$(italic)Якщо він такий простий, чому не можна просто зламати замок?$()"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Ключ шахтаря",
+      "recipe": "bloodmagic:soulforge/mine_key",
+      "text": "$(italic)Гей-го, гей-го, на працю ми йдемо..!$()"
+    }
+  ]
+}

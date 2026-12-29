@@ -1,0 +1,47 @@
+{
+  "name": "Метальні кинджали",
+  "icon": "bloodmagic:throwing_dagger",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "extra_recipe_mappings": {
+    "bloodmagic:slate_ampoule": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Луки$() та $(item)арбалети$() по-своєму непогані, але перебирати $(item)гравій$() заради $(item)кременю$() й скубти курей заради $(item)пір’я$() — відверто, нижче вашої гідності. Ці блискучі (й украй гострі) $(item)метальні кинджали$() до того ж мають доволі підступні ефекти, як ви самі скромно зауважуєте."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Залізний метальний кинджал",
+      "recipe": "bloodmagic:soulforge/throwing_dagger",
+      "anchor": "iron_throwing_dagger",
+      "text": "$(item)Залізний метальний кинджал$() — швидка атака: 10 шкоди з пристойним перезаряджанням. А ще, якщо маєте при собі $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$() (первинну або в $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарському самоцвіті$(), з убитих випадатиме $(raw)воля$(), як від $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотвореного меча$()."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Метальний кинджал-шприц",
+      "recipe": "bloodmagic:soulforge/throwing_dagger_syringe",
+      "anchor": "syringe_throwing_dagger",
+      "text": "$(item)Метальний кинджал-шприц$() — для сангвіманта, якого $(blood)есенція життя$() цікавить більше за $(raw)волю$(). Шкоди від нього трохи менше, зате він помітно дешевший, а вбиті ним вороги можуть залишити $(item)сланцеву ампулу$() — чи й кілька, якщо були досить живучі."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:slate_ampoule",
+      "title": "Сланцева ампула",
+      "text": "Ці милі пляшечки можна розчавити біля $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$(), щоб перелити в нього $(blood)500 ОЖ$(); $(item)ампула$() при цьому зникає. $(item)Руни$() на цей прибуток не впливають."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Аметистовий метальний кинджал",
+      "recipe": "bloodmagic:soulforge/throwing_dagger_copper",
+      "anchor": "amethyst_throwing_dagger",
+      "text": "$(item)Аметистовий метальний кинджал$() завдає стільки ж шкоди, як $(item)залізний$(), але з убитих ним мобів не випадає $(raw)воля$(). Натомість вісім таких можна поєднати з $(l:bloodmagic:alchemy_table/potions)осідальною алхімічною флягою$() в $(item)камері алхімічних реакцій$(), щоб отримати $(item)аметистові кинджали з наконечником$()."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "Метальний кинджал із наконечником",
+      "recipe": "bloodmagic:arc/tipped_copper",
+      "text": "Вони передають свій ефект кожному влученому мобу, наче той зайшов у хмару від $(item)осідальної алхімічної фляги$(). Поекспериментуйте з поєднаннями ефектів, щоб зробити найдошкульніші, найдиявольськіші кинджали!"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Міцне здоров’я",
+  "icon": "minecraft:golden_apple",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: дає додаткове здоров’я, до 50 половинок сердець. $(br2)Тренується: відновленням здоров’я (звичайним зціленням, $(item)зіллям зцілення$() чи $(item)зіллям регенерації$()). $(br2)Найбільший рівень: 10"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:health"
+    }
+  ]
+}

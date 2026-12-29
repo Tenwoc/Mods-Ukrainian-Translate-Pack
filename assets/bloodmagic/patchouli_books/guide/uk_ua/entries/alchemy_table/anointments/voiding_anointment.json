@@ -1,0 +1,25 @@
+{
+  "name": "Есенція порожнечі",
+  "icon": "bloodmagic:voiding_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Есенція порожнечі",
+      "recipe": "bloodmagic:alchemytable/voiding_anointment",
+      "text": "Під час добування знищує прості блоки: камінь, землю, незерак. $(br2)Предмети: Інструменти, мечі, заряди. $(br2)Накладає: Спустошення I (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Есенція порожнечі L",
+      "recipe": "bloodmagic:alchemytable/voiding_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Спустошення I (1024 блоки)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Есенція порожнечі XL",
+      "recipe": "bloodmagic:alchemytable/voiding_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Спустошення I (4096 блоків)"
+    }
+  ]
+}

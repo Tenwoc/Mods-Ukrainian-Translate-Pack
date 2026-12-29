@@ -1,0 +1,17 @@
+{
+  "name": "Одухотворений меч",
+  "icon": "bloodmagic:soulsword",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Одухотворений меч$() збирає $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$() куди ефективніше, ніж $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пастки для душ$(). Спершу він може здатися слабким, але його живить воля, яку ви носите, тож $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарський самоцвіт$() обов’язковий. $(br2) Меч, як і всі $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$(), лагодять $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)кристалізованою волею$() в ковадлі."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Одухотворений меч",
+      "recipe": "bloodmagic:soulforge/sentientsword",
+      "text": "Цей меч добре вам прислужиться.$(br2)Характеристики меча можна оновити, натиснувши [$(k:use)], коли тримаєте його: це слушно, якщо ви щойно здобули багато $(raw)волі$() або вперше пробуєте новий її аспект."
+    }
+  ]
+}

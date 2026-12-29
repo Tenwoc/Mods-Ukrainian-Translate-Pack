@@ -1,0 +1,19 @@
+{
+  "name": "Знак повітря",
+  "icon": "bloodmagic:airsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Кидає вас туди, куди ви дивитеся, за $(blood)50 ОЖ$() за раз. Зважте: жодного захисту від падіння він не дає, тож приземляйтеся обережно! Чудовий спосіб швидко пересуватися, хоч і з певним ризиком. Чимало необачних магів загинуло, коли в їхній $(l:bloodmagic:altar/soul_network)Мережі душ$() скінчилися $(blood)ОЖ$() посеред польоту високо над землею."
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Повітряний реагент",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_air",
+      "array.heading": "Знак повітря",
+      "array.recipe": "bloodmagic:array/airsigil",
+      "array.text": "$(italic)Мені вже легше...$()"
+    }
+  ]
+}

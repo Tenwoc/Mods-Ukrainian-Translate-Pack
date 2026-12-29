@@ -1,0 +1,6 @@
+{
+  "name": "Фляги зілля",
+  "description": "Ефектів дуже багато, тож задля порядку ви спробували розсортувати їх за джерелом.",
+  "icon": "bloodmagic:alchemy_flask",
+  "parent": "bloodmagic:alchemy_table"
+}

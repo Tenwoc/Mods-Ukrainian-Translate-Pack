@@ -1,0 +1,18 @@
+{
+  "name": "Гніздо",
+  "icon": "bloodmagic:soulsnare",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "flag": "mod:curios",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Додає гравцеві комірки Curios $(thing)«Гніздо живих обладунків»$() для сумісних предметів $(6)Blood Magic$(). $(br2)Це покращення не тренується, його можна лише створити. Зазвичай кожен $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)том покращення$() додає одну комірку."
+    },
+    {
+      "type": "bloodmagic:crafting_upgrade_alchemy_table",
+      "a.heading": "Том «Гніздо»",
+      "a.recipe": "bloodmagic:alchemytable/curios_upgrade",
+      "b.upgrade": "bloodmagic:curios_socket"
+    }
+  ]
+}

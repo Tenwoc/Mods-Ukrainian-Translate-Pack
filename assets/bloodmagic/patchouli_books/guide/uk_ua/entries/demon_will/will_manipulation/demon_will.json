@@ -1,0 +1,30 @@
+{
+  "name": "Воля демона",
+  "icon": "bloodmagic:basemonstersoul",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "extra_recipe_mappings": {
+    "bloodmagic:basemonstersoul": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Маючи $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$(), потрібно назбирати трохи $(item)волі демона$(). Здобути її можна двома способами:$(br)$(li)Убити моба, влученого $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пасткою для душ$(/l), коли довкола нього білі частки.$(li)Убити ворожого моба $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотвореним мечем$().$(br)Оскільки ви лише починаєте, $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотвореного меча$() у вас ще немає,"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "тож доведеться скористатися $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пасткою для душ$(). $(br2)$(item)Воля демона$() — поновлюваний ресурс $(blood)Blood Magic$(), що живить $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельну кузню$(). $(br2)За переказами $(blood)Blood Magic$(), $(raw)воля демона$() — це залишковий слід того, як демон вкладає свою волю в тіла мертвих чи інших чудовиськ."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/demon_will.png"
+      ],
+      "title": "Воля демона",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Здобувши трохи $(raw)волі$(), можна створювати корисні інструменти в $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельній кузні$(). Якщо вона захаращує інвентар, може допомогти $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарський самоцвіт$()."
+    }
+  ]
+}

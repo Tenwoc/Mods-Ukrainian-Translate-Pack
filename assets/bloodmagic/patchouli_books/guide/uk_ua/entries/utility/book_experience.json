@@ -1,0 +1,20 @@
+{
+  "name": "Том Перітії",
+  "icon": "bloodmagic:experiencebook",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Том Перітії$() дає безпечно зберігати $(thing)досвід$(). $(br2)Натиснувши [$(k:sneak)] і [$(k:use)] з томом у руці, ви збережете $(thing)один рівень досвіду$(). Натискання [$(k:use)] $(thing)повертає рівень$(). Тримайте [$(k:use)], щоб $(thing)зберегти чи забрати кілька рівнів$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:experience_tome"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:curios",
+      "text": "Оскільки у вас установлено $(thing)Curios API$(), $(item)Том Перітії$() можна носити як амулет. Щоб носити більше таких речей одразу, скористайтеся $(l:bloodmagic:alchemy_array/sigil/holding)Знаком утримування$() або покращенням $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)«Гніздо»$() для $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$()."
+    }
+  ]
+}

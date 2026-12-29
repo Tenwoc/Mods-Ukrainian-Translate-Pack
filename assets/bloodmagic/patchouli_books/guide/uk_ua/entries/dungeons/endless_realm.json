@@ -1,0 +1,54 @@
+{
+  "name": "Нескінченний вимір",
+  "icon": "bloodmagic:special_dungeon_seal",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:special_dungeon_seal": 0,
+    "bloodmagic:bleedingedge": 0,
+    "bloodmagic:hellforgedparts": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Як і з його меншим братом, ритуалом $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)«Край прихованого виміру»$(), до справжнього $(thing)Виміру демонів$() можна потрапити ритуалом $(l:bloodmagic:rituals/ritual_list/ritual_standard_dungeon)«Шлях до Нескінченного виміру»$(). Перед вами знову постане $(thing)колона інверсії$(). Як і в $(thing)Передпокої$(), там буде проста скриня зі здобиччю, залишена недбалим демоном (чи, може, менш щасливим сангвімантом), і кілька дверей, а також"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ще одна колона інверсії, щоб повернутися додому. $(br2)У кімнатах цього підземелля чекають грізніші вороги, ніж у передпокої, і відповідна здобич. Пильнуйте $(thing)просторові спотворення$() та рідкісні $(l:bloodmagic:dungeons/keys)ключі$(), як-от $(item)ключ бригадира$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Просторові спотворення заявляють про себе повідомленням у чаті: якщо бачите таке, у вашій кімнаті є особливий замок. Наразі це або вхід до $(thing)Шахт$(), або вхід до кімнатки з $(thing)ключем бригадира$(), яку відмикає $(thing)залізний ключ$(). Вхід до шахти завжди з’являється раніше за ключ, тож, можливо, доведеться повертатися. "
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/dungeon/mine_key.png"
+      ],
+      "title": "Ключ бригадира",
+      "border": true,
+      "text": "Ці двері відмикає залізний ключ, а за ними схований ключ бригадира."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/dungeon/mine_entrance.png"
+      ],
+      "title": "Вхід до шахти",
+      "border": true,
+      "text": "Ці двері відмикає лише ключ бригадира. Можливо, доведеться повернутися!"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mines",
+      "text": "Ключ бригадира впустить вас до $(thing)Шахт$(), де і складність, і нагороди вищі. Крім $(l:bloodmagic:dungeons/demonite)демонітової руди$(), потрібної для $(l:bloodmagic:alchemy_table/potions)зілляваріння$() високих рівнів, $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря 5 рівня$() та відповідної $(l:bloodmagic:altar/soul_network)кулі$(), там повно звичайнішої здобичі: зачарованої зброї та інструментів, мазей, зіль тощо."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:hellforgedparts",
+      "title": "Складні пекельнокуті деталі",
+      "anchor": "hellforged_parts",
+      "text": "Досліджуйте достатньо, і, може, пощастить знайти $(item)складні пекельнокуті деталі$(), якими подвоюють силу наявних $(item)рун$(). Це наче два $(blood)Криваві вівтарі$() в одному!"
+    }
+  ]
+}

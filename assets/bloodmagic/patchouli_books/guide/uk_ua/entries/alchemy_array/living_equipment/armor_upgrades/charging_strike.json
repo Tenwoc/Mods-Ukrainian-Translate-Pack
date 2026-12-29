@@ -1,0 +1,15 @@
+{
+  "name": "Удар з розгону",
+  "icon": "minecraft:golden_axe",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: збільшує шкоду та відкидання від атак на бігу, до +50%. $(br2)Тренується: завданням шкоди на бігу. $(br2)Найбільший рівень: 5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:sprint_attack"
+    }
+  ]
+}

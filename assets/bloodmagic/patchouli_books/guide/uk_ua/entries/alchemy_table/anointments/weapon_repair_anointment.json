@@ -1,0 +1,37 @@
+{
+  "name": "Відновлювальна мазь",
+  "icon": "bloodmagic:weapon_repair_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відновлювальна мазь",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment",
+      "text": "Під час використання інструмента лагодить його на 1 одиницю. $(br2)Предмети: Інструменти, мечі.$(br2)Накладає: Регулярне обслуговування I (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відновлювальна мазь L",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Регулярне обслуговування I (1024 блоки)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відновлювальна мазь II",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_2",
+      "text": "Ця вдосконалена мазь лагодить інструмент на 2 одиниці за кожну одиницю шкоди. Не спрацьовує, якщо частина бонусу пропала б. $(br2)Накладає: Регулярне обслуговування II (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відновлювальна мазь XL",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Регулярне обслуговування I (4096 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відновлювальна мазь III",
+      "recipe": "bloodmagic:alchemytable/weapon_repair_anointment_3",
+      "text": "Ця вдосконалена мазь лагодить інструмент на 3 одиниці за кожну одиницю шкоди. Не спрацьовує, якщо частина бонусу пропала б. $(br2)Накладає: Регулярне обслуговування III (256 блоків)"
+    }
+  ]
+}

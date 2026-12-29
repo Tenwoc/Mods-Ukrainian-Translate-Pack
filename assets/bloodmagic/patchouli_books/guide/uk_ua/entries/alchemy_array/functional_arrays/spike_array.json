@@ -1,0 +1,17 @@
+{
+  "name": "Масив шипів",
+  "icon": "minecraft:iron_ingot",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Масив шипів доволі простий і має одне призначення. Коли жива істота заходить у нього, вона отримує шкоду в одне повне серце. Згодиться для пасток на мобів або щоб зробити базу трохи колючішою для гравців."
+    },
+    {
+      "type": "bloodmagic:functional_array",
+      "heading": "Масив шипів",
+      "recipe": "bloodmagic:array/spike",
+      "image": "spikearray.png"
+    }
+  ]
+}

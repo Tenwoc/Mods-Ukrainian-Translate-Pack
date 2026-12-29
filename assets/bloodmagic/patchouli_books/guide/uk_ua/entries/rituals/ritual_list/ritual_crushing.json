@@ -1,0 +1,85 @@
+{
+  "name": "Ритуал дробарки",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал дробарки",
+      "multiblock_id": "bloodmagic:crushing",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "crushing"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "raw",
+      "text_overrides": [
+        [
+          "первинної волі",
+          "raw"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "corrosive",
+      "text_overrides": [
+        [
+          "різальною рідиною",
+          "l:bloodmagic:alchemy_table/alchemy_table#cutting_fluid"
+        ],
+        [
+          "Шовковим дотиком",
+          "item"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "vengeful",
+      "text": "Наприклад, перетворює вугілля на блоки вугілля, редстоуновий пил — на блоки редстоуну тощо."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "destructive",
+      "text_overrides": [
+        [
+          "Удача III",
+          "item"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "steadfast",
+      "text_overrides": [
+        [
+          "Шовковим дотиком",
+          "item"
+        ],
+        [
+          "Удачею",
+          "item"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "chest"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crushing",
+      "page_type": "crushingRange"
+    }
+  ]
+}

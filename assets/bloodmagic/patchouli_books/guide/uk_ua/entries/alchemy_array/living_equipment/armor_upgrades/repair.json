@@ -1,0 +1,15 @@
+{
+  "name": "Самовідновлення",
+  "icon": "minecraft:anvil",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: кожні 100 тактів лагодить випадкову частину одягнених обладунків $(br2)Тренується: лагодженням нагрудника (у ковадлі, чарами $(thing)«Лагодження»$() тощо). $(br2)Найбільший рівень: 1"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:repair"
+    }
+  ]
+}

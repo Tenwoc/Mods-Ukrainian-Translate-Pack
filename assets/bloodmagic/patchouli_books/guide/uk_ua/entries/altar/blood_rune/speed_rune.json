@@ -1,0 +1,25 @@
+{
+  "name": "Руна швидкості",
+  "icon": "bloodmagic:speedrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна швидкості$() пришвидшує всі дії створення Кривавого вівтаря. Швидкість створення (і втрати поступу, коли вівтар порожній) зростає на +20% за руну."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_speed"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_speed_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни швидкості$(): швидкість створення зростатиме на +40% за руну."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/speed",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

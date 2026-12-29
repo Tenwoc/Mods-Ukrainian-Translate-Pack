@@ -1,0 +1,20 @@
+{
+  "name": "Масиви руху",
+  "icon": "minecraft:feather",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Масиви руху — пара масивів, що кидають гравців, мобів, предмети тощо в певному напрямку. Один кидає горизонтально, другий — вертикально."
+    },
+    {
+      "type": "bloodmagic:2x_functional_array",
+      "a.heading": "Масив швидкості",
+      "a.recipe": "bloodmagic:array/movement",
+      "a.image": "movementarray.png",
+      "b.heading": "Масив висхідного потоку",
+      "b.recipe": "bloodmagic:array/updraft",
+      "b.image": "updraftarray.png"
+    }
+  ]
+}

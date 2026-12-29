@@ -1,0 +1,32 @@
+{
+  "name": "Ритуал магнетизму",
+  "icon": "minecraft:iron_ore",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал магнетизму",
+      "multiblock_id": "bloodmagic:magnetism",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "magnetism"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зазвичай $()ритуал магнетизму$() шукає руди аж до бедроку в радіусі 3 блоків від $(item)головного ритуального каменю$(). Радіус можна збільшити, поставивши дорогий блок прямо під ГРК: $(br)$(li)$(item)залізний блок$() — 7 блоків. $(li)$(item)Золотий блок$() — 15 блоків. $(li)$(item)Діамантовий блок$() — 31 блок."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "magnetism",
+      "page_type": "placementRange",
+      "text_overrides": [
+        [
+          "руди",
+          "item"
+        ]
+      ]
+    }
+  ]
+}

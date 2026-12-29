@@ -1,0 +1,7 @@
+{
+  "name": "Знаки",
+  "description": "$(item)Знаки$() створюють за допомогою $(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)алхімічного масиву$(), певного $(item)реагенту$() та $(l:bloodmagic:altar/slates)сланцю$(). Вони черпають $(blood)ОЖ$() з вашої $(l:bloodmagic:altar/soul_network)Мережі душ$(), щоб виконувати всілякі корисні завдання.",
+  "icon": "bloodmagic:divinationsigil",
+  "parent": "bloodmagic:alchemy_array",
+  "sortnum": 1
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Алхімічний стіл",
+  "description": "$(l:bloodmagic:alchemy_table/alchemy_table)Алхімічний стіл$() — надзвичайно універсальна частина спорядження сангвіманта. Він подвоює руду, виготовляє базові інгредієнти з менш корисних предметів і навіть створює $(l:bloodmagic:alchemy_table/anointments)мазі$()!",
+  "icon": "bloodmagic:alchemytable",
+  "sortnum": 1
+}

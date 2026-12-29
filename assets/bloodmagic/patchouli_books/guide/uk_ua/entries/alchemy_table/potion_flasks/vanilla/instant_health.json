@@ -1,0 +1,20 @@
+{
+  "name": "Миттєве зцілення",
+  "icon": "minecraft:glistering_melon_slice",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Миттєве зцілення»$() зцілює ціль на 4 одиниці за рівень. $(thing)Нежить$() натомість отримує 4 одиниці шкоди за рівень."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Миттєве зцілення",
+      "a.recipe": "bloodmagic:flask/health",
+      "b.heading": "Миттєве зцілення II",
+      "b.recipe": "bloodmagic:flask/potency_health",
+      "c.heading": "Миттєве зцілення III",
+      "c.recipe": "bloodmagic:flask/potency_average_health"
+    }
+  ]
+}

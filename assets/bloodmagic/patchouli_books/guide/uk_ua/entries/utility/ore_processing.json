@@ -1,0 +1,132 @@
+{
+  "name": "Обробка руди",
+  "icon": "bloodmagic:basiccuttingfluid",
+  "category": "bloodmagic:utility",
+  "extra_recipe_mappings": {
+    "bloodmagic:copperfragment": 7,
+    "bloodmagic:goldfragment": 7,
+    "bloodmagic:fragment_netherite_scrap": 7,
+    "bloodmagic:coppergravel": 9,
+    "bloodmagic:goldgravel": 9,
+    "bloodmagic:gravel_netherite_scrap": 9,
+    "bloodmagic:coppersand": 7,
+    "bloodmagic:sand_netherite": 7
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:alchemy_table/alchemy_table)Алхімічний стіл$(), зокрема, подвоює руду, а $(l:bloodmagic:utility/alchemical_reaction_chamber)камера алхімічних реакцій$() дає 2,5 злитка з одиниці $(item)необробленої руди$() чи 4,5 злитка з $(item)блока руди$(). Отримуйте більше з походів по руду силою крові!"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Базова різальна рідина",
+      "anchor": "cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/basic_cutting_fluid_sigil",
+      "text": "$(item)Різальна рідина$() — передостанній крок будь-якої обробки руди. У $(l:bloodmagic:utility/alchemical_reaction_chamber)камері алхімічних реакцій$(/l) вона дає 3 рудні піски з блока руди або 1,5 з необробленої (в середньому). Тут показано $(l:bloodmagic:alchemy_array/sigil/water)знак води$(), але годиться й проста $(water)пляшка води$()."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Проміжна різальна рідина",
+      "anchor": "intermediate_cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/intermediate_cutting_fluid_sigil",
+      "text": "Проміжна різальна рідина — покращена версія: служить увосьмеро довше й пришвидшує створення на 50%. Та по $(l:bloodmagic:dungeons/tau_fruit)олію тау$() доведеться йти в $(l:bloodmagic:dungeons/lobby)підземелля$()."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Покращена різальна рідина",
+      "anchor": "advanced_cutting_fluid",
+      "recipe": "bloodmagic:alchemytable/advance_cutting_fluid_sigil",
+      "text": "Покращена різальна рідина служить у 16 разів довше, подвоює швидкість створення та шанс додаткового результату в усіх рецептах з нею. Щоб добути потрібний $(l:bloodmagic:dungeons/demonite)пекельнокутий пісок$(), доведеться зайти глибоко в $(l:bloodmagic:dungeons/endless_realm)підземелля$()."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "Залізний пісок",
+      "a.recipe": "bloodmagic:alchemytable/sand_iron",
+      "b.heading": "Золотий пісок",
+      "b.recipe": "bloodmagic:alchemytable/sand_gold"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "Руда в 3 металеві піски",
+      "recipe": "bloodmagic:arc/dustsfrom_ore_iron",
+      "text": "Маючи доступ до $(l:bloodmagic:utility/alchemical_reaction_chamber)камери алхімічних реакцій$(/l), ви отримаєте 3 піски з кожної добутої руди."
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "bloodmagic:smelting/ingot_iron",
+      "recipe2": "bloodmagic:smelting/ingot_gold"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Вибуховий порошок",
+      "anchor": "ore_processing",
+      "recipe": "bloodmagic:alchemytable/explosive_powder",
+      "text": "$(item)Вибуховий порошок$() у $(item)КАР$() перетворює $(item)руду$() в середньому на 4,5 $(item)уламка руди$(), $(item)необроблену руду$() — на 2,25, а $(item)злитки$() — на $(item)пісок$(). Також він робить з $(fire)незераку$() $(air)сірку$() та 50 мВ $(fire)лави$(). Є 2 покращені варіанти, див. далі."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "Армована вибухова комірка",
+      "a.recipe": "bloodmagic:alchemytable/explosive_cell",
+      "b.heading": "Пекельнокута вибухова комірка",
+      "b.recipe": "bloodmagic:alchemytable/hellforged_explosive_cell",
+      "text": "армована й пекельнокута вибухові комірки служать довше й працюють швидше за базову."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "Необроблена руда в уламки",
+      "a.recipe": "bloodmagic:arc/fragmentsiron",
+      "b.heading": "Руда в уламки",
+      "b.recipe": "bloodmagic:arc/fragmentsfrom_ore_iron",
+      "c.heading": "Сірка та лава",
+      "c.recipe": "bloodmagic:arc/netherrack_to_sulfer",
+      "c.fluid_output": "minecraft:lava_bucket"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Резонатор",
+      "recipe": "bloodmagic:soulforge/resonator",
+      "anchor": "resonator",
+      "text": "$(item)Резонатор$() перетворює $(item)уламки руди$() на відповідний $(item)гравій$() для подальшої обробки та дає $(item)дрібку зіпсованого пилу$(). Армований резонатор міцніший у 4 рази, а пекельнокутий — у 16 разів і подвоює додаткові результати."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Армований резонатор",
+      "a.recipe": "bloodmagic:soulforge/primitive_resonator",
+      "b.heading": "Пекельнокутий резонатор",
+      "b.recipe": "bloodmagic:soulforge/hellforged_resonator"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_arc",
+      "a.heading": "Уламки в гравій",
+      "a.recipe": "bloodmagic:arc/gravelsiron",
+      "b.heading": "Гравій у пісок",
+      "b.recipe": "bloodmagic:arc/dustsfrom_gravel_iron"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "Зіпсований пил",
+      "anchor": "corrupted_dust",
+      "recipe": "bloodmagic:corrupted_dust",
+      "text": "Дрібки зіпсованого пилу складають у $(item)зіпсований пил$(), який ще збільшує вихід інших руд. Приклади — далі."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Зіпсоване вугілля",
+      "a.recipe": "bloodmagic:alchemytable/corrupted_coal",
+      "b.heading": "Зіпсоване залізо",
+      "b.recipe": "bloodmagic:alchemytable/corrupted_iron",
+      "c.heading": "Зіпсовані залишки",
+      "c.recipe": "bloodmagic:alchemytable/corrupted_netherite"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "Паливна комірка (піч)",
+      "recipe": "bloodmagic:primitive_furnace_cell",
+      "text": "$(item)КАР$() працює і як $(thing)піч$(), але паливом приймає лише $(item)примітивну паливну комірку$() чи $(l:bloodmagic:utility/lava_crystal)лавовий кристал$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Примітивної паливної комірки$() вистачає на 128 використань. Це більше, ніж $(item)блок вугілля$(), з якого її роблять (60 предметів), і міцність вона втрачає лише по завершенні, тож палива не марнує."
+    }
+  ]
+}

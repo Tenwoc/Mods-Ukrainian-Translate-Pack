@@ -1,0 +1,39 @@
+{
+  "name": "Основи алхімічних масивів",
+  "icon": "bloodmagic:arcaneashes",
+  "category": "bloodmagic:alchemy_array/functional_array",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Таємничий попіл$() — ключовий предмет для створення алхімічних масивів. $(item)Таємничий попіл$() виготовляють в $(l:bloodmagic:alchemy_table/alchemy_table)алхімічному столі$() з предметів, доступних на початку гри."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Таємничий попіл",
+      "recipe": "bloodmagic:alchemytable/arcane_ash"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Щоб створити алхімічний масив, натисніть [$(k:use)], дивлячись на блок і тримаючи в руці $(item)таємничий попіл$(). Це забере 1 одиницю міцності $(item)попелу$() з 20 і накреслить простий $(thing)алхімічний масив$(), який сам по собі нічого не робить. $(br2)Коли клацнути по $(thing)алхімічному масиву$(), він забере один $(item)предмет$() зі стосу в руці й утримуватиме його. За цими предметами визначається ефект $(thing)масиву$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_array/simple_array.png",
+        "bloodmagic:images/entries/alchemy_array/divination_array_1.png",
+        "bloodmagic:images/entries/alchemy_array/divination_array_2.png"
+      ],
+      "title": "Алхімічний масив",
+      "border": true,
+      "text": "$(thing)Алхімічний масив$(): без предметів; лише з $(item)основою$(); з $(item)основою$() та $(item)каталізатором$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кожен ефект потребує двох предметів: $(item)основи$() та $(item)каталізатора$(). $(item)Основа$() — перший предмет, яким ви клацаєте по накресленому масиву, а $(item)каталізатор$() — другий. Якщо основа підходить, малюнок масиву зміниться, а щойно додасте каталізатор, масив запрацює."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поки що реалізовано лише кілька масивів, але згодом з’являться й прості $(l:bloodmagic:alchemy_array/functional_arrays/crafting_array)масиви створення$(/l), і навіть масиви телепортації."
+    }
+  ]
+}

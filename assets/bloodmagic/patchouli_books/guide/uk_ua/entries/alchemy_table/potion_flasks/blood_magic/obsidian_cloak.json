@@ -1,0 +1,31 @@
+{
+  "name": "Обсидіановий покров",
+  "icon": "minecraft:diamond",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Обсидіановий покров»$() зменшує всю немагічну шкоду на 20% за рівень. $(br2)Виготовляється з фляги $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/hard_cloak)«Твердого покрову»$(), а не з $(item)порожньої фляги$(), як більшість інших $(thing)зіль$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Обсидіановий покров (3:00)",
+      "a.recipe": "bloodmagic:flask/hard_to_obsidian",
+      "b.heading": "Обсидіановий покров (8:00)",
+      "b.recipe": "bloodmagic:flask/length_obsidian_cloak",
+      "c.heading": "Обсидіановий покров II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_obsidian_cloak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Обсидіановий покров III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_obsidian_cloak",
+      "b.heading": "Обсидіановий покров (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_obsidian_cloak"
+    }
+  ]
+}

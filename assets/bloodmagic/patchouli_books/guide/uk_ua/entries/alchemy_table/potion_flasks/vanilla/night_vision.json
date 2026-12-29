@@ -1,0 +1,20 @@
+{
+  "name": "Нічне бачення",
+  "icon": "minecraft:golden_carrot",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Нічне бачення»$() покращує зір цілі в темряві та під водою."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Нічне бачення (3:00)",
+      "a.recipe": "bloodmagic:flask/night_vision",
+      "b.heading": "Нічне бачення (8:00)",
+      "b.recipe": "bloodmagic:flask/length_night_vision",
+      "c.heading": "Нічне бачення (21:20)",
+      "c.recipe": "bloodmagic:flask/length_average_night_vision"
+    }
+  ]
+}

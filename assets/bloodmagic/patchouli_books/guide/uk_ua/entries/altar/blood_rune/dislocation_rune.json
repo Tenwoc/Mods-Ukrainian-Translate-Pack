@@ -1,0 +1,25 @@
+{
+  "name": "Руна переміщення",
+  "icon": "bloodmagic:dislocationrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна переміщення$() збільшує на +20% (множенням) швидкість перекачування $(blood)есенції життя$() між вівтарем і зовнішнім баком"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_displacement"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_displacement_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни переміщення$(): швидкість множитиметься на +40% за руну."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/displacement",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

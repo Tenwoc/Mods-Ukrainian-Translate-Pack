@@ -1,0 +1,27 @@
+{
+  "name": "Поклик Зефіру",
+  "icon": "minecraft:hopper",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Поклик Зефіру",
+      "multiblock_id": "bloodmagic:zephyr",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "zephyr"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "zephyr",
+      "page_type": "zephyrRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "zephyr",
+      "page_type": "chest"
+    }
+  ]
+}

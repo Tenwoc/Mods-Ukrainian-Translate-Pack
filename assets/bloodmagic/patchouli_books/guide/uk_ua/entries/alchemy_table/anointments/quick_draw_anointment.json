@@ -1,0 +1,37 @@
+{
+  "name": "Алкагест спритності",
+  "icon": "bloodmagic:quick_draw_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Алкагест спритності",
+      "recipe": "bloodmagic:alchemytable/quick_draw_anointment",
+      "text": "Скорочує час натягування луків та арбалетів на 33%. $(br2)Предмети: Луки, арбалети.$(br2)Накладає: Вправні руки I (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Алкагест спритності L",
+      "recipe": "bloodmagic:alchemytable/quick_draw_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Вправні руки I (1024 постріли)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Алкагест спритності II",
+      "recipe": "bloodmagic:alchemytable/quick_draw_anointment_2",
+      "text": "Ця вдосконалена мазь скорочує час натягування на 50%. $(br2)Накладає: Вправні руки II (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Алкагест спритності XL",
+      "recipe": "bloodmagic:alchemytable/quick_draw_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Вправні руки I (4096 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Алкагест спритності III",
+      "recipe": "bloodmagic:alchemytable/quick_draw_anointment_3",
+      "text": "Ця вдосконалена мазь скорочує час натягування на 67%. $(br2)Накладає: Вправні руки III (256 пострілів)"
+    }
+  ]
+}

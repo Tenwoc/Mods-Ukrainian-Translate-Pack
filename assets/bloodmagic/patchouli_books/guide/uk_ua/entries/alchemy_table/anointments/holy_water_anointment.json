@@ -1,0 +1,37 @@
+{
+  "name": "Свята вода",
+  "icon": "bloodmagic:holy_water_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Свята вода",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment",
+      "text": "Тимчасово збільшує шкоду в ближньому бою по нежиті на +5. $(br2)Предмети: Інструменти, мечі.$(br2)Накладає: Святе світло I (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Свята вода L",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Святе світло I (1024 удари)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Свята вода II",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_2",
+      "text": "Ця вдосконалена мазь збільшує шкоду по нежиті в ближньому бою на +10. $(br2)Накладає: Святе світло II (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Свята вода XL",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Святе світло I (4096 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Свята вода III",
+      "recipe": "bloodmagic:alchemytable/holy_water_anointment_3",
+      "text": "Ця вдосконалена мазь збільшує шкоду по нежиті в ближньому бою на +15. $(br2)Накладає: Святе світло III (256 ударів)"
+    }
+  ]
+}

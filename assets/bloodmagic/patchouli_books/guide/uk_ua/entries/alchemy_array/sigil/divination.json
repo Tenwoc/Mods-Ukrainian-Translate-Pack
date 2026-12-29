@@ -1,0 +1,56 @@
+{
+  "name": "Знак віщування",
+  "icon": "bloodmagic:divinationsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Знак віщування$() — мабуть, перший із багатьох знаків, які захочеться створити в Blood Magic. Для цього накресліть $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)алхімічний масив$(/l) та візьміть $(item)редстоуновий пил$() як основу, а $(item)чистий сланець$() як каталізатор."
+    },
+    {
+      "type": "bloodmagic:crafting_array",
+      "heading": "Знак віщування",
+      "recipe": "bloodmagic:array/divinationsigil",
+      "text": " $(italic)Зазирнути в душу."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/divination_sigil.png"
+      ],
+      "title": "Масив знака віщування",
+      "border": true,
+      "text": "Знак віщування поруч із масивом його створення."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Знак віщування має два головні застосування: $(br)$(li)Коли будь-який гравець натискає [$(k:use)], цілячись у повітря прив’язаним знаком, той показує, скільки $(blood)ОЖ$() є в $(l:bloodmagic:altar/soul_network)Мережі душ$(/l) власника.$(li)Натиснувши [$(k:use)] на $(l:bloodmagic:altar/blood_altar)Кривавому вівтарі$(/l), гравець дізнається поточний рівень вівтаря, кількість $(blood)есенції життя$() в ньому та його найбільшу місткість. $(item)Знак віщування$() стане в пригоді й для $(l:bloodmagic:utility/incense_altar)Жертовника пахощів$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/divination_sigil_info.png"
+      ],
+      "title": "Інтерфейс знака віщування",
+      "border": true,
+      "text": "Знак віщування показує цей HUD, коли ви дивитеся на Кривавий вівтар."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Нарешті, якщо тримати клавішу крадькома й натиснути [$(k:use)], відкриється меню з усіма елементами HUD від Blood Magic. Елемент можна вибрати й перетягнути мишею. Відпустіть його та клацніть «Зберегти», щоб запам’ятати нове місце.$(br2)Кнопка «За замовчуванням» повертає все на початкові позиції."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/gui_editing.png"
+      ],
+      "title": "Редагування інтерфейсу",
+      "border": true,
+      "text": "різні елементи інтерфейсу Blood Magic."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Елементи згори донизу, а потім зліва направо: $(li)$(l:bloodmagic:utility/incense_altar)Жертовник пахощів$() (світло-сірий)$(li)$(l:bloodmagic:alchemy_array/sigil/seer)Знак провидця$() (фіолетовий)$(li)$(item)Знак віщування$() (лавандовий)$(li)$(l:bloodmagic:demon_will/will_manipulation/aura_gauge)Вимірювач аури волі демона$() (помаранчевий) $(li)$(l:bloodmagic:alchemy_array/sigil/holding)Знак утримування$() (зелений)"
+    }
+  ]
+}

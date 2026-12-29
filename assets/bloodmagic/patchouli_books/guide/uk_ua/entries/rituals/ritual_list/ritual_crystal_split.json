@@ -1,0 +1,40 @@
+{
+  "name": "Резонанс ограненого кристала",
+  "icon": "bloodmagic:vengefulcrystal",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Резонанс ограненого кристала",
+      "multiblock_id": "bloodmagic:crystal_split",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "crystal_split",
+      "text_overrides": [
+        [
+          "друзу первинних кристалів",
+          "l:bloodmagic:demon_will/will_manipulation/crystallized_will"
+        ],
+        [
+          "друзи окремих аспектів",
+          "l:bloodmagic:demon_will/will_manipulation/aspected_will"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Цей ритуал бере добре вирощену (щонайменше 5 шпилів) $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)друзу первинних кристалів$(/l) на 2 блоки вище $(item)головного ритуального каменю$() та розщеплює її на нові одинарні шпилі друз кожного $(l:bloodmagic:demon_will/will_manipulation/aspected_will)аспекту волі$(/l) просто над 4 стихійними ритуальними каменями. Такий відступ залишає місце для $(item)Демонічного кристалізатора$() на $(item)головному камені$().$(br2)Про вирощування кристалів волі див. $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)«Кристалізована воля»$(/l)."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Будова ритуалу",
+      "images": [
+        "bloodmagic:images/entries/demon_will/will_splitting.png"
+      ],
+      "border": true,
+      "text": "Рекомендована будова для ритуалу «Резонанс ограненого кристала»."
+    }
+  ]
+}

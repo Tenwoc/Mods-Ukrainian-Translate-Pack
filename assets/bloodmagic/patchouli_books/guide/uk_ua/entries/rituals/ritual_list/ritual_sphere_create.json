@@ -1,0 +1,38 @@
+{
+  "name": "Світанок нового місяця",
+  "icon": "minecraft:ender_pearl",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "name": "Світанок нового місяця",
+      "multiblock_id": "bloodmagic:sphere",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "sphere",
+      "text_overrides": [
+        [
+          "сфероїд",
+          "blood"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "sphere",
+      "page_type": "spheroidRange"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/sphere_above.png",
+        "bloodmagic:images/entries/ritual/sphere_below.png"
+      ],
+      "title": "Типовий розмір",
+      "border": true,
+      "text": "Результат ритуалу з типовими налаштуваннями."
+    }
+  ]
+}

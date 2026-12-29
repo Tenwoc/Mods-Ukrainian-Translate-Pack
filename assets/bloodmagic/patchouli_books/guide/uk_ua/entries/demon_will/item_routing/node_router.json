@@ -1,0 +1,18 @@
+{
+  "name": "Налаштовувач вузлів",
+  "icon": "bloodmagic:noderouter",
+  "category": "bloodmagic:demon_will/item_routing",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Налаштовувач вузлів$() з’єднує вузли в мережу. Усе просто: тримайте [$(k:sneak)] і натисніть [$(k:use)], цілячись у вузол, а тоді зробіть те саме з іншим вузлом у межах 16 блоків. Тепер вони з’єднані. Щоб скасувати вибір вузла, натисніть [$(k:use)] на будь-якому іншому блоці. Докладніше — в статті про $(l:bloodmagic:demon_will/item_routing/routing_nodes)вузли маршрутизації$()."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Налаштовувач вузлів",
+      "recipe": "bloodmagic:soulforge/node_router",
+      "text": "$(italic)Трішки чарівна паличка.$()"
+    }
+  ]
+}

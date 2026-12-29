@@ -1,0 +1,17 @@
+{
+  "name": "Відро життя",
+  "icon": "bloodmagic:life_essence_bucket",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(blood)Есенція життя$() добра в $(l:bloodmagic:altar/blood_altar)Кривавому вівтарі$(), де йде на створення чи в $(l:bloodmagic:altar/soul_network)кулю$() для живлення $(thing)ритуалів$(). А якщо хочете рів з неї навколо $(l:bloodmagic:utility/incense_altar)Жертовника пахощів$()? На щастя, добути $(blood)есенцію життя$() доволі просто: покладіть $(item)відро$() в $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$() й зачекайте кілька секунд, доки воно наповниться. $(blood)1 ОЖ$()=1 мВ, тож $(blood)1000 ОЖ$() на $(item)відро$() вистачить з головою."
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "Відро життя",
+      "recipe": "bloodmagic:altar/bucket_life",
+      "text": "$(italic)Це точно не кров. Кров уже б згорнулася. $(br2)... Чому ви так на мене дивитеся?$()"
+    }
+  ]
+}

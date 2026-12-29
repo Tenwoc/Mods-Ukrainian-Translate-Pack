@@ -1,0 +1,25 @@
+{
+  "name": "Мітка падаючої вежі",
+  "icon": "minecraft:fire_charge",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Мітка падаючої вежі",
+      "multiblock_id": "bloodmagic:meteor",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "meteor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Маючи таку неосяжну силу, єдиний розумний висновок — прикликати з космосу метеорит, щоб той врізався у світ.$(br2)Киньте відповідне підношення на ГРК: ритуал поглине предмет (і чимало ОЖ, типово мільйон) та прикличе метеорит на граничній висоті будівництва. Урізавшись у щось, він вибухне й залишить багато ресурсів для видобутку та переробки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Розмір і здобич залежать від підношення. Звичайні: $(item)діамант$(), $(item)залізний блок$(), $(item)світлокам’яний пил$() та $(item)камінь$().$(br2)Предмети з модів: $(item)кістки дракона$() (Ice and Fire), $(item)Certus Quartz$() (AE2), $(item)Andesite Alloy$() (Create), $(item)Copper Wire Coil$() (IE), $(item)Prosperity Shard$() (Mystical Agriculture), $(item)RF Coil$() (Thermal) та $(item)Advanced Alloy$() (Mekanism)."
+    }
+  ]
+}

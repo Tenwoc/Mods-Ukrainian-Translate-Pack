@@ -1,0 +1,25 @@
+{
+  "name": "М’яке покриття",
+  "icon": "bloodmagic:silk_touch_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "М’яке покриття",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment",
+      "text": "Накладає «Шовковий дотик» на зібрані блоки. Не поєднується з ванільними чарами.$(br2)Предмети: Інструменти, мечі, заряди.$(br2)Накладає: М’який дотик I (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "М’яке покриття L",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: М’який дотик I (1024 блоки)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "М’яке покриття XL",
+      "recipe": "bloodmagic:alchemytable/silk_touch_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: М’який дотик I (4096 блоків)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Ритуал стрибка у висоту",
+  "icon": "minecraft:diamond_boots",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "name": "Ритуал стрибка у висоту",
+      "multiblock_id": "bloodmagic:jumping",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "jumping"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "jumping",
+      "page_type": "jumpRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "jumping",
+      "page_type": "jumpPower"
+    }
+  ]
+}

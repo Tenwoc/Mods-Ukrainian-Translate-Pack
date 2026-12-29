@@ -1,0 +1,53 @@
+{
+  "name": "Колодязь Страждань",
+  "icon": "bloodmagic:life_essence_bucket",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Колодязь Страждань",
+      "multiblock_id": "bloodmagic:well_of_suffering",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "well_of_suffering",
+      "text_overrides": [
+        [
+          "ОЖ",
+          "blood"
+        ],
+        [
+          "Кривавий вівтар",
+          "l:bloodmagic:altar/blood_altar"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Цей ритуал атакує мобів у зоні шкоди й переливає здобуту $(blood)кров$() в $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$() поблизу. Покладіть у вівтар $(l:bloodmagic:altar/soul_network)кулю крові$(), додайте кілька $(l:bloodmagic:altar/blood_rune/sacrifice_rune)рун жертвопринесення$() для певності, і вам більше не доведеться перейматися запасом ОЖ... Доки маєте досить мобів."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "well_of_suffering",
+      "page_type": "altar",
+      "text": "Ритуал може зв’язатися лише з одним вівтарем за раз.",
+      "text_overrides": [
+        [
+          "Кривавий вівтар",
+          "l:bloodmagic:altar/blood_altar"
+        ],
+        [
+          " кров",
+          "blood"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "well_of_suffering",
+      "page_type": "damage",
+      "text": "Моби все одно залишають здобич, яка не потребує вбивства гравцем."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Ритуал перистого ножа",
+  "icon": "bloodmagic:sacrificialdagger",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал перистого ножа",
+      "multiblock_id": "bloodmagic:feathered_knife",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "feathered_knife",
+      "text_overrides": [
+        [
+          "ОЖ",
+          "blood"
+        ],
+        [
+          "Кривавий вівтар",
+          "l:bloodmagic:altar/blood_altar"
+        ],
+        [
+          "руни самопожертви",
+          "l:bloodmagic:altar/blood_rune/self_sacrifice_rune"
+        ],
+        [
+          "Загрубілі долоні",
+          "l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/tough_palms"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "raw",
+      "text_overrides": [
+        [
+          "первинної волі",
+          "raw"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "corrosive",
+      "text_overrides": [
+        [
+          "бонус пахощів",
+          "thing"
+        ],
+        [
+          "Жертовника пахощів",
+          "l:bloodmagic:utility/incense_altar"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "vengeful",
+      "text_overrides": [
+        [
+          "Непохитна",
+          "steadfast"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "destructive",
+      "text_overrides": [
+        [
+          "руйнівної волі",
+          "destructive"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "altar",
+      "text_overrides": [
+        [
+          "Кривавий вівтар",
+          "l:bloodmagic:altar/blood_altar"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "feathered_knife",
+      "page_type": "damage"
+    }
+  ]
+}

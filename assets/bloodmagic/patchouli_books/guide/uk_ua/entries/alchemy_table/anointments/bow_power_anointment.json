@@ -1,0 +1,40 @@
+{
+  "name": "Залізний наконечник",
+  "icon": "bloodmagic:bow_power_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "extra_recipe_mappings": {
+    "bloodmagic:bow_power_anointment_strong": 0
+  },
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Залізний наконечник",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment",
+      "text": "Збільшує шкоду випущених стріл на 25%. Поєднується з ванільними чарами. $(br2)Предмети: Луки, арбалети.$(br2)Накладає: Важкий постріл I (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Залізний наконечник L",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Важкий постріл I (1024 постріли)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Залізний наконечник II",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_2",
+      "text": "Ця вдосконалена мазь натомість збільшує шкоду на 50%. $(br2)Накладає: Важкий постріл II (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Залізний наконечник XL",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Важкий постріл I (4096 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Залізний наконечник III",
+      "recipe": "bloodmagic:alchemytable/bow_power_anointment_3",
+      "text": "Ця вдосконалена мазь натомість збільшує шкоду на 75%. $(br2)Накладає: Важкий постріл III (256 пострілів)"
+    }
+  ]
+}

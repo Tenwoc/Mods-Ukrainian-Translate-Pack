@@ -1,0 +1,6 @@
+{
+  "name": "Ванільні ефекти",
+  "description": "Ці ефекти можна відтворити у звичайній $(item)варильній стійці$(), хоч, звісно, далеко не так ефективно.",
+  "icon": "minecraft:brewing_stand",
+  "parent": "bloodmagic:alchemy_table/potion_flasks"
+}

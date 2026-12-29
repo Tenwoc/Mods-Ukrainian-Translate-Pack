@@ -1,0 +1,17 @@
+{
+  "name": "Елітри",
+  "icon": "minecraft:elytra",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Додає елітри до ваших живих обладунків. Їх не тренують: треба створити $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)том покращення$(). $(br2)Ці елітри витрачають міцність нагрудника, але вдвічі повільніше за звичайні. $(br2)А ще вони гарно виглядають."
+    },
+    {
+      "type": "bloodmagic:crafting_upgrade_array",
+      "a.heading": "Том «Елітри»",
+      "a.recipe": "bloodmagic:array/living_elytra_upgrade",
+      "b.upgrade": "bloodmagic:elytra"
+    }
+  ]
+}

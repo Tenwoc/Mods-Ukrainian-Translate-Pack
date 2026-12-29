@@ -1,0 +1,37 @@
+{
+  "name": "Лучна поліроль",
+  "icon": "bloodmagic:bow_velocity_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Лучна поліроль",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment",
+      "text": "Збільшує швидкість випущених стріл на 50%, а отже пропорційно й шкоду. Поєднується з ванільними чарами. $(br2)Предмети: Луки, арбалети.$(br2)Накладає: Снайперська точність I (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Лучна поліроль L",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Снайперська точність I (1024 постріли)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Лучна поліроль II",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_2",
+      "text": "Ця вдосконалена мазь натомість збільшує швидкість на 100%. $(br2)Накладає: Снайперська точність II (256 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Лучна поліроль XL",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Снайперська точність I (4096 пострілів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Лучна поліроль III",
+      "recipe": "bloodmagic:alchemytable/bow_velocity_anointment_3",
+      "text": "Ця вдосконалена мазь натомість збільшує швидкість на 150%. $(br2)Накладає: Снайперська точність III (256 пострілів)"
+    }
+  ]
+}

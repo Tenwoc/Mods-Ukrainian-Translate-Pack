@@ -1,0 +1,20 @@
+{
+  "name": "Відскок",
+  "icon": "minecraft:slime_ball",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Коли ціль мала б отримати шкоду від падіння, $(thing)«Відскок»$() натомість неушкодженою підкидає її від землі. Уї-і! $(br2)Якщо присісти перед ударом, відскоку не буде."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Відскок (3:00)",
+      "a.recipe": "bloodmagic:flask/bounce",
+      "b.heading": "Відскок (8:00)",
+      "b.recipe": "bloodmagic:flask/length_bounce",
+      "c.heading": "Відскок (21:20)",
+      "c.recipe": "bloodmagic:flask/length_average_bounce"
+    }
+  ]
+}

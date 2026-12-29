@@ -1,0 +1,29 @@
+{
+  "name": "Миттєва шкода",
+  "icon": "minecraft:iron_sword",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Миттєва шкода»$() завдає цілі 6 одиниць $(thing)магічної шкоди$() за рівень. $(thing)Нежить$() натомість зцілюється на 6 одиниць за рівень.$(br2)Виготовляється з зілля $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/instant_health)«Миттєве зцілення»$() або $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/poison)«Отруєння»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Шкода зі зцілення",
+      "a.recipe": "bloodmagic:flask/health_to_harm",
+      "b.heading": "Шкода з отруєння",
+      "b.recipe": "bloodmagic:flask/poison_to_harm",
+      "c.heading": "Миттєва шкода II",
+      "c.recipe": "bloodmagic:flask/potency_harm"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:crafting_flask",
+      "heading": "Миттєва шкода III",
+      "recipe": "bloodmagic:flask/potency_average_harm"
+    }
+  ]
+}

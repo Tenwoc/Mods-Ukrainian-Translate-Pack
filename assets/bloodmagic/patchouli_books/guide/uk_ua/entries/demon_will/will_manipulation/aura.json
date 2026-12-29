@@ -1,0 +1,58 @@
+{
+  "name": "Аура волі демона",
+  "icon": "bloodmagic:demoncrucible",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Як ми вже $(l:bloodmagic:demon_will/will_manipulation/demon_will)з’ясували$(), $(raw)демонічна воля$() збирається довкола деяких істот і рухає ними лихою силою. Та це не єдине місце, де може бути $(raw)воля$(). Спалюючи $(raw)волю$() в $(item)Демонічному тиглі$(), її можна випустити в $(thing)ауру$() з чудовими й захопливими наслідками."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Демонічний тигель",
+      "recipe": "bloodmagic:soulforge/demon_crucible",
+      "text": "Покладіть у нього заряджений $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарський самоцвіт$() або $(item)волю демона$() чи $(item)кристал демона$() будь-якого аспекту, і нехай працює. $(item)Кристали$() витрачаються, коли $(raw)волі$() в чанку стає менше 50, а $(raw)воля демона$() (як предмет чи з $(item)самоцвіту$()) — потроху, за потреби."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/demon_crucible.png"
+      ],
+      "title": "Демонічний тигель",
+      "border": true,
+      "text": "$(item)Демонічний тигель$() з $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$() всередині."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Тепер в атмосфері є $(raw)первинна воля$(). Чудово, а далі що? $(br2)Деяким $(thing)ритуалам$() $(raw)первинна воля$() $(l:bloodmagic:rituals/ritual_tinkerer)дає переваги$(), та головне — можна створювати очищені $(item)кристали волі демона$(), а з них $(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)виділяти$() $(l:bloodmagic:demon_will/will_manipulation/aspected_will)аспекти$(). $(br2)Здобувши $(item)кристали з аспектами$(), спаліть їх знову в $(item)тиглі$(), щоб випустити в $(thing)ауру$() на користь ваших ритуалів."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Важливо: $(thing)аура$() прив’язана до чанків. Тобто спалена $(raw)воля$() наповнює чанк, у якому її спалюють, до межі 100 на кожен вид. Виміряти це можна $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)вимірювачем аури волі демона$(). $(br2)Щоб переміщати волю, поставте $(item)Демонічний пілон$() в сусідньому чанку, і $(raw)воля$() потягнеться до нього."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Демонічний пілон",
+      "recipe": "bloodmagic:soulforge/demon_pylon",
+      "anchor": "pylon",
+      "text": "Пілон притягує всі види волі з усіх суміжних чанків (без діагональних). Кілька пілонів можна вибудувати в ланцюг, щоб переносити волю на більші відстані."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:demon_will/will_manipulation/soul_gem)Тартарський самоцвіт$() у $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельній кузні$() швидко вбирає $(raw)волю$() з чанка. $(br2)Якщо в чанку є певний аспект $(raw)волі$(), як-от $(raw)первинний$() чи $(corrosive)їдкий$(), а $(item)самоцвіт$() порожній, його можна наповнити цим аспектом. $(br2)Так відповідно змінюються $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$() та $(l:bloodmagic:demon_will/demonic_items/sentient_sword)меч$(). Ефекти описано $(l:bloodmagic:demon_will/will_manipulation/aspected_will#sentient_aspects)тут$()."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Пов’язані посилання",
+      "entries": [
+        "bloodmagic:rituals/ritual_tinkerer",
+        "bloodmagic:demon_will/will_manipulation/crystallized_will",
+        "bloodmagic:demon_will/will_manipulation/aspected_will",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_split",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_catalyst",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_harvest"
+      ],
+      "text": "Я здатен на більше, я це відчуваю..."
+    }
+  ]
+}

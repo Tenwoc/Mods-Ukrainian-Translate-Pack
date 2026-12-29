@@ -1,0 +1,6 @@
+{
+  "name": "Ослаблення живих обладунків",
+  "description": "Список доступних ослаблень живих обладунків. $(br2) Клацніть $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade#downgrades)ТУТ$(), щоб дізнатися, як вони працюють.",
+  "icon": "bloodmagic:upgradescraps",
+  "parent": "bloodmagic:alchemy_array/living_equipment"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Демонічні очі",
+  "icon": "bloodmagic:dungeon_eye",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_eye": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_eye",
+      "text": "$(thing)Демонічне око$() — світний блок, що часто трапляється в надрах $(l:bloodmagic:dungeons/endless_realm)Нескінченного виміру$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_eye_corrosive",
+      "recipe2": "bloodmagic:dungeon_eye_destructive"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_eye_steadfast",
+      "recipe2": "bloodmagic:dungeon_eye_vengeful"
+    }
+  ]
+}

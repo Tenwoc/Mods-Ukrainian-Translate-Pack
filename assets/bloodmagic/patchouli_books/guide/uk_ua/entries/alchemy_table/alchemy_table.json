@@ -1,0 +1,102 @@
+{
+  "name": "Алхімічний стіл",
+  "icon": "bloodmagic:alchemytable",
+  "category": "bloodmagic:alchemy_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Алхімічний стіл$() створює предмети за $(blood)ОЖ$() з $(l:bloodmagic:altar/soul_network)Мережі душ$(/l). Яка $(thing)Мережа душ$() використовується та якого рівня рецепти доступні, визначає $(item)куля крові$(), вставлена праворуч у меню. $(br2)В $(item)алхімічному столі$() створюють деякі компоненти $(6)Blood Magic$(), а також є альтернативні рецепти ванільних предметів."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:alchemy_table",
+      "text": "Переглядаючи рецепти $(item)алхімічного стола$() в цій книзі (чи в $(thing)JEI$()), наведіть курсор на стрілку з позначкою «ОЖ», щоб побачити час, витрати $(blood)ОЖ$() та рівень."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_gui.png"
+      ],
+      "title": "Меню алхімічного стола",
+      "border": true,
+      "text": "Ці кнопки керують тим, звідки в алхімічний стіл можна класти чи забирати предмети."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Праворуч $(item)алхімічний стіл$() має низку кнопок. Це по черзі $(bold)D$() (низ), $(bold)U$() (верх), $(bold)N$() (північ), $(bold)S$() (південь), $(bold)W$() (захід) та $(bold)E$() (схід). Спершу клацніть по будь-якій комірці стола. (Тут для прикладу вибрано центральну комірку «готовий предмет».) Потім клацніть одну з шести кнопок, щоб дозволити чи заборонити $(item)лійкам$(), трубам та іншому доступ із цього боку. Щоб повернути звичайний режим $(item)стола$(),"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "просто клацніть комірку ще раз, щоб зняти вибір. Значок у комірці показує, чи вона приймає вхідні предмети, чи віддає результат. На прикладі трубам дозволено забирати з центральної комірки лише знизу $(bold)D$(), а спроби взяти предмети з інших боків не вдадуться."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_orb_error.png",
+        "bloodmagic:images/entries/alchemy_table/alchemy_table_soul_error.png"
+      ],
+      "title": "Помилки алхімічного стола",
+      "anchor": "errors",
+      "border": true,
+      "text": "Алхімічний стіл повідомить, коли щось не так."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Дві найчастіші причини, чому рецепт не працює: $(li)$(bold)Помилка кулі$(): у відповідній комірці немає кулі крові або її рівень замалий для рецепта. $(li)$(bold)Помилка Мережі душ$(): куля потрібного рівня, але ви не прив’язали її до себе (клацніть ПКМ, тримаючи її) або в Мережі душ бракує ОЖ. $(br2)Далі наведено кілька доступних рецептів алхімічного стола."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Трава",
+      "a.recipe": "bloodmagic:alchemytable/grass_block",
+      "b.heading": "Шкіра",
+      "b.recipe": "bloodmagic:alchemytable/leather_from_flesh",
+      "c.heading": "Хліб",
+      "c.recipe": "bloodmagic:alchemytable/bread"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Глина",
+      "a.recipe": "bloodmagic:alchemytable/clay_from_sand",
+      "b.heading": "Нитка",
+      "b.recipe": "bloodmagic:alchemytable/string",
+      "c.heading": "Павутиння",
+      "c.recipe": "bloodmagic:alchemytable/cobweb"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Рослинна олія",
+      "a.recipe": "bloodmagic:alchemytable/plantoil_from_wheat",
+      "b.recipe": "bloodmagic:alchemytable/plantoil_from_carrots",
+      "c.recipe": "bloodmagic:alchemytable/plantoil_from_taters"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Рослинна олія (продовження)",
+      "a.recipe": "bloodmagic:alchemytable/plantoil_from_beets",
+      "b.heading": "Вугільний пісок",
+      "b.recipe": "bloodmagic:alchemytable/sand_coal",
+      "c.heading": "Вибуховий порошок",
+      "c.recipe": "bloodmagic:alchemytable/explosive_powder"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_alchemy_table",
+      "a.heading": "Кремінь",
+      "a.recipe": "bloodmagic:alchemytable/flint_from_gravel",
+      "b.heading": "Селітра",
+      "b.recipe": "bloodmagic:alchemytable/saltpeter",
+      "c.heading": "Порох",
+      "c.recipe": "bloodmagic:alchemytable/gunpowder"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "Відро лави",
+      "a.recipe": "bloodmagic:alchemytable/sigil_lava_bucket",
+      "b.heading": "Відро води",
+      "b.recipe": "bloodmagic:alchemytable/sigil_water_bucket"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:alchemy_array/sigil/lava)Знак лави$() та $(l:bloodmagic:alchemy_array/sigil/water)знак води$() в цих рецептах не витрачаються. Ба більше, $(item)знаком води$() можна замінити $(water)відро води$() в будь-якому рецепті алхімічного стола."
+    }
+  ]
+}

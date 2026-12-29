@@ -1,0 +1,214 @@
+{
+  "name": "Вибухові заряди",
+  "icon": "bloodmagic:shaped_charge",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Копати й рубати ліс — чудово для тих, хто не вміє мріяти з розмахом, але який поважний сангвімант до такого опуститься? $(br2)Тож ви придумали кілька підступних пристроїв. Просто жбурніть їх у набридливі дерева, скелі чи будь-що інше, чого не повинно існувати, і чекайте, поки вони самі займуться."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ба більше, їх можна покращити, $(item)змастивши$() певними інгредієнтами та крихтою $(raw)волі$(), як описано після кожного пункту.$(br2)Наразі доступні такі мазі: $(li)Удача: на зламані блоки діє $(thing)«Удача»$(). $(li)Розпечений інструмент: зламані блоки $(thing)переплавляються$(). $(li)М’який дотик: діє $(thing)«Шовковий дотик»$(). $(li)Спустошення: «мотлох» зникає замість того, щоб випадати."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Кумулятивний заряд",
+      "recipe": "bloodmagic:soulforge/shaped_charge",
+      "anchor": "shaped_charge",
+      "text": "$(item)Кумулятивний заряд$() руйнує куб 5x5x5 з того боку блока, в який влучив, і все випадає так, наче добуте кайлом. Бере навіть обсидіан, ще й видає втішний $(o)БАБАХ$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_smelting",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/shaped_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Удача",
+      "recipe": "bloodmagic:soulforge/shaped_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Посилений кумулятивний заряд",
+      "recipe": "bloodmagic:soulforge/aug_shaped_charge",
+      "anchor": "shaped_charge_2",
+      "text": "$(item)Посилений кумулятивний заряд$() — пряме покращення звичайного. Він руйнує куб 7x7x7 з того боку блока, в який влучив, і все випадає так, наче добуте кайлом. Його також можна змастити $(thing)«Удачею II»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_smelting_l",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/aug_shaped_charge_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Удача",
+      "a.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_1_l",
+      "b.heading": "Удача II",
+      "b.recipe": "bloodmagic:soulforge/aug_shaped_charge_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Тунельний кумулятивний заряд",
+      "recipe": "bloodmagic:soulforge/shaped_charge",
+      "anchor": "shaped_charge_tunneling",
+      "text": "$(item)Тунельний кумулятивний заряд$() пробиває тунель 5x5x20 з того боку блока, в який влучив, і все випадає так, наче добуте кайлом. Добрий для шахт."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_smelting_l",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/shaped_charge_deep_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Удача",
+      "a.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_1_l",
+      "b.heading": "Удача II",
+      "b.recipe": "bloodmagic:soulforge/shaped_charge_deep_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Лісозаготівельний заряд",
+      "recipe": "bloodmagic:soulforge/deforester_charge",
+      "anchor": "deforester_charge",
+      "text": "$(item)Лісозаготівельний заряд$() валить дерева. Його кидають у колоди чи листя, і він зрубає всі дерева, крім наймогутніших, ламаючи до $(item)двох стосів$() колод за раз (і принагідно акуратно зчищаючи листя!). Навіть гігантські дерева джунглів упадуть за лічені секунди."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_smelting",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/deforester_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Удача",
+      "recipe": "bloodmagic:soulforge/deforester_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Лісозаготівельний заряд II",
+      "recipe": "bloodmagic:soulforge/deforester_charge_2",
+      "anchor": "deforester_charge_2",
+      "text": "$(item)Лісозаготівельний заряд II$(), як і звичайний, призначений для дерев. Він ламає до 8x64 колод і прибирає з’єднане листя. Чудово, щоб влаштувати собі гарну галявинку в темному дубовому лісі чи джунглях, що припали вам до вподоби."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_2_smelting_l",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/deforester_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Удача",
+      "a.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_1_l",
+      "b.heading": "Удача II",
+      "b.recipe": "bloodmagic:soulforge/deforester_charge_2_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Контрольований заряд",
+      "recipe": "bloodmagic:soulforge/vein_charge",
+      "anchor": "controlled_charge",
+      "text": "$(item)Контрольований заряд$() руйнує лише блоки, $(thing)такі самі, як той, у який влучив$(). Він знищує до 3 стосів блоків, поширюючись від початкової точки. Як і в інших зарядів, усі добуті блоки випадають."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_smelting",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/vein_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Удача",
+      "recipe": "bloodmagic:soulforge/vein_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Контрольований заряд II",
+      "recipe": "bloodmagic:soulforge/vein_charge_2",
+      "anchor": "controlled_charge_2",
+      "text": "$(item)Контрольований заряд II$() діє так само, як $(item)контрольований заряд$(), але руйнує до 8 стосів блоків за раз."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_2_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_2_smelting_l",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/vein_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Удача",
+      "a.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_1_l",
+      "b.heading": "Удача II",
+      "b.recipe": "bloodmagic:soulforge/vein_charge_2_fortune_2_l"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Грибовий заряд",
+      "recipe": "bloodmagic:soulforge/fungal_charge",
+      "anchor": "fungal_charge",
+      "text": "$(item)Грибовий заряд$() валить гігантські гриби і в Горішньому світі, і в Незері. Навряд чи ви колись стільки назбираєте одним зарядом, але він ламає до $(item)трьох стосів блоків$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_smelting",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/fungal_charge_silk_touch"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Удача",
+      "recipe": "bloodmagic:soulforge/fungal_charge_fortune_1"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Грибовий заряд II",
+      "recipe": "bloodmagic:soulforge/fungal_charge",
+      "anchor": "fungal_charge_2",
+      "text": "$(item)Грибовий заряд II$() валить гігантські гриби і в Горішньому світі, і в Незері. Один заряд знищує до 8 стосів грибного добра. $(br2)Та навіщо вам таке?"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Спустошення",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_2_voiding",
+      "b.heading": "Розпечений інструмент",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_2_smelting_l",
+      "c.heading": "М’який дотик",
+      "c.recipe": "bloodmagic:soulforge/fungal_charge_2_silk_touch_l"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Удача",
+      "a.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_1_l",
+      "b.heading": "Удача II",
+      "b.recipe": "bloodmagic:soulforge/fungal_charge_2_fortune_2_l"
+    }
+  ]
+}

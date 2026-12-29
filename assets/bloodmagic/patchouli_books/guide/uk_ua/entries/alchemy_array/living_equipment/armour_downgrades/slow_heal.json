@@ -1,0 +1,16 @@
+{
+  "name": "Недуга",
+  "icon": "minecraft:ghast_tear",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_downgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Послаблює всі джерела зцілення. Максимум — на 80%, тож джерело, що зазвичай відновлює 10 сердець, відновить лише 2."
+    },
+    {
+      "type": "bloodmagic:living_armour_downgrade",
+      "a.recipe": "bloodmagic:downgrade/slow_heal",
+      "b.upgrade": "bloodmagic:slow_heal"
+    }
+  ]
+}

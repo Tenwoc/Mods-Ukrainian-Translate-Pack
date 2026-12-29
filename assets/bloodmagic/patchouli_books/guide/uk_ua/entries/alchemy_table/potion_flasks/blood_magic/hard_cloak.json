@@ -1,0 +1,31 @@
+{
+  "name": "Твердий покров",
+  "icon": "minecraft:obsidian",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Твердий покров»$() дає 3 одиниці твердості обладунків за кожен рівень."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Твердий покров (3:00)",
+      "a.recipe": "bloodmagic:flask/hard_cloak",
+      "b.heading": "Твердий покров (8:00)",
+      "b.recipe": "bloodmagic:flask/length_hard_cloak",
+      "c.heading": "Твердий покров II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_hard_cloak"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Твердий покров III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_hard_cloak",
+      "b.heading": "Твердий покров (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_hard_cloak"
+    }
+  ]
+}

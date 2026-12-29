@@ -1,0 +1,51 @@
+{
+  "name": "Камера алхімічних реакцій",
+  "icon": "bloodmagic:alchemicalreactionchamber",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Камера алхімічних реакцій$(), скорочено КАР, може працювати як $(thing)піч$(), дає свого роду $(l:bloodmagic:utility/ore_processing)потроєння руди$(), повертає $(l:bloodmagic:altar/soul_network)кулі крові$(), $(item)незерит$() та $(item)посилені руни$() у вихідний стан і наразі є єдиним способом отримати $(blood)слабкі криваві осколки$(), а саме з $(l:bloodmagic:dungeons/tau_fruit)насиченого тау$(). $(br)Більшість інструментів у КАР поступово зношуються, але їх можна зачарувати на незламність чи лагодження."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:arc"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Кривавий повертач",
+      "recipe": "bloodmagic:soulforge/sanguine_reverter",
+      "anchor": "blood_shard",
+      "text": "$(item)Кривавим повертачем$() створюють $(blood)слабкі криваві осколки$() та повертають $(l:bloodmagic:altar/soul_network)кулі крові$(), $(item)незерит$() та $(item)посилені руни$() у предмет, з якого їх зроблено."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "Слабкий кривавий осколок",
+      "a.recipe": "bloodmagic:arc/weakbloodshard_tau",
+      "b.heading": "Повернення слабкої кулі крові",
+      "b.recipe": "bloodmagic:arc/reversion/weak_blood_orb",
+      "c.heading": "Повернення кулі учня",
+      "c.recipe": "bloodmagic:arc/reversion/apprentice_blood_orb"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "Повернення кулі мага",
+      "a.recipe": "bloodmagic:arc/reversion/magician_blood_orb",
+      "b.heading": "Повернення кулі майстра",
+      "b.recipe": "bloodmagic:arc/reversion/master_blood_orb",
+      "c.heading": "Повернення незериту",
+      "c.recipe": "bloodmagic:arc/reversion/netherite_ingot"
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "heading": "Повернення посиленої руни",
+      "recipe": "bloodmagic:arc/reversion/speed",
+      "text": "Так можна повернути всі посилені руни — тут лише приклад."
+    },
+    {
+      "type": "patchouli:text",
+      "heading": "Автоматизація",
+      "text": "Якщо хочете автоматизувати КАР, наприклад у ланцюжку $(l:bloodmagic:utility/ore_processing)потроєння руди$(), знайте: вона $(thing)зважає на боки$(), як $(item)піч$(). Інструменти кладуть і забирають лише зверху, складники — збоку, а результат — знизу. Пам’ятайте про це, ставлячи $(item)лійки$() чи $(l:bloodmagic:demon_will/item_routing/routing_nodes)вузли маршрутизації$()."
+    }
+  ]
+}

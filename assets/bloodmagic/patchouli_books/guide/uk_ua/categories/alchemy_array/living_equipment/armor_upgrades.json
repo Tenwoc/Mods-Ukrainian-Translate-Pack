@@ -1,0 +1,6 @@
+{
+  "name": "Покращення живих обладунків",
+  "description": "Список доступних покращень живих обладунків.",
+  "icon": "bloodmagic:upgradetome",
+  "parent": "bloodmagic:alchemy_array/living_equipment"
+}

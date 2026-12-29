@@ -1,0 +1,20 @@
+{
+  "name": "Ефірні міміки",
+  "icon": "bloodmagic:ethereal_mimic",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:mimic": 0,
+    "bloodmagic:ethereal_mimic": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Ефірні міміки$() — блоки, що легко набувають вигляду будь-якого іншого, лишаючись цілком невідчутними на дотик. Тож ними зручно маскувати ями-пастки й таємні входи. Шукайте їх у $(l:bloodmagic:dungeons/endless_realm)Нескінченному вимірі$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:ethereal_mimic",
+      "text": "Просто клацніть ПКМ по поставленому міміку будь-яким іншим блоком, щоб той прийняв його вигляд."
+    }
+  ]
+}

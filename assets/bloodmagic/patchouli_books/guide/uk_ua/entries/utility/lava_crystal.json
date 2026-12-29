@@ -1,0 +1,16 @@
+{
+  "name": "Лавовий кристал",
+  "icon": "bloodmagic:lavacrystal",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Лавовий кристал$() — джерело великого жару. Завдяки $(fire)лаві$(), з якої його створено, та силі вашої $(l:bloodmagic:altar/soul_network)Мережі душ$() ви певні, що він ніколи не охолоне.$(br2) Натисніть [$(k:use)], дивлячись на будь-який блок, щоб підпалити його за 100 ОЖ."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:lava_crystal",
+      "text": "$(br)А в комірці палива $(item)печі$() він стає невичерпним $(thing)джерелом палива$(): за 50 ОЖ горить 10 секунд, чого вистачає на один предмет."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Сильні ноги",
+  "icon": "minecraft:diamond_leggings",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: збільшує висоту стрибка та зменшує шкоду від падіння, максимум +7,5 блока та 83% захисту від падіння. Можна скасувати, тримаючи [$(k:sneak)] під час стрибка. $(br2)Тренується: стрибками. $(br2)Найбільший рівень: 10"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:jump"
+    }
+  ]
+}

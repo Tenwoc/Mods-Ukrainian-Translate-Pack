@@ -1,0 +1,15 @@
+{
+  "name": "Пастка з шипами",
+  "icon": "bloodmagic:dungeon_spike_trap",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_spike_trap": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_spike_trap",
+      "text": "$(thing)Пастки з шипами$() виглядають лише трохи підозріло, доки не отримають редстоуновий сигнал — тоді люті леза впинаються в усе на своєму шляху. Той (чи, може, те), хто їх придумав, явно хотів відвадити непроханих гостей."
+    }
+  ]
+}

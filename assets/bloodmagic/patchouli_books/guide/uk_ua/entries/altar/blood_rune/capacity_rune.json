@@ -1,0 +1,25 @@
+{
+  "name": "Руна місткості",
+  "icon": "bloodmagic:altarcapacityrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна місткості$() додає $(l:bloodmagic:altar/blood_altar)Кривавому вівтарю$(/l) +20% місткості за руну."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_capacity"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_capacity_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни місткості$(): вона додаватиме $(l:bloodmagic:altar/blood_altar)Кривавому вівтарю$(/l) +40% місткості за руну."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/capacity",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

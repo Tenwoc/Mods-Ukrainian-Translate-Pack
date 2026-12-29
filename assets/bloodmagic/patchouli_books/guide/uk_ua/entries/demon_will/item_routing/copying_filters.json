@@ -1,0 +1,29 @@
+{
+  "name": "Редагування фільтрів",
+  "icon": "minecraft:writable_book",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Якщо налаштовуєте багато $(thing)фільтрів$() чи хочете розширити наявні, покладіть від двох до 9 фільтрів у сітку створення: фільтр із першої комірки скопіюється на решту."
+    },
+    {
+      "type": "bloodmagic:manual_recipe",
+      "input1": "bloodmagic:itemrouterfilterexact[minecraft:custom_data={Items:[{Slot:0,id:\"minecraft:leather\",count:1,components:{\"minecraft:custom_data\":{stackSize:1}}}],\"button:blackwhitelist\":0}]",
+      "input2": "bloodmagic:itemrouterfilterexact",
+      "input9": "bloodmagic:itemrouterfilterexact",
+      "output": "bloodmagic:itemrouterfilterexact#3[minecraft:custom_data={Items:[{Slot:0,id:\"minecraft:leather\",count:1,components:{\"minecraft:custom_data\":{stackSize:1}}}],\"button:blackwhitelist\":0}]"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Щоб очистити фільтр, покладіть його в сітку створення самого, ось так."
+    },
+    {
+      "type": "bloodmagic:manual_recipe",
+      "input1": "bloodmagic:itemrouterfilterexact[minecraft:custom_data={Items:[{Slot:0,id:\"minecraft:leather\",count:1,components:{\"minecraft:custom_data\":{stackSize:1}}}],\"button:blackwhitelist\":0}]",
+      "input2": "minecraft:air",
+      "input9": "minecraft:air",
+      "output": "bloodmagic:itemrouterfilterexact"
+    }
+  ]
+}

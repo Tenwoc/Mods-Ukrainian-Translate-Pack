@@ -1,0 +1,25 @@
+{
+  "name": "Повільногорюча олія",
+  "icon": "bloodmagic:smelting_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Повільногорюча олія",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment",
+      "text": "Переплавляє зібрані блоки своїм жаром. $(br2)Предмети: Інструменти, мечі, заряди. $(br2)Накладає: Розпечений інструмент I (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Повільногорюча олія L",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Розпечений інструмент I (1024 блоки)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Повільногорюча олія XL",
+      "recipe": "bloodmagic:alchemytable/smelting_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Розпечений інструмент I (4096 блоків)"
+    }
+  ]
+}

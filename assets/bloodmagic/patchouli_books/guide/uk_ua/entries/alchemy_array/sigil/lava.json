@@ -1,0 +1,35 @@
+{
+  "name": "Знак лави",
+  "icon": "bloodmagic:lavasigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Брат $(l:bloodmagic:alchemy_array/sigil/water)знака води$(/l). Натисніть [$(k:use)], тримаючи $(item)знак лави$(), щоб створити на землі блок-джерело $(fire)лави$() за $(blood)1000 ОЖ$(). Створюється в $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)алхімічному масиві$(/l) з $(item)реагенту лави$() та $(item)чистого сланцю$(); якщо у вашій $(l:bloodmagic:altar/soul_network)Мережі душ$(/l) бракує ОЖ, він забере в вас 5 сердець."
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Реагент лави",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_lava",
+      "array.heading": "Знак лави",
+      "array.recipe": "bloodmagic:array/lavasigil",
+      "array.text": "$(italic)ГАРЯЧЕ! НЕ ЇСТИ$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/lava_sigil1.png",
+        "bloodmagic:images/entries/sigil/lava_sigil2.png"
+      ],
+      "title": "Масив знака лави",
+      "border": true,
+      "text": "Знак лави поруч із масивом його створення та основне застосування."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Відро лави",
+      "recipe": "bloodmagic:alchemytable/sigil_lava_bucket",
+      "text": "Ба більше, в $(l:bloodmagic:alchemy_table/alchemy_table)алхімічному столі$() з ним можна автоматизувати виготовлення $(fire)відер лави$(). Знак у цьому рецепті не витрачається."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Основи живого спорядження",
+  "icon": "bloodmagic:reagentbinding",
+  "category": "bloodmagic:alchemy_array/living_equipment",
+  "extra_recipe_mappings": {
+    "bloodmagic:reagentbinding": 1,
+    "bloodmagic:livinghelmet": 3,
+    "bloodmagic:livingplate": 3,
+    "bloodmagic:livingleggings": 3,
+    "bloodmagic:livingboots": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Щоб створити $(item)живе спорядження$(), спершу потрібні $(item)залізні обладунки$(), трохи $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)таємничого попелу$() та $(item)реагенту зв’язування$(). Також знадобиться щонайменше $(br)$(l:bloodmagic:demon_will/will_manipulation/soul_gem)звичайний тартарський самоцвіт$(), щоб умістити потрібну $(item)волю демона$()."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Реагент зв’язування",
+      "recipe": "bloodmagic:alchemytable/reagent_binding",
+      "text": "$(italic)Воно так міцно горнеться до мене...$() $(br2)$(br2)$(item)Живе спорядження$() має таку ж міцність, як $(item)алмазні обладунки$(), і лагодиться в $(thing)ковадлі$() додатковим $(thing)реагентом зв’язування.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Як і з будь-яким алхімічним масивом, натисніть [$(k:use)], дивлячись на блок із $(item)таємничим попелом$() в руці, а тоді застосуйте $(item)реагент зв’язування$(). Далі покладіть $(item)залізний шолом$(), $(item)залізний нагрудник$(), $(item)залізні поножі$() чи $(item)залізні чоботи$(), відійдіть і милуйтеся виставою.$(br2) Спочатку живе спорядження дорівнює залізному, але має $(thing)очки покращення$(), які можна обачно витрачати на тренування. Спочатку їх 100, та, можливо, є способи обійти це обмеження..."
+    },
+    {
+      "type": "bloodmagic:crafting_array",
+      "heading": "Ритуал зв’язування",
+      "recipe": "bloodmagic:array/living_helmet",
+      "text": "Воно таки живе... і вчиться у вас. Стежте, чого його навчаєте. $(br2)Придивитися, що воно вже вивчило, можна, тримаючи [$(k:sneak)] і дивлячись на нього."
+    }
+  ]
+}

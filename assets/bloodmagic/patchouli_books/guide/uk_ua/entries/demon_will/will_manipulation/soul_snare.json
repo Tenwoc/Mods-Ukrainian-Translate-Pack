@@ -1,0 +1,27 @@
+{
+  "name": "Ваша перша воля",
+  "icon": "bloodmagic:soulsnare",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "Пастка для душ",
+      "recipe": "bloodmagic:altar/soul_snare",
+      "text": "$(item)Пастки для душ$() — ваша брама до тієї частини $(blood)Blood Magic$(), що пов’язана з $(l:bloodmagic:demon_will/will_manipulation/demon_will)волею демона$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Користуватися $(item)пасткою$() доволі просто: зробіть їх побільше й жбурляйте у $(thing)ворожих мобів$(). Довкола них з’являться білі частки — тоді час добивати. Загинувши, вони залишать $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$(). Випереджаючи запитання: так, чари «Грабунок» збільшують кількість $(raw)волі$(). Назбиравши кілька, можна взятися за $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотворений меч$() та $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарський самоцвіт$() — з ними збирати $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$() значно легше."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/snare_particles.png"
+      ],
+      "title": "Пастка на скелеті",
+      "border": true,
+      "text": "Скелет із білими частками після влучання пастки."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал живої еволюції",
+  "icon": "bloodmagic:livingplate",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал живої еволюції",
+      "multiblock_id": "bloodmagic:armour_evolve",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "armour_evolve",
+      "text_overrides": [
+        [
+          "живих обладунках",
+          "l:bloodmagic:alchemy_array/living_equipment/living_basics"
+        ]
+      ],
+      "text": "Станьте на $(l:bloodmagic:rituals/ritual_stones)головний ритуальний камінь$() в $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунках$(), щоб скористатися цим $(thing)ритуалом$()."
+    }
+  ]
+}

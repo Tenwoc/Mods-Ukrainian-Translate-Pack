@@ -1,0 +1,6 @@
+{
+  "name": "Воля демона",
+  "description": "$(item)Воля демона$() — одна з перших речей, які можна створити за допомогою $(blood)Blood Magic$(). Зібравши трохи її $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пасткою для душ$(), ви зможете створити $(l:bloodmagic:demon_will/will_manipulation/soul_gem)дрібний тартарський самоцвіт$() та $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотворений меч$(/l)$().",
+  "icon": "bloodmagic:basemonstersoul",
+  "sortnum": 3
+}

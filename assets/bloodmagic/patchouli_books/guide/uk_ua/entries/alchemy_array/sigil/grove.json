@@ -1,0 +1,38 @@
+{
+  "name": "Знак Зеленого Гаю",
+  "icon": "bloodmagic:growthsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Знак Зеленого Гаю$() має кілька застосувань. Його створюють у масиві з $(item)реагенту росту$() та $(item)армованого сланцю$(); він витрачає $(blood)ОЖ$() з вашої $(thing)Мережі душ$(), щоб живити й ростити рослини поблизу."
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Реагент росту",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_growth",
+      "array.heading": "Знак Зеленого Гаю",
+      "array.recipe": "bloodmagic:array/growthsigil"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/grove_sigil1.png",
+        "bloodmagic:images/entries/sigil/grove_sigil2.png",
+        "bloodmagic:images/entries/sigil/grove_sigil3.png"
+      ],
+      "title": "Масив знака Зеленого Гаю",
+      "border": true,
+      "text": "Масив знака Зеленого Гаю та його основні застосування."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Якщо натиснути [$(k:use)] на блоці, що $(2)здатний рости$(), знак подіє як кісткове борошно, витративши $(blood)150 ОЖ$(). $(br2)Якщо ж тримати [$(k:sneak)] і натиснути [$(k:use)], цілячись у повітря, він засвітиться на знак увімкнення та витрачатиме $(blood)150 ОЖ$() кожні 5 секунд, доки його не вимкнуть. Кожен блок в області 7x7x5 довкола гравця отримуватиме такт росту. Добре для вирощування картопельки!"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:curios",
+      "text": "Оскільки у вас установлено $(thing)Curios API$(), цей $(item)знак$() можна носити як амулет. Щоб носити більше таких речей одразу, скористайтеся $(l:bloodmagic:alchemy_array/sigil/holding)Знаком утримування$() або покращенням $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)«Гніздо»$() для $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$()."
+    }
+  ]
+}

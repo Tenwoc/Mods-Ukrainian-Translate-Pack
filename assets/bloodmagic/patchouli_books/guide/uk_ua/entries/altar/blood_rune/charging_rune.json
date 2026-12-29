@@ -1,0 +1,29 @@
+{
+  "name": "Руна заряду",
+  "icon": "bloodmagic:chargingrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна заряду$() — особливе покращення. Коли $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$() нічого не створює й не наповнює $(l:bloodmagic:altar/soul_network)кулю крові$(), вона викачує $(blood)ОЖ$() з вівтаря у внутрішній запас. Щойно у вівтар кладуть предмет, накопичений заряд миттєво йде на його створення у співвідношенні 1:1."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Вівтар заряджається раз на 20 тактів; кожна $(l:bloodmagic:altar/blood_rune/acceleration_rune)руна прискорення$(/l) прибирає 1 такт. $(br2)Швидкість заряджання за один такт заряду: [$(blood)10 ОЖ$() x $(l:bloodmagic:altar/blood_rune/charging_rune)руни заряду$() x (1 + $(l:bloodmagic:altar/blood_rune/speed_rune)руни швидкості$()/10)] $(br2)Найбільший заряд вівтаря — $(blood)1000 ОЖ$() за кожну $(item)руну заряду$(), помножені на [(місткість основного бака вівтаря)/20000], якщо це значення більше за 1."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_charging"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_charging_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни заряду$(): і місткість, і швидкість."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/charging",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

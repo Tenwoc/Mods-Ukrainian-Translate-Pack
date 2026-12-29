@@ -1,0 +1,31 @@
+{
+  "name": "Стрибучість",
+  "icon": "minecraft:rabbit_foot",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Стрибучість»$() збільшує висоту стрибка на 50% за рівень, а також зменшує шкоду від падіння на 1 за рівень."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Стрибучість (3:00)",
+      "a.recipe": "bloodmagic:flask/jump_boost",
+      "b.heading": "Стрибучість (8:00)",
+      "b.recipe": "bloodmagic:flask/length_jump_boost",
+      "c.heading": "Стрибучість II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_jump_boost"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Стрибучість III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_jump_boost",
+      "b.heading": "Стрибучість (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_jump_boost"
+    }
+  ]
+}

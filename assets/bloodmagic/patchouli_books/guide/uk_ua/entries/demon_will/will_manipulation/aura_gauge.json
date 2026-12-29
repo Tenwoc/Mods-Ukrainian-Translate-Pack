@@ -1,0 +1,29 @@
+{
+  "name": "Вимірювач аури волі демона",
+  "icon": "bloodmagic:demonwillgauge",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Коли $(item)вимірювач аури волі демона$() в інвентарі, на екрані з’являється елемент HUD, що показує, скільки $(raw)волі демона$() є в місцевій $(l:bloodmagic:demon_will/will_manipulation/aura)аурі$(). $(br2)Згори донизу показано аспекти: $(li)$(raw)Первинний$() $(li)$(corrosive)Їдкий$() $(li)$(steadfast)Непохитний$() $(li)$(destructive)Руйнівний$() $(li)$(vengeful)Мстивий$()"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "recipe": "bloodmagic:soulforge/demon_will_gauge",
+      "heading": "Вимірювач аури волі демона",
+      "text": "Зображення елемента HUD вимірювача — на звороті."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/demon_will_aura_gauge.png"
+      ],
+      "title": "HUD вимірювача аури",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Вимірювач з’являється вгорі ліворуч. Кольорові смужки дають добре уявлення, скільки кожного $(l:bloodmagic:demon_will/will_manipulation/aspected_will)аспекту волі$() є в поточному чанку. $(br2)Тримайте [$(k:sneak)], щоб побачити числа для кожного аспекту — від 1 до 100 $(raw)волі$(). 100 — найбільша кількість одного аспекту $(raw)волі$() в чанку."
+    }
+  ]
+}

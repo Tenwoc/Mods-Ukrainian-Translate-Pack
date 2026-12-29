@@ -1,0 +1,6 @@
+{
+  "name": "Походи в підземелля",
+  "description": "Проведіть ритуал $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)«Край прихованого виміру»$(), щоб закріпитися у $(thing)Вимірі демонів.$() Це небезпечне місце повне загроз, пасток і скарбів!",
+  "icon": "bloodmagic:simplekey",
+  "sortnum": 7
+}

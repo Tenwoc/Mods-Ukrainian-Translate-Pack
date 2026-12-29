@@ -1,0 +1,109 @@
+{
+  "name": "Приготування зілля",
+  "icon": "bloodmagic:alchemy_flask",
+  "category": "bloodmagic:alchemy_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Основи $(thing)зілляваріння$() знає кожен у цьому краї. Навіть звичайні священники та відьми міцно їх тямлять: візьміть жменю досить рідкісних інгредієнтів, змішайте в правильних пропорціях і випийте (за потреби затиснувши носа) або жбурніть у ворогів."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Проте додавши $(blood)есенцію життя$() та відверто геніальну сангвімантію, ви вивели це ремесло на новий рівень. $(br2)Насичуючи звичайні $(item)скляні пляшки$() своєю силою, ви вміщаєте в них набагато більше одного ковтка, а з різними $(item)каталізаторами$() навчилися поєднувати в одній флязі кілька ефектів так, щоб вони не змішувалися й не гасили один одного."
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "Алхімічна фляга",
+      "recipe": "bloodmagic:altar/alchemy_flask",
+      "text": "Міцна фляга, куди місткіша за якусь нікчемну пляшку!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Звісно, хоч яка досконала пляшка, без наповнення вона майже марна. $(br2)Окрім усіх відомих $(thing)ефектів$() на кшталт $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/water_breathing)водяного дихання$(), $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/regeneration)регенерації$() чи $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)нічного бачення$(), ми вдосконалили й особливіші рецепти: $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)політ$(), $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/obsidian_cloak)обсидіановий покров$() і навіть $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/passive)пасивність$(). Ці та багато інших зіль описано далі."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:alchemy_flask",
+      "text": "Коли будь-яка алхімічна фляга спорожніє, просто сполосніть її та наберіть води — вийде свіжа фляга, готова до роботи."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Фляги мають і відповідники $(thing)вибухових$() та $(thing)осідальних зіль$(), див. на звороті. $(br2)$(thing)Осідальні зілля$() можна поєднати з 8 $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)аметистовими метальними кинджалами$() в $(item)камері алхімічних реакцій$(), щоб отримати $(item)аметистові кинджали з наконечником$(). Кожна істота, влучена таким кинджалом, отримає ефекти зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Вибухова алхімічна фляга",
+      "a.recipe": "bloodmagic:flask/flask_splash",
+      "b.heading": "Осідальна алхімічна фляга",
+      "b.recipe": "bloodmagic:flask/flask_lingering"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пригадуєте, я казав про кілька $(thing)ефектів$() в одній $(item)флязі$()? На щастя, це простіше простого. Зваріть зілля, а під час другого варіння візьміть цю флягу замість порожньої. Наприклад, якщо зробити флягу $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)відскоку$(), а потім використати її у флязі $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)нічного бачення$(), вийде фляга на 8 доз, що з кожним ковтком дає і $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)відскок$(), і $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/night_vision)нічне бачення$()!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Далі — $(item)каталізатори$(). Їх є кілька видів із різною дією, тож почнімо з трьох найпростіших: $(item)простий каталізатор$(), $(item)простий каталізатор сили$() та $(item)простий каталізатор подовження$(). Перший найзрозуміліший: це основа майже для кожного алхімічного зілля, як $(item)незерський наріст$() для звичайних."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Простий каталізатор",
+      "recipe": "bloodmagic:alchemytable/simple_catalyst",
+      "text": "Добра основа майже для будь-якого ефекту. Запасіться: їх знадобиться багато."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Простий каталізатор сили",
+      "recipe": "bloodmagic:alchemytable/mundane_power",
+      "text": "Каталізатори сили посилюють верхній ефект у флязі, але скорочують його тривалість. Це приблизний відповідник $(item)світлокам’яного пилу$() у звичайних зіллях. Якщо останній доданий ефект не приймає каталізатор, той спробує посилити другий згори, і так далі."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Простий каталізатор подовження",
+      "recipe": "bloodmagic:alchemytable/mundane_lengthening",
+      "text": "Каталізатори подовження збільшують тривалість верхнього ефекту у флязі. Це приблизний відповідник $(item)редстоуну$() у звичайних зіллях. Якщо останній доданий ефект не приймає каталізатор, той спробує діяти на другий згори, і так далі."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Комбінований каталізатор",
+      "recipe": "bloodmagic:alchemytable/combinational",
+      "text": "$(item)Комбіновані каталізатори$() більш нішеві: вони беруть два певні ефекти й синтезують із них третій, споріднений. Наприклад, фляга з $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)«Зависанням»$() та $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/levitation)«Левітацією»$(), зварена з цим каталізатором, стане флягою $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)«Польоту»$()."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Слабкий наповнювач",
+      "recipe": "bloodmagic:alchemytable/weak_filling",
+      "text": "Наповнювачі поновлюють вміст фляги ціною частини ефектів: слабкий наповнювач зберігає лише верхній. Щоб зберегти інший, скористайтеся $(item)простим циклічним каталізатором.$()"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Простий циклічний каталізатор",
+      "recipe": "bloodmagic:alchemytable/cycling_catalyst",
+      "text": "Циклічний каталізатор змінює порядок ефектів у флязі, а отже й те, на який ефект подіє наступний каталізатор чи наповнювач."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Зілляваріння: другий курс",
+      "anchor": "average_potions",
+      "text": "Замало тих зіль, що ви досі готували? Тоді, може, варто трохи помандрувати? Із $(item)сяйними ягодами$(), $(item)глибосланцевим бруківняком$() та дрібкою $(l:bloodmagic:dungeons/demonite)пекельнокутого піску$() можна значно збільшити тривалість і силу своїх фляг."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Посилений каталізатор",
+      "recipe": "bloodmagic:alchemytable/strengthened_catalyst",
+      "text": "Потужніша основа для потужніших каталізаторів."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Стандартне подовження",
+      "recipe": "bloodmagic:alchemytable/average_lengthening",
+      "text": "Стандартний каталізатор подовження збільшує тривалість верхнього ефекту з 3:00 до 21:20. Помножте на 8 доз у флязі — це страшенно довго!"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Стандартний каталізатор сили",
+      "recipe": "bloodmagic:alchemytable/average_power",
+      "text": "Стандартний каталізатор сили — прокачана версія простого: він дає ефекти зіль у флязі аж до III рівня, але скорочує тривалість дози до 45 секунд."
+    }
+  ]
+}

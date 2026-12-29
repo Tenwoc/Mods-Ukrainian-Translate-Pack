@@ -1,0 +1,62 @@
+{
+  "name": "Ритуал щедрот жеоди",
+  "icon": "minecraft:amethyst_cluster",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал щедрот жеоди",
+      "multiblock_id": "bloodmagic:geode",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "geode"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "raw"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "corrosive"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "vengeful"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "destructive"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "chest"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "harvest"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "harm"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "geode",
+      "page_type": "acceleration"
+    }
+  ]
+}

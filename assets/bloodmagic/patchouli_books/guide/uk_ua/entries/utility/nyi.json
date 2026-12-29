@@ -1,0 +1,40 @@
+{
+  "name": "ЩЕ НЕ РЕАЛІЗОВАНО",
+  "icon": "minecraft:barrier",
+  "category": "bloodmagic:utility",
+  "extra_recipe_mappings": {
+    "bloodmagic:lightritualstone": 0,
+    "bloodmagic:etherealslate": 0,
+    "bloodmagic:nether_soil": 0,
+    "bloodmagic:growing_doubt": 0,
+    "bloodmagic:doubt_bucket": 0,
+    "bloodmagic:activationcrystalawakened": 0,
+    "bloodmagic:will_power_anointment": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Гаразд. Ламаємо четверту стіну. $(blood)Blood Magic$() ще не повний, і дещо, знайоме з попередніх версій, Ще Не Реалізовано. Щось, можливо, повернеться, а з чимось покінчено. (Це про вас, зв’язані обладунки та зброє...)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)ритуали таємничого попелу. Деякі скоро(тм) повернуться, а поки чекаємо. $(li)ритуал зв’язування. Зник ще з 1.7.10, годі питати. $(li)недосконалі ритуали (лазурит тощо) — деякі стали масивами таємничого попелу. $(li)знак еластичності. $(li)знак стихійної спорідненості. $(li)знак кігтя. $(li)ритуал інтердикції. $(li)ритуал ув’язнення. $(li)Le Vulcano Frigius."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)ритуал придушення. $(li)демонтувач ритуалів. $(li)віщун ритуалів (світанок). $(li)великий тартарський самоцвіт. $(li)спектральна зброя та інструменти. $(li)знак транспозиції. $(li)знак відсікання Енду. $(li)знак стиснення. $(li)знак примарного мосту. $(li)зведення Високого вівтаря. $(li)крик вічної душі. $(li)гімн викачування."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)брама складки. $(li)ритуал пернатої землі. $(li)ритуал вигнання. $(li)пробуджений кристал активації."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "З розвитком мода щось може з’являтися чи зникати. $(br2)Докладніше тут: $(li)$(l:https://github.com/WayofTime/BloodMagic)Blood Magic на Github$(), $(li)$(l:https://www.curseforge.com/minecraft/mc-mods/blood-magic)сторінка Blood Magic на Curseforge$(), $(li)і $(l:https://discord.gg/VtNrGrs)Discord Blood Magic$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Цей посібник уклали Wrincewind та VT-14 на основі оригінального посібника Way, за допомоги Patchouli та MinecraftGuides.net. Дякуємо за гру! :)"
+    }
+  ]
+}

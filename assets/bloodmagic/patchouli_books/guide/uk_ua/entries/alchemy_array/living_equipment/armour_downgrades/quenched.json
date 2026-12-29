@@ -1,0 +1,16 @@
+{
+  "name": "Невтолима спрага",
+  "icon": "minecraft:glass_bottle",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_downgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Не дає пити жодних зіль, поки ви в цих обладунках."
+    },
+    {
+      "type": "bloodmagic:living_armour_downgrade",
+      "a.recipe": "bloodmagic:downgrade/quenched",
+      "b.upgrade": "bloodmagic:quenched"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Знак кривавої лампи",
+  "icon": "bloodmagic:bloodlightsigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Знак кривавої лампи$() — зручна річ для шахтаря, дослідника підземель чи будь-якого сангвіманта, котрий не любить темних закутків і вважає, що смолоскипи та світлокамінь лише заважають. Під час використання знак запускає кривавий вогник туди, куди ви дивитеся. Влучивши в блок, той створює майже невидиме джерело світла за $(blood)10 ОЖ$()."
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Реагент кривавої лампи",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_blood_light",
+      "array.heading": "Знак кривавої лампи",
+      "array.recipe": "bloodmagic:array/bloodlightsigil",
+      "array.text": "$(italic)Я бачу світло!"
+    }
+  ]
+}

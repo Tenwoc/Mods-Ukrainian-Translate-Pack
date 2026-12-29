@@ -1,0 +1,48 @@
+{
+  "name": "Одухотворені інструменти",
+  "icon": "bloodmagic:soulpickaxe",
+  "category": "bloodmagic:demon_will/demonic_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:demon_will/demonic_items/sentient_sword)Одухотворений меч$() виявився неабияким успіхом. Ви замислюєтеся, як інші інструменти сприймуть таке саме поводження... $(br2) Ці інструменти, як і $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотворений меч$(), лагодять $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)кристалізованою волею$() в ковадлі. $(br2)А ми вже казали, що одухотворені інструменти та зброя чудово зачаровуються?"
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Одухотворене кайло",
+      "recipe": "bloodmagic:soulforge/sentientpickaxe",
+      "text": "Це кайло міцнішає з волею й легко прорізає камінь. Без волі воно лише трохи краще за $(item)залізне кайло$(), з якого зроблене; та з доволі повним $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$(), як ви передбачаєте, воно перевершить навіть $(item)незеритове$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Одухотворена коса$() трохи відрізняється від свого залізного прообразу. Насичення волею обернуло її на грізну зброю. Хоч вона повільна й не така потужна, як інша зброя, її широкі змахи завдають повної шкоди всім ворогам у радіусі, тож вона чудова проти натовпу."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Одухотворена коса",
+      "recipe": "bloodmagic:soulforge/sentientscythe",
+      "anchor": "scythe",
+      "text": "Як і кайло, без волі коса порівняно тупа й незграбна; та з доволі повним $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$(), як ви передбачаєте, вона стане нищівним знаряддям. $(br)А ми вже казали, що нею досі можна обробляти землю, як мотикою?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Як і $(item)одухотворене кайло$(), $(item)одухотворена сокира$() помітно краща за залізну. До того ж її шкода значно зростає, тож це грізна зброя для тих, кого не лякає її незграбність."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Одухотворена сокира",
+      "recipe": "bloodmagic:soulforge/sentientaxe",
+      "text": "Як і кайло, без волі сокира лише трохи краща за $(item)залізну$(), з якої зроблена; та з доволі повним $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$(), як ви передбачаєте, вона перевершить навіть $(item)незеритову$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Як і $(item)одухотворене кайло$(), $(item)одухотворена лопата$() помітно краща за залізну, навіть без додаткової $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі демона$()."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Одухотворена лопата",
+      "recipe": "bloodmagic:soulforge/sentientshovel",
+      "text": "Як і кайло, без волі лопата лише трохи краща за $(item)залізну$(), з якої зроблена; та з доволі повним $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$(), як ви передбачаєте, вона перевершить навіть $(item)незеритову$()."
+    }
+  ]
+}

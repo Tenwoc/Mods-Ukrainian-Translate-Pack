@@ -1,0 +1,31 @@
+{
+  "name": "Політ",
+  "icon": "minecraft:feather",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Політ»$() тимчасово дає цілі політ, як у творчому режимі, подібно до дії ритуалу $(l:bloodmagic:rituals/ritual_list/ritual_condor)«Пошана Кондора»$(). Вищі рівні збільшують швидкість польоту. $(br2)Виготовляється з фляги з ефектами $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)«Зависання»$() та $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/levitation)«Левітація»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Політ (3:00)",
+      "a.recipe": "bloodmagic:flask/suspended_to_flight",
+      "b.heading": "Політ (8:00)",
+      "b.recipe": "bloodmagic:flask/length_flight",
+      "c.heading": "Політ II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_flight"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Політ III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_flight",
+      "b.heading": "Політ (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_flight"
+    }
+  ]
+}

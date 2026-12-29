@@ -1,0 +1,20 @@
+{
+  "name": "Приземленість",
+  "icon": "minecraft:string",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Приземленість»$() не дає цілі стрибати. На плавання не впливає. $(br2)Виготовляється з зілля $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/jump_boost)«Стрибучість»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Приземленість (3:00)",
+      "a.recipe": "bloodmagic:flask/jump_to_grounded",
+      "b.heading": "Приземленість (8:00)",
+      "b.recipe": "bloodmagic:flask/length_grounded",
+      "c.heading": "Приземленість (21:20)",
+      "c.recipe": "bloodmagic:flask/length_average_grounded"
+    }
+  ]
+}

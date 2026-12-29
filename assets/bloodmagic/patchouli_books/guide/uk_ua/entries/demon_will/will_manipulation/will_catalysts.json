@@ -1,0 +1,67 @@
+{
+  "name": "Каталізатори волі",
+  "icon": "bloodmagic:rawcatalyst",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Якщо в $(raw)волі демона$() і є вада, то це повільне й нудне збирання. Навіть із майже повним $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарським самоцвітом$() та $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотвореним мечем$() з чарами $(thing)«Грабунок III»$() і ще й $(l:bloodmagic:alchemy_table/anointments/looting_anointment)«Блиском грабіжника II»$(), це все одно ручна праця, а ваш геній вартий кращого, ніж гасати, чавлячи павуків і трощачи скелетів."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На щастя, цей процес можна повністю автоматизувати, звільнивши час на розширення вашої лиховісної імперії. (Чи на вирощування буряків, якщо бажаєте.) $(br2)Спершу здобудьте $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)кристали волі$(). Підійде будь-який вид — $(raw)первинна$(), $(steadfast)непохитна$(), $(destructive)руйнівна$(), $(vengeful)мстива$() чи $(corrosive)їдка$() воля, аби було 4 кристали одного виду."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Друза первинних кристалів",
+      "a.recipe": "bloodmagic:soulforge/raw_crystal_block",
+      "b.heading": "Непохитна друза",
+      "b.recipe": "bloodmagic:soulforge/steadfast_crystal_block",
+      "c.heading": "Руйнівна друза",
+      "c.recipe": "bloodmagic:soulforge/destructive_crystal_block"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Мстива друза",
+      "a.recipe": "bloodmagic:soulforge/vengeful_crystal_block",
+      "b.heading": "Їдка друза",
+      "b.recipe": "bloodmagic:soulforge/corrosive_crystal_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Маючи друзу, поставте її в будь-якому чанку, постачайте чанк волею відповідного виду й чекайте. Згодом виростуть нові шпилі, як на $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)Демонічному кристалізаторі$(). $(br2)Можна навіть автоматизувати обламування зайвих шпилів ритуалом $(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)«Розлам кристала»$(), а збирання кристалів — ритуалом $(l:bloodmagic:rituals/ritual_list/ritual_zephyr)«Поклик Зефіру»$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Із простою $(l:bloodmagic:demon_will/item_routing/routing_nodes)системою вузлів маршрутизації$() зайві кристали можна навіть повертати в $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)Демонічний тигель$() — вийде повністю автоматичний прибутковий цикл. $(br2)Та ви, мабуть, помітили проблему: це повільно. Дуже, дуже повільно. Кожен кристал пускає новий шпиль раз на кілька хвилин і коштує майже стільки ж волі, скільки дає спалювання: у середньому близько 1 волі за хвилину зі шпиля."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_soulforge",
+      "a.heading": "Каталізатор первинної волі",
+      "a.recipe": "bloodmagic:soulforge/raw_catalyst",
+      "b.heading": "Каталізатор непохитної волі",
+      "b.recipe": "bloodmagic:soulforge/steadfast_catalyst",
+      "c.heading": "Каталізатор руйнівної волі",
+      "c.recipe": "bloodmagic:soulforge/destructive_catalyst"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_soulforge",
+      "a.heading": "Каталізатор мстивої волі",
+      "a.recipe": "bloodmagic:soulforge/vengeful_catalyst",
+      "b.heading": "Каталізатор їдкої волі",
+      "b.recipe": "bloodmagic:soulforge/corrosive_catalyst"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На щастя, тут у гру вступають наші нові друзі — $(item)каталізатори волі$(). Тримаючи такий каталізатор, натисніть [$(k:use)] на $(thing)друзі$() того ж виду, щоб різко пришвидшити її ріст! Каталізатор здешевлює шпиль із 45 волі до 25 і вдесятеро пришвидшує ріст. Однієї дози вистачає на десять шпилів, тобто чистий бонус 200 волі з каталізатора."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Друзам можна дати навіть подвійну дозу, але це лише продовжує ефект з 10 до 20 наростань без інших переваг. $(br2)Звісно, кмітливий сангвімант уже помітив, що одну ручну мороку (бігати й лупцювати монстрів мечем) замінено на іншу — бігати й тицяти кристали каталізатором."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На щастя, і на це є ритуал! $(l:bloodmagic:rituals/ritual_list/ritual_crystal_catalyst)«Збирання покинутих душ»$() саме застосовує каталізатори до всіх кристалів у зоні дії. З кількома фермами та дуже-дуже хитрою мережею $(thing)вузлів маршрутизації$() все це можна автоматизувати від початку до кінця... Але, як то кажуть, це вправа для читача."
+    }
+  ]
+}

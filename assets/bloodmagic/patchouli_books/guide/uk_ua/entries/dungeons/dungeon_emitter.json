@@ -1,0 +1,15 @@
+{
+  "name": "Випромінювач підземелля",
+  "icon": "bloodmagic:dungeon_emitter",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_emitter": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_emitter",
+      "text": "$(thing)Випромінювач підземелля$() видає постійний редстоуновий сигнал, як $(thing)блок редстоуну$(). На відміну від $(l:bloodmagic:dungeons/dungeon_alternator)альтернатора підземелля$(), його сигнал рівний і незмінний."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Отруєння",
+  "icon": "minecraft:spider_eye",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Отруєння»$() поступово завдає цілі шкоди, але саме вбити не може. Вищі рівні шкодять швидше."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Отруєння (3:00)",
+      "a.recipe": "bloodmagic:flask/poison",
+      "b.heading": "Отруєння (8:00)",
+      "b.recipe": "bloodmagic:flask/length_poison",
+      "c.heading": "Отруєння II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_poison"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Отруєння III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_poison",
+      "b.heading": "Отруєння (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_poison"
+    }
+  ]
+}

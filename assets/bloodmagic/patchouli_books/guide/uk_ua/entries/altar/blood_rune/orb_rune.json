@@ -1,0 +1,25 @@
+{
+  "name": "Руна кулі",
+  "icon": "bloodmagic:orbcapacityrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна кулі$(), стоячи біля вівтаря, збільшує місткість $(item)кулі крові$(), що лежить у ньому, на +2% за руну."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_orb"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_orb_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни кулі$(): місткість кулі зростатиме на +4% за руну."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/orb_rune",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

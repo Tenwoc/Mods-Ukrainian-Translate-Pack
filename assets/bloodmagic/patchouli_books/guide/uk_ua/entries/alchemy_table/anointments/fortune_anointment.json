@@ -1,0 +1,37 @@
+{
+  "name": "Екстракт Удачі",
+  "icon": "bloodmagic:fortune_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Екстракт Удачі",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment",
+      "text": "Збільшує здобич із деяких блоків. Поєднується з чарами «Удача». $(br2)Предмети: Інструменти, мечі, заряди.$(br2)Накладає: Удача I (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Екстракт Удачі L",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Удача I (1024 блоки)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Екстракт Удачі II",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_2",
+      "text": "Ця вдосконалена мазь дає більшу здобич. $(br2)Накладає: Удача II (256 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Екстракт Удачі XL",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Удача I (4096 блоків)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Екстракт Удачі III",
+      "recipe": "bloodmagic:alchemytable/fortune_anointment_3",
+      "text": "Ця вдосконалена мазь дає більшу здобич. $(br2)Накладає: Удача III (256 блоків)"
+    }
+  ]
+}

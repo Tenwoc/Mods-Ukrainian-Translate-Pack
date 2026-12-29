@@ -1,0 +1,54 @@
+{
+  "name": "Демоніт",
+  "icon": "bloodmagic:dungeon_ore",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_ore": 0,
+    "bloodmagic:rawdemonite": 0,
+    "bloodmagic:dungeon_metal_c": 6,
+    "bloodmagic:dungeon_metal_d": 6,
+    "bloodmagic:dungeon_metal_s": 6,
+    "bloodmagic:dungeon_metal_v": 6
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Демонітова руда$() трапляється лише в $(thing)підземеллях$(), а саме в $(thing)Шахтах$(): щоб туди потрапити, знайдіть у лабіринті $(item)ключ бригадира$() й відімкніть ним $(thing)просторове спотворення$(). З руди роблять $(item)пекельнокуті злитки$() чи $(item)пекельнокутий пісок$(). $(br2)Із Шовковим дотиком руду можна добути цілою, а без нього випадають грудки $(item)необробленого демоніту$()."
+    },
+    {
+      "type": "patchouli:smelting",
+      "heading": "Пекельнокутий злиток",
+      "recipe": "bloodmagic:smelting/ingot_from_demonite",
+      "recipe2": "bloodmagic:smelting/ingot_from_raw_hellforged",
+      "recipe3": "bloodmagic:smelting/ingot_hellforged"
+    },
+    {
+      "type": "patchouli:smelting",
+      "heading": "Пекельнокутий злиток",
+      "recipe": "bloodmagic:smelting/ingot_hellforged"
+    },
+    {
+      "type": "bloodmagic:3x_crafting_arc",
+      "a.heading": "Пекельнокутий пісок",
+      "a.recipe": "bloodmagic:arc/dustsfrom_gravel_hellforged",
+      "b.recipe": "bloodmagic:arc/dustsfrom_ore_hellforged",
+      "c.recipe": "bloodmagic:arc/dustsfrom_raw_hellforged"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_arc",
+      "a.heading": "Обробка демоніту",
+      "a.recipe": "bloodmagic:arc/fragmentshellforged",
+      "b.recipe": "bloodmagic:arc/gravelshellforged"
+    },
+    {
+      "type": "patchouli:crafting",
+      "heading": "Пекельнокутий блок",
+      "recipe": "bloodmagic:hellforged_block",
+      "recipe2": "bloodmagic:raw_hellforged_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Є кілька декоративних видів цього блока, ледь позначених $(corrosive)їдкою$(), $(destructive)руйнівною$(), $(steadfast)непохитною$() чи $(vengeful)мстивою$() волею в $(thing)каменерізі$(). $(br2) Кожен із них можна напряму переробити назад на 9 $(item)пекельнокутих злитків$()."
+    }
+  ]
+}

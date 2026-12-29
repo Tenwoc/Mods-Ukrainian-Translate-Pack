@@ -1,0 +1,18 @@
+{
+  "name": "Інтеграція з AgriCraft",
+  "icon": "agricraft:wooden_crop_sticks",
+  "category": "bloodmagic:utility",
+  "flag": "mod:agricraft",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "agricraft:wooden_crop_sticks",
+      "title": "Інтеграція з AgriCraft",
+      "text": "Схоже, сангвімантія стає в пригоді навіть за передових методів рільництва. І $(l:bloodmagic:rituals/ritual_green_grove)ритуал Зеленого Гаю$(), і $(l:bloodmagic:alchemy_array/sigil/grove)Знак Зеленого Гаю пришвидшують ріст таких рослин (і пригнічують ріст бур’янів, якщо вашому світу не пощастило мати таку напасть)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ба більше, $(l:bloodmagic:rituals/ritual_harvest)«Жнива місяця врожаю»$() збереже зібрані рослини цілими, наче ви зняли врожай власними ніжними руками. $(br2)Якщо вам здається, що ви бачите бур’яни, то не бачите. (Це дрібна візуальна вада. Не переймайтеся.)"
+    }
+  ]
+}

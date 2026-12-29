@@ -1,0 +1,30 @@
+{
+  "name": "Фільтр предметів за чарами",
+  "icon": "bloodmagic:itemrouterfilterenchant",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Фільтр предметів за чарами$() сортує предмети за $(thing)чарами$(), які вони мають (чи не мають). Він працює подібно до $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартного фільтра предметів$(), зокрема щодо кількості та дозволу чи заборони, але має кілька додаткових кнопок."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Фільтр предметів за чарами",
+      "recipe": "bloodmagic:alchemytable/enchant_router_filter",
+      "text": "Для цього рецепта підійде будь-яка зачарована книга."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/enchant_item_filter_gui.png"
+      ],
+      "title": "Меню фільтра чар",
+      "border": true,
+      "text": "Зверніть увагу на дві нові кнопки праворуч від кнопки «Дозволити»."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Перша кнопка визначає, чи шукати $(thing)всі чари$() зачарованого предмета, $(thing)будь-які$() чи $(thing)одні певні$(). Друга — чи зважати на рівень (тобто «Захист III» чи просто «Захист»). $(br2)Поклавши у фільтр $(thing)незачарований предмет$(), можна дозволити чи заборонити класти в указане сховище або забирати з нього предмети з $(thing)будь-якими чарами$()."
+    }
+  ]
+}

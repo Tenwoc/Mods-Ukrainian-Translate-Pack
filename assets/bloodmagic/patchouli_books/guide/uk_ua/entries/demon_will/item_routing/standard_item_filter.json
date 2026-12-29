@@ -1,0 +1,31 @@
+{
+  "name": "Стандартний фільтр предметів",
+  "icon": "bloodmagic:itemrouterfilterexact",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Стандартний фільтр предметів, вставлений у $(l:bloodmagic:demon_will/item_routing/routing_nodes)вузол маршрутизації$(), дає вибрати до 9 предметів, які треба брати з суміжного сховища чи класти в нього. $(br2)Кожен предмет має кількість: порожнє поле означає «все». $(br2)Фільтр також має режими дозволу та заборони. У режимі заборони кількість ігнорується. "
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Стандартний фільтр предметів",
+      "recipe": "bloodmagic:alchemytable/router_filter",
+      "text": "$(br)У $(item)вхідному вузлі$() кількість указує, скільки такого предмета залишити в сховищі. Усе понад це забирається в мережу."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "У $(item)вихідному вузлі$() кількість указує, скільки такого предмета тримати в сховищі. Усе понад це лишається в мережі: іде в інше придатне сховище або зостається на місці."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/standard_item_filter_gui.png",
+        "bloodmagic:images/entries/routing/standard_item_filter_mouseover.png"
+      ],
+      "title": "Меню стандартного фільтра",
+      "border": true,
+      "text": "Меню та підказка налаштованого фільтра."
+    }
+  ]
+}

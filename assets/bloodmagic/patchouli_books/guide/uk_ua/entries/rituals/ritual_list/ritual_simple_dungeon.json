@@ -1,0 +1,23 @@
+{
+  "name": "Край прихованого виміру",
+  "icon": "bloodmagic:simplekey",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Край прихованого виміру",
+      "multiblock_id": "bloodmagic:simple_dungeon",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "simple_dungeon",
+      "text_overrides": [
+        [
+          "Виміру демонів",
+          "thing"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Точильна олія",
+  "icon": "bloodmagic:melee_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Точильна олія",
+      "recipe": "bloodmagic:alchemytable/melee_damage_anointment",
+      "text": "Тимчасово збільшує шкоду в ближньому бою на +3. $(br2)Предмети: Інструменти, мечі.$(br2)Накладає: Заточка I (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Точильна олія L",
+      "recipe": "bloodmagic:alchemytable/melee_damage_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Заточка I (1024 удари)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Точильна олія II",
+      "recipe": "bloodmagic:alchemytable/melee_damage_anointment_2",
+      "text": "Ця вдосконалена мазь збільшує шкоду в ближньому бою на +6. $(br2)Накладає: Заточка II (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Точильна олія XL",
+      "recipe": "bloodmagic:alchemytable/melee_damage_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Заточка I (4096 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Точильна олія III",
+      "recipe": "bloodmagic:alchemytable/melee_damage_anointment_3",
+      "text": "Ця вдосконалена мазь збільшує шкоду в ближньому бою на +9. $(br2)Накладає: Заточка III (256 ударів)"
+    }
+  ]
+}

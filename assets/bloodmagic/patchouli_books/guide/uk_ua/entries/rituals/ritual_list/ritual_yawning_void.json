@@ -1,0 +1,66 @@
+{
+  "name": "Позіх порожнечі",
+  "icon": "minecraft:black_stained_glass",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Позіх порожнечі",
+      "multiblock_id": "bloodmagic:yawning_void",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "yawning_void"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "raw",
+      "text_overrides": [
+        [
+          "первинної волі",
+          "raw"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "corrosive",
+      "text_overrides": [
+        [
+          "фільтру",
+          "item"
+        ]
+      ],
+      "text": "Щоб задати фільтр, покладіть будь-який $(item)фільтр предметів$() у під’єднану $(item)скриню$(). Ритуал візьме лише перший знайдений, але приймає $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартний$(), $(l:bloodmagic:demon_will/item_routing/tag_item_filter)за теґами$(), $(l:bloodmagic:demon_will/item_routing/mod_item_filter)за модами$() та $(l:bloodmagic:demon_will/item_routing/composite_item_filter)складений$() фільтри. Чорний список теж працює!"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "quarryRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "chest",
+      "text_overrides": [
+        [
+          "фільтр предметів",
+          "item"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "yawning_void",
+      "page_type": "placementRange"
+    }
+  ]
+}

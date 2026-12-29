@@ -1,0 +1,27 @@
+{
+  "name": "Дзвін очищення душі",
+  "icon": "bloodmagic:upgradetome",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Дзвін очищення душі",
+      "multiblock_id": "bloodmagic:upgrade_remove",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "upgrade_remove",
+      "text_overrides": [
+        [
+          "живих обладунків",
+          "l:bloodmagic:alchemy_array/living_equipment/living_basics"
+        ],
+        [
+          "томи",
+          "l:bloodmagic:alchemy_array/living_equipment/living_tomes"
+        ]
+      ]
+    }
+  ]
+}

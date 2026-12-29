@@ -1,0 +1,39 @@
+{
+  "name": "Збирання покинутих душ",
+  "icon": "bloodmagic:rawcatalyst",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Збирання покинутих душ",
+      "multiblock_id": "bloodmagic:forsaken_soul",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "forsaken_soul"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "forsaken_soul",
+      "page_type": "crystal",
+      "text_overrides": [
+        [
+          "каталізатори",
+          "l:bloodmagic:demon_will/will_manipulation/will_catalysts"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "forsaken_soul",
+      "page_type": "chest",
+      "text_overrides": [
+        [
+          "каталізаторів",
+          "l:bloodmagic:demon_will/will_manipulation/will_catalysts"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Тартарські самоцвіти",
+  "icon": "bloodmagic:soulgemgreater",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:bloodmagic:demon_will/will_manipulation/demon_will)Воля демона$() дуже корисна, але здобутим досі уламкам явно бракує сили. Вам потрібне сховище — $(item)тартарський самоцвіт$() якраз те що треба. Ба більше, він вбирає будь-яку $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$(), що валяється довкола: просто киньте її на підлогу, і ваш новенький самоцвіт усмокче її."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Дрібний тартарський самоцвіт",
+      "recipe": "bloodmagic:soulforge/pettytartaricgem",
+      "text": "Перший самоцвіт уміщає до 64 $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі$(). Значно компактніше! $(br2)Щоб перелити $(raw)волю$() з одного самоцвіту в інший, тримайте [$(k:use)] з тим, який спорожнюєте, і воля перейде в перший придатний самоцвіт в інвентарі."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Дрібний тартарський самоцвіт$() корисний, але йому явно бракує сили. Обережно обробивши його $(item)діамантом$(), $(item)лазуритом$() та $(item)редстоуном$(), ви вчетверо збільшили його місткість."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Малий тартарський самоцвіт",
+      "recipe": "bloodmagic:soulforge/lessertartaricgem",
+      "text": "Цей укріплений самоцвіт уміщає до 256 $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі$(). $(br2)Примітка: для покращення досить одного самоцвіту — $(item)Пекельна кузня$() бере $(raw)волю$() з того, який покращують, і лише потім із самоцвіту в комірці. Не хвилюйтеся: новий самоцвіт збереже залишок $(raw)волі$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Малий тартарський самоцвіт$() помітно кращий, та його обмеження знову вас гнітять. Щоб рухатися далі, доведеться взятися за $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$(), бо потрібна сила $(l:bloodmagic:altar/slates)насиченого сланцю$(). Поєднавши його з самоцвітом і додатково обробивши $(item)діамантом$() та $(item)блоком золота$(), ви знову вчетверо збільшили місткість."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Звичайний тартарський самоцвіт",
+      "recipe": "bloodmagic:soulforge/commontartaricgem",
+      "text": "Цей вишуканий самоцвіт уміщає чималі 1024 $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Створивши $(item)звичайний тартарський самоцвіт$(), ви явно перевершили себе, але відчуваєте, що можна ще більше. Та щоб вичавити з самоцвіту більше, знадобиться вінець усієї вашої праці: не лише $(l:bloodmagic:altar/slates)демонічний сланець$(), а й $(l:bloodmagic:utility/alchemical_reaction_chamber#blood_shard)слабкий кривавий осколок$() $(o)та$() $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)кристал волі демона$(). Звісно, нагорода буде відповідна: ваші $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$() отримають силу, якої ви ще не бачили..."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Великий тартарський самоцвіт",
+      "recipe": "bloodmagic:soulforge/greatertartaricgem",
+      "text": "Цей шедевр майстерності вміщає неймовірні 4096 $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі$()."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:curios",
+      "text": "Оскільки у вас установлено $(thing)Curios API$(), $(item)тартарські самоцвіти$() можна носити як намисто. Щоб носити більше таких речей одразу, скористайтеся $(l:bloodmagic:alchemy_array/sigil/holding)Знаком утримування$() або покращенням $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/curios_sockets)«Гніздо»$() для $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$()."
+    }
+  ]
+}

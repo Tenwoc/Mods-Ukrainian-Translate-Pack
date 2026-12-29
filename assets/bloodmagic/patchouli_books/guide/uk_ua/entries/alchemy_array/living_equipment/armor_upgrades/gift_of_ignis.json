@@ -1,0 +1,15 @@
+{
+  "name": "Дар Ігніса",
+  "icon": "minecraft:blaze_powder",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ефект: дає Вогнестійкість. Вищі рівні тривають довше й відновлюються швидше. $(br2)Тренується: коли ви горите. ($(item)Зілля вогнестійкості$() тут стане в пригоді.) $(br2)Найбільший рівень: 5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:fire_resist"
+    }
+  ]
+}

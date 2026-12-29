@@ -1,0 +1,29 @@
+{
+  "name": "Складений фільтр предметів",
+  "icon": "bloodmagic:itemrouterfiltercomposite",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Складений фільтр предметів$() сам нічого не робить, але в поєднанні з іншим $(item)фільтром$() застосовує його правила. $(br2)Тож можна, наприклад, поєднати «Будь-які чари» з фільтра чар і «forge:swords» із фільтра теґів, щоб пропускати лише зачаровані мечі."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Подібно до $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартного фільтра предметів$(), він має вибір кількості та режим дозволу чи заборони. Порожнє поле кількості означає «все». Коли поєднуєте його з іншими фільтрами, в меню з’являються нові кнопки."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "Складений фільтр предметів",
+      "a.recipe": "bloodmagic:alchemytable/composite_router_filter",
+      "b.heading": "Додавання фільтра теґів",
+      "b.recipe": "bloodmagic:alchemytable/filter/composite_tag_filter"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_alchemy_table",
+      "a.heading": "Додавання фільтра чар",
+      "a.recipe": "bloodmagic:alchemytable/filter/composite_enchant_filter",
+      "b.heading": "Додавання фільтра модів",
+      "b.recipe": "bloodmagic:alchemytable/filter/composite_mod_filter"
+    }
+  ]
+}

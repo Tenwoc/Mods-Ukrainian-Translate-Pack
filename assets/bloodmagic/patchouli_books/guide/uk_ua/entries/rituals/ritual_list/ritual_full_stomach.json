@@ -1,0 +1,27 @@
+{
+  "name": "Ритуал ситого шлунку",
+  "icon": "minecraft:cake",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал ситого шлунку",
+      "multiblock_id": "bloodmagic:full_stomach",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "full_stomach"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "full_stomach",
+      "page_type": "fillRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "full_stomach",
+      "page_type": "chest"
+    }
+  ]
+}

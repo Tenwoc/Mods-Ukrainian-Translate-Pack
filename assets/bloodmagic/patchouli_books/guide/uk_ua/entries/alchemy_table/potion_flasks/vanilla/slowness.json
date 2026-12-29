@@ -1,0 +1,32 @@
+{
+  "name": "Повільність",
+  "icon": "minecraft:soul_sand",
+  "category": "bloodmagic:alchemy_table/potion_flasks/vanilla",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Повільність»$() зменшує швидкість руху цілі на 15% за рівень. $(br2)Виготовляється з зілля $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/speed)«Швидкість»$() або $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/jump_boost)«Стрибучість»$(). $(br2)Поєднання з каталізаторами — на звороті."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Повільність зі швидкості",
+      "a.recipe": "bloodmagic:flask/speed_to_slow",
+      "b.heading": "Повільність зі стрибучості",
+      "b.recipe": "bloodmagic:flask/jump_to_slow"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Повільність (8:00)",
+      "a.recipe": "bloodmagic:flask/length_slowness",
+      "b.heading": "Повільність II (1:30)",
+      "b.recipe": "bloodmagic:flask/potency_slowness"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Повільність III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_slowness",
+      "b.heading": "Повільність (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_slowness"
+    }
+  ]
+}

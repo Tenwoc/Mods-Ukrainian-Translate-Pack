@@ -1,0 +1,17 @@
+{
+  "name": "Блискучість",
+  "icon": "minecraft:diamond",
+  "category": "bloodmagic:alchemy_array/living_equipment/armor_upgrades",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блискучість",
+      "recipe": "bloodmagic:alchemytable/upgrade_brilliance",
+      "text": "Ефект: покращує захист обладунків. Максимум +5 захисту та +8 твердості. $(br2)Тренується: створенням живого тому в алхімічному столі. Кожен том додає 1 рівень Блискучості. $(br2)Найбільший рівень: 5"
+    },
+    {
+      "type": "bloodmagic:living_armour_upgrade_table",
+      "upgrade": "bloodmagic:diamond_protect"
+    }
+  ]
+}

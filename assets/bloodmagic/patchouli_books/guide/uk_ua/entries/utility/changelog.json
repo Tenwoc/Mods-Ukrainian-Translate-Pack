@@ -1,0 +1,461 @@
+{
+  "name": "Список змін",
+  "icon": "minecraft:map",
+  "category": "bloodmagic:utility",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Усі списки змін $(6)Blood Magic$() дотепер, від найновіших до найстаріших."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.8",
+      "text": "Виправлено: $(li)$(thing)метеорити$() тепер падають плавніше й рідше провалюються крізь блоки на своєму шляху."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.7",
+      "text": "Виправлено: $(li)через недавні зміни в логіці $(l:bloodmagic:alchemy_array/sigil/holding)Знак утримування$() міг інколи перетворитися на один зі знаків, які тримав. Тепер $(thing)Знак утримування$() краще утримує $(thing)знаки$(), особливо $(l:bloodmagic:alchemy_array/sigil/lava)знак лави$() та $(l:bloodmagic:alchemy_array/sigil/water)знак води$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.6",
+      "text": "Додано:$(li)$(l:alchemy_array/living_equipment/living_tomes)томи покращень$() з однаковим покращенням чи ослабленням тепер можна поєднати в сітці створення, склавши їхні очки$(li)$(l:bloodmagic:utility/commands)команди$() для керування $(l:bloodmagic:altar/soul_network)Мережею душ$() гравця$(li2)Наразі це «bloodmagic network <username> <add/query/reset/set> [amount]», щоб читати чи змінювати ОЖ гравця.$(li2)$(thing)Add$() додає кількість, $(thing)Query$() показує поточне значення, $(thing)Reset$() скидає в 0, $(thing)Set$() встановлює задану кількість"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)вхідний бак $(l:bloodmagic:utility/alchemical_reaction_chamber)КАР$() можна спорожнити, поклавши $(thing)відра$() чи інші ємності для рідин у комірку відра. Вона також перенесе якнайбільше за раз, а не по 1 відру$(li)з баками КАР тепер можна взаємодіяти прямо у світі. Порядок дій: наповнити вхідний бак > спорожнити вихідний > спорожнити вхідний > відкрити меню$(li)$(l:bloodmagic:alchemy_array/sigil/ice)Знак замерзлого озера$() тепер можна створити$(li2)Типово цей рецепт 3 рівня"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "бере сухий лід, сніговий блок, сніжку та воду для $(item)морозного реагенту$(), а також насичений сланець для самого знака.$(li2)Увімкнений, діє як чари «Льодохід».$(li)$(item)слабкий$() та $(item)насичений тау$() тепер враховуються у спокої для $(l:bloodmagic:utility/incense_altar)Жертовника пахощів$()$(li)$(item)жаб’ячі світильники$() тепер можна ставити замість $(item)світлокаменю$() у вівтарі$(li)налаштування вартості всіх знаків в ОЖ у bloodmagic-common.toml"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)аматорські переклади! Наразі є спрощена китайська (zh_CN) завдяки Rain-Flying. Якщо хочете додати мову чи покращити наявну, приєднуйтеся до нашого $(l:https://discord.gg/VtNrGrs)Discord$()!$(li)сумісність із захистом блоків (ftbchunks тощо). $(l:bloodmagic:demon_will/demonic_items/explosive_charges)Гірничі заряди$(), $(l:bloodmagic:rituals/ritual_list/ritual_magnetic)ритуал магнетизму$() та інше, що змінює блоки, тепер поважає команди й приватні ділянки. Власники серверів, радійте!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:alchemy_array/sigil/water)знак води$() тепер підтримує затоплення блоків, а знаки води та $(l:bloodmagic:alchemy_array/sigil/lava)лави$() більше не видаляють блоки в деяких крайніх випадках"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Виправлено:$(li)аварію, що ламала світ, коли ритуал $(l:bloodmagic:rituals/ritual_list/ritual_harvest)«Жнива місяця врожаю»$() знаходив TileEntity в зоні, а $(thing)AgriCraft$() *не* був установлений$(li2)Якщо ваш світ постраждав, задайте в «forge-server.toml» для «removeErroringBlockEntities» значення «true». Запустіть світ, переконайтеся, що він працює, і поверніть false. (див. попередження в .toml)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)ефект зілля «$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)політ$()» тепер правильно знімається, коли гравець п’є $(item)молоко$() (чи інакше перериває його)$(li)$(l:bloodmagic:rituals/ritual_list/ritual_crafting)«Ритм ковадла»$() не перевіряв, чи рецепт дійсний, і просто видавав результат. Перевірку додано, тож складники тепер справді потрібні$(li)$(l:bloodmagic:demon_will/item_routing/composite_item_filter)складені фільтри$() не працювали, а тепер працюють"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)виявляється, $(thing)Oculus$() вважає, що _s означає «shader», і люб’язно прибирає такі текстури з карти. На жаль, усі наші $(steadfast)непохитні$() блоки закінчувалися на _s, тож ми перейменували їх на _steadfast$(li)$(l:bloodmagic:altar/soul_network)кулями крові$() можна було користуватися без шкоди під захистом після появи. Тепер вони, як і решта пожертв, спершу знімають невразливість"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)покращено автоматичну взаємодію з предметами для Пекельної кузні. Докладніше $(l:bloodmagic:demon_will/will_manipulation/soul_forge)тут$()$(li)вирослі друзи з $(thing)MagiChem$() додано до теґу geode_harvestable, тож вони працюють із $(l:bloodmagic:rituals/ritual_list/ritual_geode)«Ритуалом щедрот жеоди»$() без датапака. Родючі блоки вже в теґу forge:budding, що входить до geode_acceleratable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)теґи блока й предмета forge:storage_blocks/hellforged додано до відповідного теґу forge:storage_blocks$(li)виправлено аварію при відкритті екрана позиції HUD, коли дивишся на сутність$(li)$(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)«М’яке покриття»$() більше не знищує вміст $(item)шалкерових скриньок$() (та інших блоків з даними)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:alchemy_array/sigil/teleposition)знак телепозиції$() тепер телепортує й при клацанні по блоку, що не є $(l:bloodmagic:utility/teleposer)телепозером$(). Також він шукає пункт призначення, перебуваючи в $(l:bloodmagic:alchemy_array/sigil/holding)Знаку утримування$()$(li)$(l:bloodmagic:rituals/ritual_diviner)віщун$() та $(l:bloodmagic:rituals/ritual_tinkerer)налаштовувач ритуалів$() тепер перемикаються, навіть коли дивишся на блок (не головний ритуальний камінь)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано перевірку, щоб алхімічні масиви не дублювали предмети$(li)bloodmagic:geode_harvestable тепер додає forge:clusters як теґ, а не блок, тож $(l:bloodmagic:rituals/ritual_list/ritual_geode)«Ритуал щедрот жеоди»$() справді з ними працює$(li)ритуал тепер використовує фіктивного гравця, тож Certus Quartz справді випадає, а не зникає через відсутність сутності при генерації здобичі"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.5",
+      "text": "$(li)відсутній серіалізатор рецептів не давав заходити на сервери. Його знайшли й повернули на місце"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.4",
+      "text": "Пристебніться, тут чимало...Додано:$(li)новий ритуал!$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_geode)«Ритуал щедрот жеоди»$() пришвидшує ріст $(thing)родючих блоків$() поблизу й автоматично збирає кристали, скидаючи їх на землю.$(li)більше $(thing)налаштувань$()!$(li2)можна змінювати ОЖ за серце від жертвопринесення та самопожертви"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li3)окремі моби можуть давати більше чи менше ОЖ за серце шкоди$(li3)окремих мобів можна заборонити для $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)«Колодязя Страждань»$() (щоб жертвувати їх вручну)$(li2)загальну кількість очок покращення $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$() тепер можна налаштувати (і звичайну, і еволюціоновану)$(li2)додано налаштування нового $(l:bloodmagic:rituals/ritual_list/ritual_geode)ритуалу жеоди$()$(li)більше такого чекайте в 1.21"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:demon_will/item_routing/standard_item_filter)фільтри$() отримали рецепти копіювання та очищення налаштувань$(li)$(l:bloodmagic:rituals/ritual_list/ritual_harvest)«Жнива місяця врожаю»$() тепер підтримують більше!$(li2)Ваніль: бамбук, ламінарія, цукрова тростина, кактус і ліани (звичайні, кручені та плакучі)$(li2)Моди: $(l:https://github.com/AgriCraft/AgriCraft)AgriCraft$(), $(l:https://github.com/BlakeBr0/MysticalAgriculture)Mystical Agriculture$()$(li)$(l:bloodmagic:rituals/ritual_list/ritual_green_grove)ритуал$() та $(l:bloodmagic:alchemy_array/sigil/grove)знак$() Зеленого Гаю тепер підтримують $(thing)AgriCraft$() (і діють як [вельми не]природний гербіцид!)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)покращено рецепти в JEI, щоб краще показувати вимоги $(l:bloodmagic:alchemy_table/alchemy_table)алхімічного стола$(), $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельної кузні$() та $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$() (з підказками)$(li2)$(thing)Алхімічний стіл$() показує потрібні ОЖ у підказці$(li2)$(thing)Пекельна кузня$() показує потрібну та витрачену $(raw)волю$() в підказці$(li2)$(thing)Кривавий вівтар$() показує потрібний рівень та ОЖ$(li2)Під стрілкою скрізь написано «info», щоб на неї навели курсор"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Пекельна кузня$() тепер має прапорець, що вискакує, коли для рецепта бракує волі$(li)додано повідомлення про помилки ритуалу $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)«Покаяння свинцевої душі»$() для поширених проблем$(li2)ослаблення заблоковане $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)тренувальним браслетом$(), бракує ключового предмета чи очок у скрині, немає скрині"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано поведінку роздавача для $(l:bloodmagic:utility/life_essence_bucket)відер життя$()$(li2)Тепер у Minecraft можна влаштувати комусь «Керрі»!$(li)$(l:bloodmagic:alchemy_table/anointments)мазі$() тепер можна наносити в $(thing)ковальському столі$() — для дворучної зброї та інших випадків, коли звичайний спосіб недоступний.$(li)перероблено $(thing)метеорит AE2$() у ритуалі $(l:bloodmagic:rituals/ritual_list/ritual_meteor)«Мітка падаючої вежі»$(): тепер з’являються $(thing)родючі кварцові блоки$() (зокрема бездоганні, якщо пощастить!)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано рецепти всіх $(l:bloodmagic:dungeons/demon_stone)блоків підземель$() та їхніх видів з аспектами. Тепер і ви можете втілити лютий червоний стиль підземель!$(li)додано функціональні блоки підземель: $(l:bloodmagic:dungeons/dungeon_eye)демонічне око$(), $(l:bloodmagic:dungeons/dungeon_emitter)випромінювач$(), $(l:bloodmagic:dungeons/dungeon_alternator)альтернатор$() та $(l:bloodmagic:dungeons/spike_trap)ЧАВКУЧУ ПЛИТУ З ШИПАМИ$().$(li)додано $(l:bloodmagic:demon_will/item_routing/upgrades)покращення швидкості$() для вузлів маршрутизації. Тепер можна переносити більше І швидше!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано нові застосування $(l:bloodmagic:utility/hydration)гідратаційної комірки$(), зокрема щоб мідь ставала гидкішою, а бетонна суміш — менш сипкою.$(li)роздавачі тепер кидають $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пастки для душ$()$(li)$(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$() мають 2 вищі рівні (з 2 і 4 тисяч $(raw)волі$()), що ще покращують характеристики й зрівнюють їх з $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотвореним мечем$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Виправлено:$(li)$(l:bloodmagic:dungeons/mimics)блоки-міміки$() тепер правильно відображаються без блока для наслідування$(li)додано моделі $(thing)верхівок колон інверсії$()$(li)виправлено взаємодію $(l:bloodmagic:dungeons/endless_realm)ритуалів підземель$() з деякими модами оптимізації (як-от Better Chunk Loading), через яку підземелля не працювали.$(li)виправлено аварію з $(l:bloodmagic:rituals/ritual_list/ritual_placer)«Володінням наповнювача»$()$(li)виправлено дюп із $(thing)Кривавим вівтарем$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:utility/lava_crystal)лавові кристали$() більше не втрачають прив’язку в $(l:bloodmagic:utility/alchemical_reaction_chamber)КАР$() у режимі печі$(li2)Неприв’язані $(thing)лавові кристали$() більше не є дармовим паливом для $(thing)КАР$(). Вибачте!$(li2)Також предмети в $(thing)КАР$() не отримують від’ємної міцності.$(li)компаратори більше не видають значення > 15 при вимірюванні заповнення мережі душ."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)Виправлено аварію при встановленні компараторів біля $(thing)Кривавих вівтарів$() з деякими модами типу WAILA/TOP.$(li)$(l:bloodmagic:alchemy_array/sigil/suppression)знак придушення$() більше не лишає довкола $(thing)спектральні блоки$()$(li2)Це спричиняло аварії та могло псувати світ$(li2)Залишені блоки можна замінити на повітря командою «setblock»$(li)манекени з мода dummmmmmy типово в чорному списку й дають 0 ОЖ."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)виправлено засмічення логу / аварію при смерті в $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунках$() з установленим $(thing)Curios$()$(li)$(thing)посилені руни$() тепер правильно добуваються.$(li)виправлено аварію при активації $(l:bloodmagic:utility/teleposer)телепозера$() з неприв’язаним фокусом.$(li)$(thing)КАР$() тепер зважає на теґ «unbreakable» у предметів із міцністю.$(li2)Зокрема $(thing)Eternal Stella$()!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)налаштування HUD через $(l:bloodmagic:alchemy_array/sigil/seer)знак провидця$() / $(l:bloodmagic:alchemy_array/sigil/divination)знак віщування$() тощо тепер правильно зберігаються$(li)додано пропущені назви, наприклад $(l:bloodmagic:utility/life_essence_bucket)відер есенції життя$()$(li)$(l:bloodmagic:dungeons/tau_fruit)плід тау / насичений тау$() тепер росте як слід (без кісткового борошна)$(li)наново реалізовано ефект зілля $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/spectral_sight)«Спектральний зір»$()$(li)структура $(thing)Кривавого вівтаря$() тепер поблажливіша до того, що вважати «суцільним блоком»"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "для опори ваших блоків світлокаменю чи кривавої цегли.$(li2)Підійдуть сходи, стіни, стовпчики парканів і навіть стоси табличок.$(li)ОЖ інколи не зберігалися в одиночній грі$(li)$(l:bloodmagic:alchemy_table/anointments/fortune_anointment)«Екстракт Удачі»$() / $(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)«М’яке покриття»$() більше не знищують $(thing)шалкерові скриньки$()$(li)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#fungal_charge)грибові заряди$() більше не мають порожнього теґу в рецепті"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:demon_will/demonic_items/sentient_tools#scythe)одухотворена коса$() тепер офіційно на 20% косіша. (І має відповідний теґ!)$(li)перероблено покращення $(l:bloodmagic:rituals/ritual_list/ritual_green_grove)Зеленого Гаю$() від $(steadfast)непохитної волі$(): тепер насіння правильно пересаджується після збору.$(li)$(l:bloodmagic:demon_will/item_routing/standard_item_filter)фільтри$() тепер зберігають кількість предметів$(li)$(l:bloodmagic:demon_will/demonic_items/explosive_charges)вибухові заряди$() більше не втрачають мазі, якщо тримати їх у руці, ламаючи блок$(li)$(raw)воля$() в $(thing)аурі$() чанка більше не зникає після його вивантаження."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.3",
+      "text": "$(li)оновлено опис платівки, щоб належно вказати $(l:https://www.youtube.com/watch?v=lVwp8Z8eFYc)Firel$().$(li)додано покращення живих обладунків $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/gilded)«Позолоченість»$(), що заспокоює піглінів. Тренується даванням золотих злитків прямо піглінам.$(li)оновлено повідомлення про смерть у $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)Колодязі Страждань$() та від $(l:bloodmagic:altar/blood_altar#knife)жертовного ножа$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)прибрано предмет $(l:bloodmagic:alchemy_array/sigil/suppression)спектрального блока$().$(li2)Годі розставляти всяке з тестових світів! ;-;$(li)дрібні зміни $(thing)Curios$().$(li)жертовна шкода більше не зупиняє рух."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.2",
+      "text": "$(li)виправлено $(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)«М’яке покриття»$() та $(l:bloodmagic:alchemy_table/anointments/fortune_anointment)«Екстракт Удачі»$(): знищення здобичі не є частиною «найвищої ціни»!$(li)виправлено текстове поле $(l:bloodmagic:demon_will/item_routing/routing_nodes)вузла маршрутизації$(), тепер його можна редагувати.$(li2)Можна клацнути ПКМ по полю, коли у фільтрі вибрано предмет, щоб задати «Все»."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)оновлено реалізацію Curios.$(li)виправлено відсутність посібника у вкладці творчого режиму та JEI.$(li)прибрано зайвий спам у логах."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.1",
+      "text": "$(li)виправлено аварію, через яку мод не працював на серверах."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.3.0",
+      "text": "$(li)перше оновлення до MC 1.20.x! Можливі поломки. Дякуйте (чи лайте) chonky за випуск!$(li)перевірки Curios та відображення елітр більше не шукають саме ItemLivingArmor. "
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.6",
+      "text": "$(li)змінено відображення $(l:bloodmagic:alchemy_array/sigil/holding)Знака утримування$(): у руці видно вибраний знак.$(li)додано $(thing)нову платівку$(), яку можна знайти в $(l:bloodmagic:dungeons/endless_realm#mines)Шахтах$()!$(li)змінено кілька текстур і відповідно рецепти $(thing)посилених рун$().$(li)ритуал $(l:bloodmagic:rituals/ritual_list/ritual_harvest)«Жнива місяця врожаю»$() тепер правильно працює з $(thing)незерським наростом."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)змінено систему рецептів $(l:bloodmagic:rituals/ritual_list/ritual_meteor)«Мітки падаючої вежі»$(), щоб легше було створювати власні.$(li2) Тепер із підтримкою рідин!$(li)додано статтю Patchouli про ритуал $(l:bloodmagic:rituals/ritual_list/ritual_crushing)«Ритм ковадла»$() (автостворення).$(li2)Вибачте, що довго. Це було складно, гаразд? — Wrince"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.5",
+      "text": "$(li)виправлено, щоб $(thing)вудка$() справді працювала.$(li)Не питайте."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.4",
+      "text": "$(li)реалізовано ритуал $(l:bloodmagic:dungeons/endless_realm)«Шлях до Нескінченного виміру»$(), що веде в більшу версію демонічних підземель! $(li2)$(thing)Нескінченний вимір$() — розлоге процедурно згенероване підземелля з повними здобичі скринями та монстрами, що б’ють дуже боляче! $(li2)Ті, хто пройде його численні зали, можуть знайти $(l:bloodmagic:dungeons/demonite)демоніт$() — руду, якої"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "більше ніде немає. $(li2)Наразі підземелля мають дві зони: $(li3)«Вхідна зона» з розмаїттям здобичі та монстрів $(li3)«Приховані шахти» з щедрим запасом $(thing)демоніту$(), потрібного для складної алхімії та покращення $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$() до 5 рівня. Доступ — знайшовши «ключ бригадира» у вхідній зоні."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)Якщо зайти достатньо глибоко, інколи виникає «просторове спотворення»: одні з дверей кімнати ведуть до рідкісної кімнати. $(li)Незабаром у підземеллі буде більше кімнат, їх типів та особливих кімнат (колись (скоро (тм)))! $(li)додано $(l:bloodmagic:dungeons/demonite)демоніт$(), з якого роблять пекельнокутий пісок і злитки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано досконаліші $(l:bloodmagic:alchemy_table/anointments)мазі$() з довшою (XL) або сильнішою (III) дією. $(li)додано стандартні каталізатори подовження та сили, що ще посилюють ефекти в алхімічній флязі. $(li)додано потужніші інструменти $(l:bloodmagic:utility/alchemical_reaction_chamber)камери алхімічних реакцій$(), швидші та довговічніші. $(li2)Пекельнокутий резонатор $(li2)Пекельнокута вибухова комірка $(li2)Покращена різальна рідина"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)Ці інструменти також підвищують шанс додаткової здобичі. Наприклад, проміжна різальна рідина дає 1,5x залізного піску з необробленого заліза, а покращена — 1,67x.$(br2)$(li)додано покращені вибухові заряди та змінено силу попередніх. $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge_2)Посилений кумулятивний заряд$(): куб 7x7x7."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge_tunneling)Тунельний кумулятивний заряд$(): ділянка 5x5x20. $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#controlled_charge_2)Посилений контрольований заряд$(): до 8x64 однакових блоків. $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge_2)Посилений лісозаготівельний заряд$(): до 8x64 колод і з’єднане листя. $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#fungal_charge_2)Посилений грибовий заряд$(): до 8x64 блоків великих грибів Горішнього світу та Незеру."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано $(l:bloodmagic:dungeons/endless_realm#hellforged_parts)пекельнокуті деталі$(), які є лише в здобичі $(l:bloodmagic:dungeons/endless_realm#mines)Прихованих шахт$(). $(li2)Ними посилюють $(l:bloodmagic:altar/blood_rune)криваві руни$(), подвоюючи дію. $(li)збільшено шанс $(l:bloodmagic:utility/ore_processing#corrupted_dust)дрібки зіпсованого пилу$() з $(l:bloodmagic:utility/ore_processing#resonator)резонатором$() в $(l:bloodmagic:utility/alchemical_reaction_chamber)камері алхімічних реакцій$(). $(li2)$(thing)Зіпсований пил$() збільшує вихід потрібної руди."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)нова можливість $(l:bloodmagic:alchemy_array/sigil/divination)знака віщування$() та $(l:bloodmagic:alchemy_array/sigil/seer)знака провидця$(): активація крадькома відкриває меню, де можна перетягувати елементи HUD і зберігати місця. $(li)додано мазі: $(li2)$(l:bloodmagic:alchemy_table/anointments/weapon_repair_anointment)«Відновлювальна мазь»$(), що трохи лагодить інструмент під час використання.$(li2)$(l:bloodmagic:alchemy_table/anointments/voiding_anointment)«Есенція порожнечі»$(), що знищує буденні блоки при добуванні."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:alchemy_table/anointments/hidden_knowledge_anointment)«Таємниці шахтаря»$() тепер діють лише на блоки з досвідом і витрачаються тільки коли дають додатковий. $(li)оновлено текстури обробки ванільних руд. $(li)виправлено затримку $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$() після створення: тепер між завершенням і новою спробою 30 тактів. $(li)$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/body_builder)«Атлетичну статуру»$() тепер можна отримати."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)виправлено обробку $(thing)незерського наросту$() в $(l:bloodmagic:rituals/ritual_list/ritual_harvest)ритуалі жнив$(). $(li)$(l:bloodmagic:demon_will/demonic_items/sentient_tools#scythe)одухотворена коса$() більше не паперова і таки завдає шкоди! $(li)косу тепер можна зачарувати на $(thing)«Гостроту»$(). $(li)$(l:bloodmagic:rituals/ritual_list/ritual_feathered_knife)ритуал перистого ножа$() тепер взаємодіє з покращенням $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/tough_palms)«Загрубілі долоні»$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)аметистові метальні кинджали$() з тією ж шкодою, що й $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#iron_throwing_dagger)залізні$(). $(li2)У $(l:bloodmagic:utility/alchemical_reaction_chamber)КАР$() їх можна поєднати з $(l:bloodmagic:alchemy_table/potions)осідальною алхімічною флягою$(), щоб додати $(thing)ефекти зіль$(). $(li)додано перероблений ритуал $(l:bloodmagic:rituals/ritual_list/ritual_crafting)«Ритм ковадла»$(), що автоматично створює за ванільними рецептами. Підсилений, він також спрощує автоматизацію рецептів $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельної кузні$() та $(l:bloodmagic:alchemy_table/alchemy_table)алхімічного стола$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)«Покаяння свинцевої душі»$() тепер зважає на $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)тренувальні браслети$(), які ви тримаєте.$(li)повернуто рецепт $(l:bloodmagic:utility/incense_altar)обсидіанових стежок$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.3",
+      "text": "$(li)виправлено $(l:bloodmagic:alchemy_table/anointments/fortune_anointment)«Екстракт Удачі»$(), щоб він правильно додавав $(thing)«Удачу»$() за певних умов.$(li)виправлено аварію $(l:bloodmagic:utility/teleposer)телепозера$(), що не давала переміщувати $(thing)блоки з даними$().$(li)додано переплавляння мідного піску в мідний злиток і рецепти плавильної печі для всіх порошків."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.2",
+      "text": "$(li)цього разу посібник у грі виправлено по-справжньому."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.1",
+      "text": "$(li)виправлено посібник у грі, щоб рецепти завантажувалися.$(li)виправлено $(thing)алхімічні масиви$() без створення предметів.$(li)$(l:bloodmagic:rituals/ritual_list/ritual_meteor)«Мітка падаючої вежі»$() та $(l:bloodmagic:rituals/ritual_list/ritual_magnetic)ритуал магнетизму$() тепер зважають на межу будівництва світу.$(li)змінено кілька текстур, як-от $(thing)уламків руди$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.2.0",
+      "text": "$(li)перший випуск для 1.18.2.$(li)текстура $(l:bloodmagic:utility/alchemical_reaction_chamber)КАР$() тепер залежить від інструмента та стану роботи.$(li)перебалансовано деякі рецепти через випадання $(thing)необробленої сировини$() з руд.$(li)додано обробку мідної руди.$(li)додано обробку $(thing)сяйних ягід$() та $(thing)ягідних кущів$() до $(l:bloodmagic:rituals/ritual_list/ritual_harvest)«Жнив місяця врожаю»$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Відомі вади:$(li)посібник у грі місцями зламаний, переважно в рецептах мода, як-от $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$().$(li)блоки $(l:bloodmagic:utility/life_essence_bucket)есенції життя$() не мають належного накладання, коли ви занурені в рідину."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.11",
+      "text": "$(li)перероблено й реалізовано систему $(l:bloodmagic:alchemy_table/potions)фляг зілля$()! Вона доволі відрізняється від попередніх версій, тож загляньте в посібник. $(li)нові (і старі) неванільні ефекти: $(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/bounce)відскок$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/gravity)гравітація$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/grounded)приземленість$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/suspended)зависання$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/heavy_heart)важке серце$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/passive)пасивність$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/spectral_sight)спектральний зір$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/hard_cloak)твердий покров$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/obsidian_cloak)обсидіановий покров$()$(li2)$(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/flight)політ$()$(li)виправлено аварію сервера з ритуалом $(l:bloodmagic:rituals/ritual_list/ritual_condor)«Пошана Кондора»$(). $(li)повернуто $(l:bloodmagic:utility/teleposer)телепозери$(). Ура! $(li)повернуто $(l:bloodmagic:alchemy_array/sigil/teleposition)знак телепозиції$(). $(li)повернуто $(l:bloodmagic:alchemy_array/sigil/suppression)знак придушення$(). $(li)повернуто $(l:bloodmagic:demon_will/will_manipulation/aura#pylon)Демонічний пілон$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано $(l:bloodmagic:demon_will/will_manipulation/will_catalysts)каталізатори волі$(), які значно пришвидшують ріст $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)друз волі демона$(). $(li)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельна кузня$() тепер використовує $(l:bloodmagic:demon_will/will_manipulation/aspected_will)волю з аспектами$() для створення. $(li)$(l:bloodmagic:rituals/ritual_diviner)віщун ритуалів$() гортає список назад клацанням ЛКМ у повітря. $(li)додано $(l:bloodmagic:demon_will/item_routing/upgrades)базове покращення логіки маршрутизації$(), що збільшує пропускну здатність системи $(l:bloodmagic:demon_will/item_routing/routing_nodes)головного вузла$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)повернуто кілька ритуалів: $(li2)$(l:bloodmagic:rituals/ritual_list/ritual_felling)«Падіння лісоруба»$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_sphere_create)«Світанок нового місяця»$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_full_stomach)«Ритуал ситого шлунку»$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_speed)ритуал швидкості$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_jump)«Ритуал стрибка у висоту»$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_placer)«Закладання наповнювача»$()$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)«Скликання проклятих»$() (перероблений) $(li2)$(l:bloodmagic:rituals/ritual_list/ritual_grounding)«Тягар грішника»$() (колишній «Ритуал приземлення»)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:rituals/ritual_list/ritual_meteor)«Мітка падаючої вежі»$() (нова система метеоритів! Ооо, блискітки~!) $(li)додано новий ритуал $(l:bloodmagic:rituals/ritual_list/ritual_yawning_void)«Позіх порожнечі»$() для повного розчищення великих площ. $(li)здешевлено рецепт $(l:bloodmagic:demon_will/item_routing/filter_parts)частин фільтрів$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.10-32",
+      "text": "$(li)виправлено рецепт покращення $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)«Блискучість»$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.10",
+      "text": "$(li)виправлено серверну проблему, через яку не завантажувалися деякі типи рецептів."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.9",
+      "text": "$(li)додано відсутні рецепти кількох $(thing)ослаблень живих обладунків$(). $(li2)Так, Way справді сліпий."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.8",
+      "text": "$(li)$(thing)Patchouli$() тепер обов’язкова бібліотека. $(li)повернуто ритуал $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)«Покаяння свинцевої душі»$(). Працює трохи інакше. $(li)повернуто ослаблення: $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/storm_trooper)Штурмовик$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/battle_hungry)Бойовий голод$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/quenched)Невтолима спрага$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/melee_decrease)Затуплений клинок$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/dig_slowdown)Ослаблене кайло$() $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/slow_heal)Недуга$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)Скалічена рука$()$(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/speed_decrease)Важка хода$() $(li)повернуто $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/repair)«Самовідновлення»$() $(li)додано покращення й ослаблення: $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)Блискучість$() (більше захисту й твердості живих обладунків) $(li2)$(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/swim_decrease)Бетонне взуття$() (повільніше плавання) $(li)зменшено міцність блока $(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)кумулятивних зарядів$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Відома вада: за певних умов сервер і клієнт розсинхронізуються щодо нагрудника $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$(): коли предмет забирають із комірки нагрудника Shift-клацанням. Без Shift цього не стається. $(li)Це лише створює примарний предмет в інвентарі клієнта й не впливає на роботу обладунків."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.7",
+      "text": "$(li)виправлено ще одну аварію з $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живими обладунками$(). Може, цього разу впіймав!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.6",
+      "text": "$(li)дію $(l:bloodmagic:dungeons/tau_fruit)рослини тау$() збільшено до 3x1x3 з центром на ній, щоб легше вирощувати насичену. $(li)виправлено аварію з $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живими обладунками$() за певних умов.$(li)$(l:bloodmagic:altar/blood_altar#knife)жертовний ніж$() тепер зважає на моди з могилами та інші ефекти при смерті. $(li)$(l:bloodmagic:altar/blood_altar#dagger_of_sacrifice)жертовний кинджал$() так само зважає на події смерті."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.5",
+      "text": "$(li)виправлено аварію клієнта з $(l:bloodmagic:alchemy_table/alchemy_table)алхімічним столом$() на серверах. $(li)$(l:bloodmagic:alchemy_array/sigil/water)знак води$() тепер не працює в Незері (але ОЖ витрачає)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.4",
+      "text": "$(li)виправлено ваду при знятті покращень найвищого рівня з $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$(). $(li)виправлено розсинхронізацію кількості у $(item)фільтрах предметів$() $(li)додано звуковий і візуальний сигнал, коли $(l:bloodmagic:alchemy_table/anointments)мазь$() на $(item)інструменті$() закінчується. $(li)у $(l:bloodmagic:alchemy_table/alchemy_table#errors)меню алхімічного стола$() додано попередження про брак ОЖ, неприв’язану кулю чи її замалий рівень."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано покращення живих обладунків $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/elytra)«Елітри»$()! Елітри не входять у комплект. $(li)додано $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)тренувальний браслет$() для $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$()! Тепер тренуйте те, що хочете! $(li)міцність $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$() підняли до алмазної, але всі частини, крім нагрудника, можуть ламатися."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.3",
+      "text": "$(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)камера алхімічних реакцій$() тепер менше зношує інструменти з «Незламністю». Міцність витрачається з шансом $(br)(1/(рівень Незламності+1)). $(li)виправлено рідинні можливості КАР. $(li)текстове поле $(item)фільтрів$() приймає лише числа. Клавіша Delete видаляє значення з поля."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.2",
+      "text": "$(li)повернуто $(l:bloodmagic:demon_will/item_routing/routing_nodes)вузли маршрутизації$()!$(li)додано підтримку Curios для деяких предметів $(li)додано рецепти відер води й лави з відповідними знаками (та інші застосування знаків в алхімічному столі) $(li)виправлено $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/gift_of_ignis)«Дар Ігніса»$(), чиє перезаряджання не спливало, коли ви не горіли."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)елементи HUD $(l:bloodmagic:alchemy_array/sigil/divination)знака віщування$() та $(l:bloodmagic:alchemy_array/sigil/seer)знака провидця$() тепер працюють і в другій руці, і в $(l:bloodmagic:alchemy_array/sigil/holding)Знаку утримування$(). Також $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)вимірювач аури$() працює в другій руці (навіщо він вам там, не скажу). $(li)додано налаштування! Ура! $(li)додано ритуал «$(l:bloodmagic:rituals/ritual_list/ritual_zephyr)Поклик Зефіру$()»."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.1-16",
+      "text": "$(li)виправлено $(l:bloodmagic:demon_will/demonic_items/throwing_daggers)метальні кинджали$(), щоб вони діяли як належний тип. $(li)радіус $(l:bloodmagic:alchemy_array/sigil/magnetism)знака магнетизму$() тепер центрується на гравці. $(li)$(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)покращення$() «Витривалість» тепер можна отримати. Нарешті страждаєте не даремно! $(li)виправлено NPE-аварію через $(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)«Ритуал живої еволюції»$(). Вона ставалася, коли гравець одягав щойно створений"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br)комплект живих обладунків, стоячи на активованому ритуалі. $(li)додано рецепт $(l:bloodmagic:demon_will/will_manipulation/aura_gauge)вимірювача аури волі демона.$() $(li)змінено поведінку $(l:bloodmagic:alchemy_array/living_equipment/living_tomes)томів покращень$(): $(li2)$(item)томи$() тепер намагаються передати свій $(thing)досвід$() (а не рівні) незалежно від поточних рівнів чи рівня $(item)тому$(). $(li2)Якщо $(thing)досвід$() з $(item)тому$() вивів би вас за межу очок $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$(), $(thing)досвід$() додається лише до найбільшого можливого для цього $(thing)покращення$() мінус один."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(thing)Досвід$(), переданий $(item)живим обладункам$(), забирається з $(item)тому$(), а решта $(thing)досвіду$() не втрачається. $(li2)Якщо залишку $(thing)досвіду$() в $(item)томі$() не вистачає хоча б на один рівень його покращення, $(item)том$() знищується. $(li)затоплені блоки тепер рахуються як «вода» для Жертовника пахощів. $(li)$(l:bloodmagic:altar/blood_rune/aug_capacity_rune)руни збільшеної місткості$() знову рахуються за попередньою формулою (книга знову точна)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)виправлено дюп із $(l:bloodmagic:utility/alchemical_reaction_chamber)камерою алхімічних реакцій$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.1.0-15",
+      "text": "$(li)суттєво перероблено проходження мода. Замість $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пастки$() тепер починають зі створення $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$(). Зміни описано в посібнику, див. статтю $(l:bloodmagic:utility/getting_started)«Початок гри»$()!$(li)підказки стали сірими, щоб легше відрізнялися від назви предмета."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано $(l:bloodmagic:alchemy_array/holding)Знак утримування$().$(li)для створення $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарських самоцвітів$() більше не треба класти самоцвіт попереднього рівня в комірку самоцвіту.$(li2)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельна кузня$() тепер спершу бере волю з самоцвіту в сітці створення, а вся невикористана переходить у новий."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)змінено меню $(l:bloodmagic:alchemy_table/alchemy_table)алхімічного стола$(). Див. оновлений розділ.$(li)виправлено $(l:bloodmagic:alchemy_table/anointments/looting_anointment)«Блиск грабіжника»$(), що неправильно застосовував рівень «Грабунку».$(li)виправлено NPE-аварію через $(l:bloodmagic:alchemy_table/anointments/bow_power_anointment)«Залізний наконечник»$(), а також деякі аварії через моди з подією ItemUsedFinish.$(li)виправлено, що в $(l:bloodmagic:blood_altar/blood_altar)Кривавий вівтар$() не можна було залити рідину. Нарешті, Way!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано нові $(l:bloodmagic:demon_will/demonic_items/explosive_charges)вибухові заряди.$()$(li2)$(item)Грибовий заряд$(), дуже корисний для гігантських та незерських грибів.$(li2)$(item)Контрольований заряд$(), що руйнує лише блоки, такі самі, як той, на якому він стоїть.$(li)на заряди можна наносити деякі мазі, по одній за раз.$(li2)$(l:bloodmagic:alchemy_table/anointments/silk_touch_anointment)М’яке покриття$()$(li2)$(l:bloodmagic:alchemy_table/anointments/fortune_anointment)Екстракт Удачі$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)$(l:bloodmagic:alchemy_table/anointments/smelting_anointment)Повільногорюча олія$()$(li)$(l:bloodmagic:alchemy_array/living_equipment/living_basics)живі обладунки$(): томом покращення більше не можна обійти межу очок.$(li2)Виправлено $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/strong_legs)«Сильні ноги»$(), які більше не запускають програму «CrunchyLegs.exe»: ви не отримуєте шкоди, стрибаючи на тому ж рівні. Пряме зменшення шкоди від падіння з покращення прибрано."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано два види $(l:bloodmagic:demon_will/demonic_items/throwing_daggers)метальних кинджалів$() в арсенал мага крові.$(li2)$(item)Залізний метальний кинджал$()$(li2)$(item)Метальний кинджал-шприц$()$(li)посібник перероблено, тепер він дає +2 до крутості.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.6-11",
+      "text": " $(li)повернуто $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)«Колодязь Страждань»$(). $(li)додано нові предмети — $(l:bloodmagic:alchemy_table/anointments)мазі$()! Вони тимчасово підсилюють інструменти та зброю: шовковий дотик, більша шкода тощо! Шукайте їх у розділі «Корисне». Серед них: $(li2)Точильна олія $(li2)М’яке покриття $(li2)Екстракт Удачі $(li2)Свята вода"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li2)Таємниці шахтаря $(li2)Алкагест спритності $(li2)Залізний наконечник $(li2)Блиск грабіжника $(li2)Повільногорюча олія $(li)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)кумулятивний$() та $(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)лісозаготівельний заряди$() тепер можна кидати."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.5-10",
+      "text": "Виправлено аварію з $(l:bloodmagic:altar/blood_altar)Кривавим вівтарем$() при вивантаженні та змінено рецепт $(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)масиву дня$(): $(item)вугілля$() замість $(item)годинників$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.4-9",
+      "text": "$(li)додано дві нові $(l:bloodmagic:demon_will/demonic_items/explosive_charges)вибухівки$(): $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#shaped_charge)кумулятивний заряд$(), що ламає об’єм 5x5x5. $(li2)$(l:bloodmagic:demon_will/demonic_items/explosive_charges#deforester_charge)лісозаготівельний заряд$(), що зрубує дерево до 128 колод. $(li)(Обидві вибухівки залишають усі зламані блоки й не шкодять довкіллю чи істотам.)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано нові алхімічні масиви: $(li2)$(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)два масиви$(), що переводять час на день і ніч. Рецепти тимчасові. $(li)виправлено $(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)покращення живих обладунків$(), які тепер можна отримати: $(li2)Досвідченість $(li2)Атлетична статура"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.3-8",
+      "text": "$(li)оновлено $(item)Sanguine Scientiem$() — вона дуже добре написана! Особлива подяка $(fire)VT-14$() та $(raw)Wrincewind$() за довгі години праці, завдяки яким книга вийшла кращою, ніж зміг би я! $(li)виправлено аварію з $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живими обладунками$(), створеними та одягненими одразу після зачарування."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.2-7",
+      "text": "Повернуто $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живі обладунки$(). Поки лише з кількома $(l:bloodmagic:alchemy_array/living_equipment/living_upgrades)покращеннями$() і без ослаблень. $(li)Подушечка для голок $(li)М’яке падіння $(li)Витривалість $(li)Сильні ноги (тепер можна тимчасово вимкнути, стрибаючи крадькома) $(li)Міцне здоров’я $(li)Досвідченість $(li)Удар з розгону $(li)Загрубілі долоні $(li)Швидкі ноги $(li)Стійкість до отрути"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Дар Ігніса $(li)Гном’яча міць $(li)Атлетична статура $(br2)Повернуто ритуали: $(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)Резонанс ограненого кристала$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_crystal_harvest)Розлам кристала$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_harvest)Жнива місяця врожаю$() (переважно ванільні культури) $(li)$(l:bloodmagic:rituals/ritual_list/ritual_animal_growth)Ритуал пастуха$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_green_grove)Ритуал Зеленого Гаю$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_ellipse)Фокус еліпсоїда$() $(li)$(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)Дзвін очищення душі$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)Ритуал живої еволюції$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.1-6",
+      "text": "$(li)повернуто $(l:bloodmagic:utility/incense_altar)Жертовник пахощів$() з усіма блоками. $(li)додано статті посібника про $(l:bloodmagic:utility/incense_altar)Жертовник пахощів$() та $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$(), а також інші. $(li)виправлено пов’язану із сервером аварію клієнта зі $(l:bloodmagic:alchemy_array/sigil/grove)знаком Зеленого Гаю$(). $(li)додано $(l:bloodmagic:utility/alchemical_reaction_chamber#ore_processing)обробку руди$() для $(item)стародавніх залишків.$() $(li)повернуто інші види $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворених інструментів$() (ще один на підході)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано кілька незавершених предметів, якими ще не можна користуватися, — це частина системи D*$)@ D*#@(@*, яку я додаю для 4 рівня. $(li)додано API — він ще змінюється, тож чекайте змін дуже скоро! $(li)напевно, забув щось важливе. $(li)виправлено аварію $(l:bloodmagic:utility/lava_crystal)лавового кристала$(), що підривала клієнт на сервері. Ні, так не було задумано!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)додано $(l:bloodmagic:rituals/ritual_tinkerer)налаштовувач ритуалів$(). $(li)знову додано «$(l:bloodmagic:utility/book_experience)Том Перітії$()», що зберігає досвід."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.0-3",
+      "text": "$(li)виправлено проблему з обробником волі, що спричиняла страшенні лаги. $(li)наново реалізовано деякі рецепти, які... були реалізовані неправильно, зокрема рецепти $(l:bloodmagic:alchemy_table/alchemy_table#cutting_fluid)різальних рідин$() в $(l:bloodmagic:alchemy_table/alchemy_table)алхімічному столі$(). Ой! $(li)здешевлено $(l:bloodmagic:altar/blood_altar#blank_rune)порожню руну$(): один із $(l:bloodmagic:altar/slates)чистих сланців$() замінено на $(item)гладкий камінь$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "3.0.0-1",
+      "text": "Перше оновлення для $(item)Minecraft 1.16.3$()! Мало б працювати й на 1.16.4, але збиралося під 1.16.3. $(br2)Найкраще цей випуск описати як «ранню альфу»: чимало систем на місці й працює, та дечого помітно бракує. Це означає, що система буде повністю перероблена, повернута з попередніх версій пізніше або"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "не буде додана, щоб звільнити місце іншій. $(br2)Дечого наразі бракує: $(li)$(l:bloodmagic:alchemy_array/living_equipment/living_basics)живих обладунків$(), які треба повністю переписати через вади клієнт-сервер. $(li)кількох ритуалів. Ритуали в цьому випуску Є, але лише жменька. Більшість повернуть. $(li)$(l:bloodmagic:utility/incense_altar)Жертовника пахощів$(). Незабаром повернеться."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)системи маршрутизації предметів. Можливо, доведеться реалізувати заново? І знадобиться купа інсектициду, бо я чув про деякі баги. $(li)5 рівня: у попередніх версіях там було небагато, тож його тимчасово вимкнено, доки я не визначуся зі шляхом до нього. Багато не скажу, але будуть демони. І *^$%@)$#. $(li)6 рівня: чому про це досі питають?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Та інші системи й предмети, яких я не згадав. $(br2)Помітний новий вміст, з яким наразі експериментують: $(li)$(item)посібник Blood Magic$()! Його повністю переписують, тепер на моді Patchouli! $(strike)Це доволі непоганий мод від Vazkii$() Він на ранній стадії написання, та поки що план — зробити його суто довідковим. Головна причина, чому я тимчасово відмовляюся від оповідного"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "посібника, — мені потрібен якийсь посібник у грі, що розповість про всі нові й покращені системи. А цілісна оповідь дуже це сповільнює. $(li)$(l:bloodmagic:utility/alchemical_reaction_chamber)камера алхімічних реакцій$()! Багатоцільовий блок, що обробляє руди й необхідний для 4 рівня. Її ще балансують, тож відгуки дуже вітаються. $(br2)Сподіваюся, мод вам сподобається! $(br)                - WayofTime"
+    }
+  ]
+}

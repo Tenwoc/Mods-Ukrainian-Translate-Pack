@@ -1,0 +1,69 @@
+{
+  "name": "Ритуал Зеленого Гаю",
+  "icon": "minecraft:bone_meal",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал Зеленого Гаю",
+      "multiblock_id": "bloodmagic:green_grove",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "green_grove"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "raw",
+      "text_overrides": [
+        [
+          "первинної волі",
+          "raw"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "corrosive"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "vengeful"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "destructive",
+      "text_overrides": [
+        [
+          "руйнівної волі",
+          "destructive"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "growing"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "hydrate"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "green_grove",
+      "page_type": "leech"
+    }
+  ]
+}

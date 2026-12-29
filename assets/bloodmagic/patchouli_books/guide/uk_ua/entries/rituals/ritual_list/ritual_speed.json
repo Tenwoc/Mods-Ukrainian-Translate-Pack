@@ -1,0 +1,59 @@
+{
+  "name": "Ритуал швидкості",
+  "icon": "minecraft:sugar",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "name": "Ритуал швидкості",
+      "multiblock_id": "bloodmagic:speed",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "speed"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "raw",
+      "text_overrides": [
+        [
+          "волі",
+          "raw"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "corrosive"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "vengeful"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "destructive",
+      "text_overrides": [
+        [
+          "дитинчат",
+          "destructive"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "speed",
+      "page_type": "sanicRange"
+    }
+  ]
+}

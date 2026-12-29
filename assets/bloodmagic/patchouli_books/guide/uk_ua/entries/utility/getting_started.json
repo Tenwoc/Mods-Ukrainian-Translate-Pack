@@ -1,0 +1,108 @@
+{
+  "name": "Рівні та початок гри",
+  "icon": "bloodmagic:sacrificialdagger",
+  "category": "bloodmagic:utility",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Проходження $(blood)Blood Magic 3$() ще переробляється, і перші кроки помітно відрізняються від $(blood)Blood Magic 2$(). $(br2)Ми досі переписуємо настанови, але чекаємо, доки проходження усталиться. А поки ось короткий огляд, як просуватися в $(blood)Blood Magic 3$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:altar",
+      "title": "Кривавий вівтар (1 рівень)",
+      "text": "Перший крок у $(blood)Blood Magic$() — збудувати $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$() та $(l:bloodmagic:altar/blood_altar#knife)жертовний ніж$(). З їх допомогою добувайте $(blood)ОЖ$() самопожертвою.$(br2)Витратьте ці $(blood)ОЖ$() на $(l:bloodmagic:altar/soul_network)слабку кулю крові$(), кілька $(l:bloodmagic:altar/slates)чистих сланців$() та $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пасток для душ$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:alchemytable",
+      "title": "Алхімічний стіл (1 рівень)",
+      "text": "$(l:bloodmagic:alchemy_table/alchemy_table)Алхімічний стіл$() використовує $(blood)ОЖ$() з $(thing)Мережі душ$() гравця (через $(l:bloodmagic:altar/soul_network)прив’язану кулю крові$() в ньому), щоб створювати різні речі:$(li)$(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)таємничий попіл$()$(li)$(item)реагенти для знаків$()$(li)$(l:bloodmagic:alchemy_table/anointments)мазі$()$(li)$(thing)подвоєння руди$()$(li)та інші дрібниці."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:arcaneashes",
+      "title": "Алхімічний масив (1 рівень)",
+      "text": "$(thing)Алхімічний масив$() створюють, насипавши $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)таємничий попіл$() на землю. У масив можна вставити 2 $(item)предмети$() через [$(k:use)], і він або створить $(item)предмет$() (як-от $(l:bloodmagic:alchemy_array/sigil/divination)знак віщування$()), або виконає $(thing)певну дію$() (як-от $(l:bloodmagic:alchemy_array/functional_arrays/time_arrays)перетворить день на ніч$())."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:soulforge",
+      "title": "Пекельна кузня (1 рівень)",
+      "text": "$(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельна кузня$() створює за допомогою $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі демона$(). Першу $(raw)волю$() здобувають $(l:bloodmagic:demon_will/will_manipulation/soul_snare)пастками для душ$(), та радимо перейти на $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотворений меч$(). У $(item)Пекельній кузні$() роблять те, що прямо пов’язане з $(raw)волею демона$() (як $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарські самоцвіти$() та $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$()), і витратні речі (як $(l:bloodmagic:demon_will/demonic_items/explosive_charges)вибухові заряди$() та $(l:bloodmagic:demon_will/demonic_items/throwing_daggers)метальні кинджали$())."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:daggerofsacrifice",
+      "title": "Другий рівень",
+      "text": "Тепер ви зможете створити $(l:bloodmagic:altar/blood_altar#dagger_of_sacrifice)жертовний кинджал$(), щоб різати мобів заради $(blood)ОЖ$(). Для $(item)Кривавого вівтаря$() стануть доступні різні $(item)руни покращень$() та нові $(item)знаки$(). Як і раніше, зосередьтеся на покращенні $(l:bloodmagic:altar/blood_altar)вівтаря$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:alchemy_flask",
+      "title": "Зілляваріння (2 рівень)",
+      "text": "Якщо будувати $(l:bloodmagic:altar/blood_altar)вівтар$() набридло й хочеться відволіктися, спробуйте нову систему $(l:bloodmagic:alchemy_table/potions)зілляваріння$()! Ви зможете створювати $(thing)алхімічні фляги$() чи $(l:bloodmagic:demon_will/demonic_items/throwing_daggers#amethyst_throwing_dagger)аметистові кинджали з наконечником$() й насичувати їх буквально десятками ефектів."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:ritualdiviner",
+      "title": "Третій рівень",
+      "text": "Тепер ви зможете проводити прості $(l:bloodmagic:rituals/ritual_basics)ритуали$() й створити $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живі обладунки$(). Вони дуже гнучкі, та щоб розкрити їхній потенціал, доведеться попрацювати. Настав час покращити $(l:bloodmagic:altar/blood_altar)вівтар$() та $(l:bloodmagic:rituals/ritual_diviner)віщуна ритуалів$(), щоб відкрити потужніші $(thing)ритуали$(). Як, спитаєте?"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:simplekey",
+      "title": "Підземелля (3 рівень)",
+      "text": "Провівши $(l:bloodmagic:rituals/ritual_list/ritual_simple_dungeon)«Край прихованого виміру»$(), ось як! Це дасть обмежений доступ до $(thing)Виміру демонів$() і, сподіваємося, до $(l:bloodmagic:dungeons/tau_fruit)плоду тау$(), з якого вирощують $(thing)насичений тау$(), а з нього в $(l:bloodmagic:utility/alchemical_reaction_chamber)камері алхімічних реакцій$() роблять $(item)слабкі криваві осколки$(). Вони потрібні для вівтаря IV рівня, потужніших $(l:bloodmagic:alchemy_table/anointments)мазей$() та $(l:bloodmagic:alchemy_table/potions#average_potions)каталізаторів зіль$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:duskscribetool",
+      "title": "Четвертий рівень",
+      "text": "На 4 рівні ви отримаєте $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуна ритуалів [присмерк]$(/l), а з ним силу-силенну складніших $(thing)ритуалів$(): $(l:bloodmagic:rituals/ritual_list/ritual_well_of_suffering)автоматичний запас ОЖ$(), необмежений $(l:bloodmagic:rituals/ritual_list/ritual_condor)творчий політ на базі$() і навіть $(l:bloodmagic:rituals/ritual_list/ritual_meteor)прикликання нищівного метеорита$() з небес, повного добра!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:upgradetome",
+      "title": "Кращі обладунки (4 рівень)",
+      "text": "Ви, мабуть, уже побавилися з $(l:bloodmagic:alchemy_array/living_equipment/living_basics)живими обладунками$(), та доволі низька межа очок могла почати муляти. З $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l) можна підсилити обладунки, як ніколи. Насамперед $(l:bloodmagic:rituals/ritual_list/ritual_armour_evolve)«Ритуал живої еволюції»$() підніме межу очок зі 100 до 300."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Якщо й цього мало, $(l:bloodmagic:rituals/ritual_list/ritual_upgrade_remove)«Дзвін очищення душі»$() зніме з обладунків покращення. Ці томи можна скопіювати в $(l:bloodmagic:alchemy_array/living_equipment/training_bracelet)тренувальний браслет$() чи накласти знову, щоб тренувати лише потрібне. $(br2)Зайві $(thing)томи покращень$() можна зберегти як паливо для $(l:bloodmagic:rituals/ritual_list/ritual_living_downgrade)«Покаяння свинцевої душі»$(). Цей ритуал накладає на обладунки $(thing)ослаблення$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Хоч вони й дорогі (і кожне несе чималу кару), їхня від’ємна вартість очок дає більше місця для покращень. $(br2)Хочете бути неймовірно міцним і здоровим і не проти повільності? Спробуйте $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/body_builder)«Атлетичну статуру»$() V, $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/brilliance)«Блискучість»$() V, $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/healthy)«Міцне здоров’я»$() X та $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/tough)«Витривалість»$() X зі $(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/dig_slowdown)«Свинцевим кайлом»$() X і $(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/speed_decrease)«Важкою ходою»$() X."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кортить досліджувати й швидко пересуватися? Може, друга рука вам не потрібна? Тоді $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/strong_legs)«Сильні ноги»$() X, $(l:bloodmagic:alchemy_array/living_equipment/armor_upgrades/quick_feet)«Швидкі ноги»$() X і $(l:bloodmagic:alchemy_array/living_equipment/armour_downgrades/crippled_arm)«Скалічена рука»$() вам пасуватимуть більше. $(br2)Хочете і те, й інше в різний час? Зробіть кілька нагрудників і міняйте їх! Покращень та ослаблень десятки, тож комбінуйте на свій смак."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:vengefulcrystal",
+      "title": "Воля з аспектами (4 рівень)",
+      "text": "Зверніть увагу на $(l:bloodmagic:rituals/ritual_tinkerer)налаштовувач ритуалів$() та доступні вам $(l:bloodmagic:demon_will/will_manipulation/aspected_will)аспекти волі$(): ними можна вдосконалити наявні ритуали й змінити роботу $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворених інструментів$() та $(l:bloodmagic:demon_will/demonic_items/sentient_sword)зброї$(). Але щоб просунутися далі, доведеться зазирнути у $(thing)Вимір демонів$()..."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:mineentrancekey",
+      "title": "Вимір демонів (4 рівень)",
+      "text": "Провівши $(l:bloodmagic:rituals/ritual_list/ritual_standard_dungeon)«Шлях до Нескінченного виміру»$(), ви потрапите у справжній $(thing)Вимір демонів$() з усіма його скарбами й жахіттями. Беріть спорядження для бою! У глибинах можна знайти багаті поклади $(l:bloodmagic:dungeons/demonite)демонітової руди$(): її складають у блоки для верхівок вівтаря, а також для $(item)кулі крові архімага$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bloodmagic:ingot_hellforged",
+      "title": "П’ятий рівень",
+      "text": "Це найвищий рівень. Тепер вам доступне все, що має $(blood)Blood Magic$(). Досліджуйте Вимір демонів у пошуках рідкісних скарбів, і, можливо, вам пощастить знайти $(item)складні пекельнокуті деталі$(): разом з $(item)незеритовими уламками$() вони подвоюють силу кожної руни вашого вівтаря!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:barrier",
+      "title": "Шостий рівень?",
+      "text": "Що? Ні. Слухайте, навіть у 1.12 він існував лише як послуга авторам збірок і нічого не робив. Ви зайшли надто далеко. Поверніться на сторінку назад."
+    }
+  ]
+}

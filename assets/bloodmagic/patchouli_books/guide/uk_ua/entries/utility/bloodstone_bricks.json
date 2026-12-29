@@ -1,0 +1,16 @@
+{
+  "name": "Цегла з кривавого каменю",
+  "icon": "bloodmagic:largebloodstonebrick",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Цегла з кривавого каменю$() — декоративний блок, що також слугує $(thing)верхівками$() для $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$() 4 рівня. Для неї потрібні $(item)слабкі криваві осколки$(), які роблять, поклавши $(l:bloodmagic:dungeons/tau_fruit)насичений тау$() в $(l:bloodmagic:utility/alchemical_reaction_chamber)камеру алхімічних реакцій$() з $(l:bloodmagic:utility/alchemical_reaction_chamber#blood_shard)кривавим повертачем$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:largebloodstonebrick",
+      "recipe2": "bloodmagic:bloodstonebrick"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Альтернатор підземелля",
+  "icon": "bloodmagic:dungeon_alternator",
+  "category": "bloodmagic:dungeons",
+  "extra_recipe_mappings": {
+    "bloodmagic:dungeon_alternator": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:dungeon_alternator",
+      "text": "$(thing)Альтернатор підземелля$() видає редстоуновий сигнал, що постійно перемикається між увімкненим і вимкненим через рівні проміжки, подібно до $(thing)редстоунового годинника$(). Порівняйте з $(l:bloodmagic:dungeons/dungeon_emitter)випромінювачем підземелля$(), чий сигнал рівний і незмінний."
+    }
+  ]
+}

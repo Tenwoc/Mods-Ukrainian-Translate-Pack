@@ -1,0 +1,37 @@
+{
+  "name": "Блиск грабіжника",
+  "icon": "bloodmagic:looting_anointment",
+  "category": "bloodmagic:alchemy_table/anointments",
+  "pages": [
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блиск грабіжника",
+      "recipe": "bloodmagic:alchemytable/looting_anointment",
+      "text": "Збільшує здобич з убитих мобів. Поєднується з чарами «Грабунок». $(br2)Предмети: Інструменти, мечі.$(br2)Накладає: Грабунок I (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блиск грабіжника L",
+      "recipe": "bloodmagic:alchemytable/looting_anointment_l",
+      "text": "Ця вдосконалена мазь тримається вчетверо довше. $(br2)Накладає: Грабунок I (1024 удари)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блиск грабіжника II",
+      "recipe": "bloodmagic:alchemytable/looting_anointment_2",
+      "text": "Ця вдосконалена мазь ще більше збільшує здобич з убитих мобів. $(br2)Накладає: Грабунок II (256 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блиск грабіжника XL",
+      "recipe": "bloodmagic:alchemytable/looting_anointment_xl",
+      "text": "Ця вдосконалена мазь тримається в шістнадцять разів довше. $(br2)Накладає: Грабунок I (4096 ударів)"
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Блиск грабіжника III",
+      "recipe": "bloodmagic:alchemytable/looting_anointment_3",
+      "text": "Ця вдосконалена мазь ще більше збільшує здобич з убитих мобів. $(br2)Накладає: Грабунок III (256 ударів)"
+    }
+  ]
+}

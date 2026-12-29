@@ -1,0 +1,55 @@
+{
+  "name": "Аспекти волі демона",
+  "icon": "bloodmagic:vengefulcrystal",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "extra_recipe_mappings": {
+    "bloodmagic:steadfastdemoncrystal": 2,
+    "bloodmagic:corrosivedemoncrystal": 2,
+    "bloodmagic:destructivedemoncrystal": 2,
+    "bloodmagic:vengefuldemoncrystal": 2,
+    "bloodmagic:steadfastcrystal": 2,
+    "bloodmagic:corrosivecrystal": 2,
+    "bloodmagic:destructivecrystal": 2,
+    "bloodmagic:vengefulcrystal": 2,
+    "bloodmagic:basemonstersoul_vengeful": 2,
+    "bloodmagic:basemonstersoul_corrosive": 2,
+    "bloodmagic:basemonstersoul_steadfast": 2,
+    "bloodmagic:basemonstersoul_destructive": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Випустити $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$() в атмосферу було, безперечно, чудовою ідеєю. Вона не лише дуже допомагає живити $(item)ритуали$(): ви ще й згустили її в $(l:bloodmagic:demon_will/will_manipulation/crystallized_will)друзу кристалів$() і тепер міркуєте, за що взятися далі. $(br2)Ці $(item)кристали$() здаються вам якимись... суперечливими. Певний $(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)ритуал$() може допомогти виманити з них чистіші форми..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/demon_will/will_splitting.png"
+      ],
+      "title": "Аспекти волі",
+      "border": true,
+      "text": "Ритуал $(l:bloodmagic:rituals/ritual_list/ritual_crystal_split)«Резонанс ограненого кристала»$() в дії."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Тепер маємо $(item)кристалізовану волю$() чотирьох нових пікантних смаків! На $(water)руні води$() — $(steadfast)непохитна воля$(), на $(air)руні повітря$() — $(destructive)руйнівна воля$(), на $(fire)руні вогню$() з’являється $(vengeful)мстива воля$(), а на $(earth)руні землі$() знаходимо $(corrosive)їдку волю.$() $(br2)Ці нові види волі, як і первинну, можна спалювати в $(item)Демонічному тиглі$(), а звідти спрямовувати в різні ритуали з чудовими й захопливими наслідками."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "sentient_aspects",
+      "text": "Вони також змінюють поведінку одухотворених інструментів, роблячи їх потужнішими.$(br) $(li)$(raw)Первинна воля$(): збільшує шкоду. $(corrosive)$(li)Їдка воля$(): атаки можуть отруювати ворогів чи накладати висушування, решта — як у $(raw)первинної$(). $(vengeful)$(li)Мстива воля$(): збільшує шкоду, але не так, як $(raw)первинна$(). Збільшує швидкість атаки. Дає прискорення руху, що росте з кількістю волі."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(steadfast)$(li)Непохитна воля$(): збільшує шкоду (але менше за $(raw)первинну$()) та дає поглинання після вбивства. $(destructive)$(li)Руйнівна воля$(): збільшує шкоду найбільше з усіх видів, але зменшує швидкість атаки."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Може виникнути питання: «Як узагалі зробити цю волю придатною?» Відповідь проста. Покладіть ПОРОЖНІЙ $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарський самоцвіт$() в $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельну кузню$() в тому ж чанку, що й $(item)Демонічний тигель$(), а тоді годуйте тигель кристалами волі потрібного аспекту. Ваш $(l:bloodmagic:demon_will/will_manipulation/soul_gem)самоцвіт$() наповниться цим аспектом. Який вид волі використовують $(raw)одухотворені інструменти$(), можна змінити, натиснувши [$(k:use)] з ними в руці."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зважте: $(item)одухотворені інструменти$() набувають аспекту тієї $(raw)волі$(), якої у вашому інвентарі найбільше. Якщо в одному $(l:bloodmagic:demon_will/will_manipulation/soul_gem)самоцвіті$() у вас 10 $(corrosive)їдкої волі$(), а в іншому 1000 $(raw)первинної$(), меч лишиться $(raw)первинним$(). $(br2)$(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельна кузня$() приймає для створення будь-яку $(raw)волю$(), тож не переймайтеся жонглюванням різними її видами в різних $(item)самоцвітах$()."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Кристали активації",
+  "icon": "bloodmagic:activationcrystalweak",
+  "category": "bloodmagic:rituals",
+  "extra_recipe_mappings": {
+    "bloodmagic:activationcrystalcreative": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ритуалам потрібне не лише правильне розташування блоків і знаків. Щоб відкрити канал від вашої Мережі душ до ритуалу, потрібне зусилля волі, і $(item)кристал активації$() допоможе зосередитися досить, щоб їх запускати."
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "Слабкий кристал активації",
+      "recipe": "bloodmagic:weak_activation_crystal",
+      "text": "Просто натисніть [$(k:use)] прив’язаним кристалом активації по головному ритуальному каменю, щоб запустити ритуал, частиною якого він є, — якщо, звісно, його складено правильно.",
+      "anchor": "weak"
+    }
+  ]
+}

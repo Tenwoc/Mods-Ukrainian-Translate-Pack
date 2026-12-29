@@ -1,0 +1,25 @@
+{
+  "name": "Руна прискорення",
+  "icon": "bloodmagic:accelerationrune",
+  "category": "bloodmagic:altar/blood_rune",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Руна прискорення$() пришвидшує кілька дій. Зазвичай $(l:bloodmagic:altar/blood_rune/charging_rune)руна заряду$(/l) та $(l:bloodmagic:altar/blood_rune/dislocation_rune)руна переміщення$(/l) спрацьовують кожні 20 тактів; кожна руна прибирає один такт затримки, аж до мінімуму в 1 дію за такт."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_acceleration"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:blood_rune_acceleration_2",
+      "text": "Із $(item)незеритовим уламком$() та $(item)складними пекельнокутими деталями$(), здобутими у $(l:bloodmagic:dungeons/endless_realm)Вимірі демонів$(), можна подвоїти силу $(item)руни прискорення$(): вона прибиратиме два такти замість одного, звільняючи місця довкола вівтаря."
+    },
+    {
+      "type": "bloodmagic:crafting_arc",
+      "recipe": "bloodmagic:arc/reversion/acceleration",
+      "text": "Якщо передумаєте, рецепт можна скасувати в КАР."
+    }
+  ]
+}

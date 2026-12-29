@@ -1,0 +1,31 @@
+{
+  "name": "Важке серце",
+  "icon": "minecraft:slime_ball",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Важке серце»$() невпинно тягне ціль донизу, значно ускладнюючи політ і плавання. $(br2)Виготовляється з фляги з ефектами $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/gravity)«Гравітація»$() та $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/instant_health)«Миттєве зцілення»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Важке серце (3:00)",
+      "a.recipe": "bloodmagic:flask/gravity_to_heart",
+      "b.heading": "Важке серце (8:00)",
+      "b.recipe": "bloodmagic:flask/length_heavy_heart",
+      "c.heading": "Важке серце II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_heavy_heart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Важке серце III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_heavy_heart",
+      "b.heading": "Важке серце (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_heavy_heart"
+    }
+  ]
+}

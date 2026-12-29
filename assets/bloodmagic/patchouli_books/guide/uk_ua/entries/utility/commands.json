@@ -1,0 +1,17 @@
+{
+  "name": "Команди",
+  "icon": "minecraft:command_block",
+  "category": "bloodmagic:utility",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:command_block",
+      "title": "Команди",
+      "text": "для адміністраторів серверів та гравців із чит-режимом у $(6)Blood Magic$() є корисні команди: $(li)$(l)/bloodmagic network <username> add [amount]$() додає вказану кількість ОЖ у $(l:bloodmagic:altar/soul_network)Мережу душ$() гравця$(li)$(l)/bloodmagic network <username> query$() показує поточну суму"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "в Мережі душ цього гравця (як прив’язаний до нього $(l:bloodmagic:alchemy_array/sigil/divination)знак віщування$())$(li)$(l)/bloodmagic network <username> reset$() спорожнює Мережу душ$(li)$(l)/bloodmagic network <username> set [amount]$() задає загальну кількість ОЖ у мережі."
+    }
+  ]
+}

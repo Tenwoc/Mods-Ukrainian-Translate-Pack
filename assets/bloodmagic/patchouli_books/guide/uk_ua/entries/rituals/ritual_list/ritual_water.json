@@ -1,0 +1,28 @@
+{
+  "name": "Ритуал повного джерела",
+  "icon": "minecraft:water_bucket",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритуал повного джерела",
+      "multiblock_id": "bloodmagic:water",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner)віщуном ритуалів$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "water",
+      "text_overrides": [
+        [
+          "головного ритуального каменю",
+          "l:bloodmagic:rituals/ritual_stones"
+        ]
+      ]
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "water",
+      "page_type": "waterRange"
+    }
+  ]
+}

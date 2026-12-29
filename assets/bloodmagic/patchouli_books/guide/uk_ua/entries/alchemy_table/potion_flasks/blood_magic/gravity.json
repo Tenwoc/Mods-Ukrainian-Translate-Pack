@@ -1,0 +1,31 @@
+{
+  "name": "Гравітація",
+  "icon": "minecraft:tropical_fish",
+  "category": "bloodmagic:alchemy_table/potion_flasks/blood_magic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Гравітація»$() змушує ціль падати швидше й отримувати більшу шкоду при приземленні. Висоту стрибка вона не зменшує. $(br2)Виготовляється з фляги з ефектами $(l:bloodmagic:alchemy_table/potion_flasks/blood_magic/grounded)«Приземленість»$() та $(l:bloodmagic:alchemy_table/potion_flasks/vanilla/slow_falling)«Повільне падіння»$()."
+    },
+    {
+      "type": "bloodmagic:3x_crafting_flask",
+      "a.heading": "Гравітація (3:00)",
+      "a.recipe": "bloodmagic:flask/gravity",
+      "b.heading": "Гравітація (8:00)",
+      "b.recipe": "bloodmagic:flask/length_gravity",
+      "c.heading": "Гравітація II (1:30)",
+      "c.recipe": "bloodmagic:flask/potency_gravity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Додавши $(l:bloodmagic:alchemy_table/potions#average_potions)стандартні каталізатори$(), можна ще посилити зілля."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_flask",
+      "a.heading": "Гравітація III (0:45)",
+      "a.recipe": "bloodmagic:flask/potency_average_gravity",
+      "b.heading": "Гравітація (21:20)",
+      "b.recipe": "bloodmagic:flask/length_average_gravity"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Фільтр предметів за теґами",
+  "icon": "bloodmagic:itemrouterfilteroredict",
+  "category": "bloodmagic:demon_will/item_routing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Фільтр предметів за теґами$() дає вибрати до 9 предметів і фільтрувати за їхніми $(thing)теґами$(). Як і $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартний фільтр предметів$(), він має вибір кількості та дозвіл чи заборону. Порожнє поле кількості означає «все». $(br2)Для кожного покладеного предмета можна вибрати, чи збігатися за $(thing)одним певним теґом$(), чи за $(thing)будь-яким із його теґів$()."
+    },
+    {
+      "type": "bloodmagic:crafting_alchemy_table",
+      "heading": "Фільтр предметів за теґами",
+      "recipe": "bloodmagic:alchemytable/tag_router_filter",
+      "text": "Так можна дозволяти чи забороняти цілі категорії предметів — наприклад, відправляти в піч усе з теґом $(thing)forge:ores$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/routing/tag_item_filter_gui.png",
+        "bloodmagic:images/entries/routing/tag_item_filter_mouseover.png"
+      ],
+      "title": "Меню фільтра теґів",
+      "border": true,
+      "text": "Меню та підказка налаштованого фільтра."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Знак провидця",
+  "icon": "bloodmagic:seersigil",
+  "category": "bloodmagic:alchemy_array/sigil",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Знак провидця$() — досконаліший $(l:bloodmagic:alchemy_array/sigil/divination)знак віщування$(). Крім кількості ОЖ у $(l:bloodmagic:altar/soul_network)Мережі душ$(/l) прив’язаного гравця, він показує більше відомостей, коли дивитися на $(l:bloodmagic:altar/blood_altar)Кривавий вівтар$(/l). $(br2)Як і $(item)знак віщування$(), ним можна редагувати інтерфейс. (Докладніше в статті про знак віщування)"
+    },
+    {
+      "type": "bloodmagic:crafting_2-step_sigil",
+      "alchemy_table.heading": "Реагент зору",
+      "alchemy_table.recipe": "bloodmagic:alchemytable/reagent_sight",
+      "array.heading": "Знак провидця",
+      "array.recipe": "bloodmagic:array/seersigil",
+      "array.text": "$(italic)Коли бачити все — замало"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Згори донизу: $(li)поточний рівень $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$(/l). $(li)Кількість крові у вівтарі та його загальна місткість. (Спочатку 10 000 мБ, але її можна збільшити $(l:bloodmagic:altar/blood_rune/capacity_rune)рунами місткості$() та $(l:bloodmagic:altar/blood_rune/aug_capacity_rune)рунами збільшеної місткості.$() $(li)Поточний поступ створення, якщо є. $(li)Споживання ОЖ за такт — скільки вівтар витрачає під час створення. $(li) Поточний запас ОЖ ваших $(l:bloodmagic:altar/blood_rune/charging_rune)рун заряду$(), якщо вони є."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/sigil/seer_sigil_info.png"
+      ],
+      "title": "Інтерфейс знака провидця",
+      "border": true,
+      "text": "Знак провидця показує цей HUD, коли ви дивитеся на Кривавий вівтар."
+    }
+  ]
+}

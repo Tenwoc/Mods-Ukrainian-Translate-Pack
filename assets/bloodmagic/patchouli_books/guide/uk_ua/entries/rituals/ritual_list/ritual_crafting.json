@@ -1,0 +1,120 @@
+{
+  "name": "Ритм ковадла",
+  "icon": "minecraft:crafting_table",
+  "category": "bloodmagic:rituals/ritual_list",
+  "pages": [
+    {
+      "type": "multiblock",
+      "name": "Ритм ковадла",
+      "multiblock_id": "bloodmagic:crafting",
+      "text": "Для легшого будівництва скористайтеся $(l:bloodmagic:rituals/ritual_diviner#dusk)віщуном ритуалів [присмерк]$(/l)."
+    },
+    {
+      "type": "bloodmagic:ritual_info",
+      "ritual": "crafting",
+      "text_overrides": [
+        [
+          "фільтром",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)«Ритм ковадла»$() — потужний і гнучкий ритуал, що автоматично створює предмети за звичайними рецептами, а також за рецептами $(l:bloodmagic:alchemy_table/alchemy_table)алхімічного стола$() чи $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельної кузні$() (за відповідного підсилення). Він трохи складний, тож ось посібник із налаштування. $(br2)Кожен ритуал обробляє рівно один рецепт."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Спершу треба вказати рецепт для ритуалу. Це роблять фільтром предметів. $(br2)Підходять кілька видів фільтрів, але ритуал приймає лише один за раз, зайві ігноруються."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Приймаються такі фільтри: $(li)стандартний: точно вказує, який предмет покласти в кожну комірку. $(li)За теґами: визначає предмети за $(thing)теґами$(). Наприклад, якщо рецепт приймає будь-який камінь (андезит, граніт тощо), вкажіть у фільтрі forge:stone. $(li)За модами: пробує взяти в цю комірку будь-який предмет із мода."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/filter_pickaxe.png"
+      ],
+      "title": "Приклад фільтра",
+      "border": true,
+      "text": "Стандартний фільтр, налаштований на автоматичне створення $(item)кам’яних кайл$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Далі фільтр треба розмістити на ритуалі. На зображенні — $(item)рамка для предметів$(), але можна й скриню. Якщо покласти в скриню кілька $(item)фільтрів$(), візьметься лише перший. $(br2)Спочатку вхідна й вихідна скрині в одному місці, але це можна змінити $(l:bloodmagic:rituals/ritual_tinkerer)налаштовувачем ритуалів.$() Це стане в пригоді для рецептів, де складники використовуються повторно, як-от ваша $(l:bloodmagic:altar/soul_network)куля крові.$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/default_placement.png",
+        "bloodmagic:images/entries/ritual/autocraft/optional_placement.png"
+      ],
+      "title": "Розміщений фільтр",
+      "border": true,
+      "text": "Фільтр і скриня на звичайних місцях та $(l:bloodmagic:rituals/ritual_tinkerer)переналаштований$() ритуал із вхідною й вихідною скринями"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Якщо постачати ритуал $(steadfast)непохитною$() чи $(corrosive)їдкою$() волею, він натомість створюватиме через під’єднану $(l:bloodmagic:demon_will/will_manipulation/soul_forge)Пекельну кузню$() чи $(l:bloodmagic:alchemy_table/alchemy_table)алхімічний стіл$() відповідно. Ці рецепти безформні, але якщо потрібно 2 однакові предмети, вкажіть його у фільтрі двічі."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "bloodmagic:images/entries/ritual/autocraft/catalyst_recipe.png"
+      ],
+      "title": "Алхімічний фільтр",
+      "border": true,
+      "text": "Фільтр, налаштований на створення $(l:bloodmagic:alchemy_table/potions)простих каталізаторів$()."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "recipeRange",
+      "text_overrides": [
+        [
+          "фільтр",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ],
+      "text": "Підтримує $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартний$() фільтр, фільтр $(l:bloodmagic:demon_will/item_routing/tag_item_filter)за теґами$() та $(l:bloodmagic:demon_will/item_routing/mod_item_filter)за модами$()."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "inputRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "outputRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "outputFilterRange",
+      "text_overrides": [
+        [
+          "фільтр",
+          "l:bloodmagic:demon_will/item_routing/standard_item_filter"
+        ]
+      ],
+      "text": "Підтримує $(l:bloodmagic:demon_will/item_routing/standard_item_filter)стандартний$() фільтр, фільтр $(l:bloodmagic:demon_will/item_routing/tag_item_filter)за теґами$() та $(l:bloodmagic:demon_will/item_routing/mod_item_filter)за модами$()."
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "hellforgedRange"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "steadfast"
+    },
+    {
+      "type": "bloodmagic:ritual_data",
+      "ritual": "crafting",
+      "page_type": "corrosive"
+    }
+  ]
+}

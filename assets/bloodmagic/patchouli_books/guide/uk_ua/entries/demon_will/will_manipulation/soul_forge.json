@@ -1,0 +1,19 @@
+{
+  "name": "Пекельна кузня",
+  "icon": "bloodmagic:soulforge",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Пекельна кузня$() — одна з основ створення в $(blood)Blood Magic$(), поряд із самим $(l:bloodmagic:altar/blood_altar)Кривавим вівтарем$(/l). Тут ви працюєте з $(l:bloodmagic:demon_will/will_manipulation/demon_will)волею демона$(), зібраною з мобів, і створюєте $(l:bloodmagic:demon_will/demonic_items/sentient_tools)одухотворені інструменти$(), зокрема $(l:bloodmagic:demon_will/demonic_items/sentient_sword)одухотворений меч$(), $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарські самоцвіти$(), різні $(item)реагенти$(), $(l:bloodmagic:alchemy_array/functional_arrays/arcane_ash)таємничий попіл$() та багато іншого."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bloodmagic:soul_forge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Усі комірки $(item)Пекельної кузні$() доступні з будь-якого боку, але під час приймання предметів різні боки віддають перевагу різним коміркам. Кожна сторона світу насамперед заповнює свою вхідну комірку, а зверху предмет спершу пробує потрапити в комірку самоцвіту. У комірку результату предмети ніколи не кладуться, а знизу забирають лише з неї"
+    }
+  ]
+}

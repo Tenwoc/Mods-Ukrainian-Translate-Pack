@@ -1,0 +1,37 @@
+{
+  "name": "Кристалізована воля",
+  "icon": "bloodmagic:defaultcrystal",
+  "category": "bloodmagic:demon_will/will_manipulation",
+  "extra_recipe_mappings": {
+    "bloodmagic:demoncrucible": 1,
+    "bloodmagic:demoncrystallizer": 1,
+    "bloodmagic:rawdemoncrystal": 1,
+    "bloodmagic:defaultcrystal": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Тепер, маючи вдосталь $(l:bloodmagic:demon_will/will_manipulation/demon_will)волі демона$() в $(l:bloodmagic:demon_will/will_manipulation/soul_gem)тартарському самоцвіті$(), час дізнатися, що буде, якщо випустити її у світ. $(br2)Спершу треба впустити $(raw)волю$() в $(l:bloodmagic:demon_will/will_manipulation/aura)ауру$(). Потім — зробити $(thing)Демонічний кристалізатор$()."
+    },
+    {
+      "type": "bloodmagic:crafting_soulforge",
+      "heading": "Демонічний кристалізатор",
+      "recipe": "bloodmagic:soulforge/demon_crystallizer",
+      "text": "Він поволі споживає $(l:bloodmagic:demon_will/will_manipulation/demon_will)волю демона$() з $(l:bloodmagic:demon_will/will_manipulation/aura)аури$() й вирощує $(item)кристали волі$(). Перший шпиль коштує 100 $(raw)волі$(), кожен наступний — 45, а в $(item)Демонічному тиглі$() кожен дає 50, тобто чистий прибуток 5. Найбільша $(item)друза$() може мати до 7 шпилів."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Якщо в інвентарі понад 512 $(raw)волі$() (у будь-якій кількості $(l:bloodmagic:demon_will/will_manipulation/soul_gem)самоцвітів$(), але одного виду), кристали можна збирати, клацаючи по шпилю ПКМ порожньою рукою. Так знімаються всі, крім центрального. $(br2)Якщо ж $(raw)волі$() замало, вам $(italic)дуже$() треба центральний кристал чи ви просто поспішаєте, зберіть усе кайлом."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Пов’язані посилання",
+      "entries": [
+        "bloodmagic:rituals/ritual_list/ritual_crystal_split",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_catalyst",
+        "bloodmagic:rituals/ritual_list/ritual_crystal_harvest"
+      ],
+      "text": "5 волі за зібраний кристал — не бозна-яка здобич, та згадані ритуали (разом із $(l:bloodmagic:demon_will/will_manipulation/will_catalysts)каталізаторами волі$()) дають змогу пришвидшити й автоматизувати вирощування з чималим прибутком."
+    }
+  ]
+}

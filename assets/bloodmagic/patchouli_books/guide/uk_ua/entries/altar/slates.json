@@ -1,0 +1,36 @@
+{
+  "name": "Рівні сланців",
+  "icon": "bloodmagic:blankslate",
+  "category": "bloodmagic:altar",
+  "extra_recipe_mappings": {
+    "bloodmagic:blankslate": 1,
+    "bloodmagic:reinforcedslate": 1,
+    "bloodmagic:infusedslate": 2,
+    "bloodmagic:demonslate": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Головне призначення $(l:bloodmagic:altar/blood_altar)Кривавого вівтаря$(/l) — створення $(item)сланців$(). Кожен рівень сланцю потребує попереднього та потужнішого вівтаря."
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "Чистий сланець",
+      "a.recipe": "bloodmagic:altar/slate",
+      "b.heading": "Армований сланець",
+      "b.recipe": "bloodmagic:altar/reinforcedslate"
+    },
+    {
+      "type": "bloodmagic:2x_crafting_altar",
+      "a.heading": "Насичений сланець",
+      "a.recipe": "bloodmagic:altar/imbuedslate",
+      "b.heading": "Демонічний сланець",
+      "b.recipe": "bloodmagic:altar/demonicslate"
+    },
+    {
+      "type": "bloodmagic:crafting_altar",
+      "heading": "Ефірний сланець",
+      "recipe": "bloodmagic:altar/etherealslate"
+    }
+  ]
+}
