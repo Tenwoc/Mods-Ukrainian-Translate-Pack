@@ -15,7 +15,7 @@ item_ids:
   <ImportStructure src="../structure/cable_tag_storage_bus.snbt"></ImportStructure>
 </GameScene>
 
-ME Теґова шина зберігання — це <ItemLink id="ae2:storage_bus" />, яку можна відфільтрувати за теґами предмета чи рідини та деякими базовими логічними операторами.
+ME Теґова шина зберігання — це <ItemLink id="ae2:storage_bus" />, яку можна відфільтрувати за теґами предмета чи рідини та деякими базовими логічними операторами.
 
 Ось кілька прикладів:
 

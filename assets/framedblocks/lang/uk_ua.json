@@ -446,7 +446,7 @@
   "label.framedblocks.camo_applicator.config.mode": "Режим",
   "label.framedblocks.camo_applicator.config.modifiers": "Модифікатори",
   "label.framedblocks.framed_wrench.mode": "Режим обертання: %s",
-  "label.framedblocks.framed_wrench.mode.toggle": "Застосуйте крадькома, щоби перемкнути режим",
+  "label.framedblocks.framed_wrench.mode.toggle": "Використайте крадькома, щоби перемкнути режим",
   "label.framedblocks.jade.camo.details_prefix": "    %s",
   "label.framedblocks.jade.camo.double.one": "Камуфляж 1: %s",
   "label.framedblocks.jade.camo.double.two": "Камуфляж 2: %s",

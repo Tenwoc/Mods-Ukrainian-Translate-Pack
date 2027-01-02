@@ -134,7 +134,7 @@
   "linkingtool.ender.clear": "ПКМ крадькома по повітрю для скидання частоти.",
   "linkingtool.ender.frequency": "Частота: ",
   "linkingtool.ender.stored": "Частоту збережено в інструменті",
-  "linkingtool.ender.warning": "Не вдалося змінити частоту, всередині шухляди наявні предмети. Застосуйте крадькома, щоб проігнорувати цей запобіжник",
+  "linkingtool.ender.warning": "Не вдалося змінити частоту, всередині шухляди наявні предмети. Використайте крадькома, щоб проігнорувати цей запобіжник",
   "linkingtool.linkingaction": "Дія сполучання: ",
   "linkingtool.linkingaction.add": "Додавання",
   "linkingtool.linkingaction.remove": "Вилучення",

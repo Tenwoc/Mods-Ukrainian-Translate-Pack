@@ -90,7 +90,7 @@
     "message.rftoolsutility.wire.header": "Дріт — це дуже простий редстоуновий дріт без затримок. Може утворювати лише прямі лінії",
 
     "message.rftoolsutility.tablet_redstone.header": "Планшет, який можна використовувати для доступу до віддалених інтерфейсів та інформації",
-    "message.rftoolsutility.tablet_redstone.gold": "Планшет з інформацією про редстоун: застосуйте, щоб відкрити інтерфейс редстоуну; застосуйте крадькома, щоб відкрити інтерфейс планшета",
+    "message.rftoolsutility.tablet_redstone.gold": "Планшет з інформацією про редстоун: використайте, щоб відкрити інтерфейс редстоуну; використайте крадькома, щоб відкрити інтерфейс планшета",
 
     "message.rftoolsutility.tablet_screen.header": "Планшет, який можна використовувати для доступу до віддалених інтерфейсів та інформації",
     "message.rftoolsutility.tablet_screen.gold": "Планшет з екраном: застосуйте для відкриття екрана, застосуйте крадькома для відкриття інтерфейсу планшета",
@@ -173,11 +173,11 @@
     "message.rftoolsutility.redstone_module.uses": "Енергоспоживання: ",
     "message.rftoolsutility.redstone_module.info": "Відстеження: ",
 
-    "message.rftoolsutility.charged_porter.header": "Цей RF/заряджений предмет, дає змогу телепортуватися до заздалегідь встановленого приймача матерії. Щоб встановити пункт призначення, крадькома застосуйте його на приймачі. Застосуйте, щоб телепортуватися",
+    "message.rftoolsutility.charged_porter.header": "Цей RF/заряджений предмет, дає змогу телепортуватися до заздалегідь встановленого приймача матерії. Щоб встановити пункт призначення, крадькома застосуйте його на приймачі. Використайте, щоб телепортуватися",
     "message.rftoolsutility.charged_porter.energy": "Енергія: ",
     "message.rftoolsutility.charged_porter.target": "Ціль: ",
 
-    "message.rftoolsutility.advanced_charged_porter.header": "Цей RF/заряджений предмет, дає змогу телепортуватися до заздалегідь встановленого приймача матерії. Щоб встановити пункт призначення, крадькома застосуйте його на приймачі. Застосуйте, щоб телепортуватися",
+    "message.rftoolsutility.advanced_charged_porter.header": "Цей RF/заряджений предмет, дає змогу телепортуватися до заздалегідь встановленого приймача матерії. Щоб встановити пункт призначення, крадькома застосуйте його на приймачі. Використайте, щоб телепортуватися",
     "message.rftoolsutility.advanced_charged_porter.energy": "Енергія: ",
     "message.rftoolsutility.advanced_charged_porter.target": "Ціль: ",
 

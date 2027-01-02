@@ -9,6 +9,7 @@
 scripts
 .env
 .env.example
+tei
 api_response.json
 fields_check.json
 fields_check2.json

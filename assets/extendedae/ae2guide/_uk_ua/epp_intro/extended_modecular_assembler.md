@@ -15,7 +15,7 @@ item_ids:
 <BlockImage id="extendedae:ex_molecular_assembler" scale="8"></BlockImage>
 </Row>
 
-Розширений молекулярний збирач — це розширений <ItemLink id="ae2:molecular_assembler" />.
+Розширений молекулярний збирач — це розширений <ItemLink id="ae2:molecular_assembler" />.
 
 Він може виконувати 8 завдань майстрування одночасно (звичайно, спочатку вам потрібен <ItemLink id="ae2:crafting_accelerator" /> у вашій МЕ мережі) та вдвічі швидше, ніж звичайний.
 

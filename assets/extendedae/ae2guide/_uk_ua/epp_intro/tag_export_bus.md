@@ -15,7 +15,7 @@ item_ids:
   <ImportStructure src="../structure/cable_tag_export_bus.snbt"></ImportStructure>
 </GameScene>
 
-ME Теґова шина експорту — це <ItemLink id="ae2:export_bus" />, яку можна відфільтрувати за теґами предмета чи рідини.
+ME Теґова шина експорту — це <ItemLink id="ae2:export_bus" />, яку можна відфільтрувати за теґами предмета чи рідини.
 
 Його правила фільтрації такі ж, які має <ItemLink id="extendedae:tag_storage_bus" />.
 

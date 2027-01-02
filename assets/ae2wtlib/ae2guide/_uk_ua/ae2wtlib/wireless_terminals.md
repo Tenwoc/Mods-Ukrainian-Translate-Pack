@@ -30,13 +30,13 @@ item_ids:
 
 <ItemImage id="ae2wtlib:wireless_universal_terminal" scale="3" />
 
-<ItemLink id="ae2wtlib:wireless_universal_terminal" /> — це поєднання кількох бездротових терміналів в єдиному предметі.
+<ItemLink id="ae2wtlib:wireless_universal_terminal" /> — це поєднання кількох бездротових терміналів в єдиному предметі.
 
 ## Бездротовий термінал майстрування
 
 <ItemImage id="ae2:wireless_crafting_terminal" scale="3" />
 
-<ItemLink id="ae2:wireless_crafting_terminal" /> — це бездротова версія термінала майстрування.
+<ItemLink id="ae2:wireless_crafting_terminal" /> — це бездротова версія термінала майстрування.
 Він має деякі [додаткові функції](wireless_crafting_terminal.md) порівняно з базовим терміналом AE2.
 
 ## Бездротовий термінал кодування шаблонів

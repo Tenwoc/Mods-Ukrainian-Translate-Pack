@@ -100,11 +100,11 @@
   "info.thermal.detonator.mode.1": "Режим: Детонація",
   "info.thermal.detonator.primed": "Замінування:",
   "info.thermal.detonator.use.0": "Застосуйте на блоці динаміту, щоб замінувати його.",
-  "info.thermal.detonator.use.1": "Застосуйте, щоб підірвати помічені блоки динаміту.",
-  "info.thermal.detonator.use.sneak": "Застосуйте крадькома, щоб очистити.",
+  "info.thermal.detonator.use.1": "Використайте, щоб підірвати помічені блоки динаміту.",
+  "info.thermal.detonator.use.sneak": "Використайте крадькома, щоб очистити.",
 
   "info.thermal.lock.use": "Застосуйте на сумісному блоці, щоб захистити його.",
-  "info.thermal.lock.use.sneak": "Застосуйте крадькома, щоб захистити сумісний предмет в іншій руці.",
+  "info.thermal.lock.use.sneak": "Використайте крадькома, щоб захистити сумісний предмет в іншій руці.",
 
   "info.thermal.redprint.contents": "Вміст:",
   "info.thermal.redprint.unknown": "Невідомі дані",
@@ -115,23 +115,23 @@
   "info.thermal.redprint.data.Xfer": "Налаштування передачі",
   "info.thermal.redprint.use": "Застосуйте на блоці, щоб скопіювати налаштування.",
   "info.thermal.redprint.use.contents": "Застосуйте на блоці, щоб перенести налаштування.",
-  "info.thermal.redprint.use.sneak": "Застосуйте крадькома, щоб очистити.",
+  "info.thermal.redprint.use.sneak": "Використайте крадькома, щоб очистити.",
 
   "info.thermal.satchel.0": "Збирає та зберігає предмети. Можна захистити.",
-  "info.thermal.satchel.1": "Якщо встановлено фільтр, то застосуйте крадькома, щоб його налаштувати.",
+  "info.thermal.satchel.1": "Якщо встановлено фільтр, то використайте крадькома, щоб його налаштувати.",
   "info.thermal.satchel.2": "Налаштування фільтрів працюють лише при автозборі.",
   "info.thermal.satchel.mode.0": "Автозбір вимкнено",
   "info.thermal.satchel.mode.1": "Автозбір увімкнено",
-  "info.thermal.satchel.use": "Застосуйте, щоб відкрити сумку.",
-  "info.thermal.satchel.use.sneak": "Застосуйте крадькома, щоб налаштувати.",
+  "info.thermal.satchel.use": "Використайте, щоб відкрити сумку.",
+  "info.thermal.satchel.use.sneak": "Використайте крадькома, щоб налаштувати.",
 
   "info.thermal.wrench.mode.0": "Інженерне бачення вимкнено",
   "info.thermal.wrench.mode.1": "Інженерне бачення увімкнено",
 
   "info.thermal.xp_crystal.mode.0": "Автозбір вимкнено",
   "info.thermal.xp_crystal.mode.1": "Автозбір увімкнено",
-  "info.thermal.xp_crystal.use": "Застосуйте, щоб передати свій досвід кристалу.",
-  "info.thermal.xp_crystal.use.sneak": "Застосуйте крадькома, щоб забрати збережений досвід.",
+  "info.thermal.xp_crystal.use": "Використайте, щоб передати свій досвід кристалу.",
+  "info.thermal.xp_crystal.use.sneak": "Використайте крадькома, щоб забрати збережений досвід.",
 
   "itemGroup.thermal.blocks": "Thermal Series: Блоки",
   "itemGroup.thermal.devices": "Thermal Series: Механізми",
@@ -1135,21 +1135,21 @@
 
   "info.thermal.magnet.mode.0": "Автопритягування вимкнено",
   "info.thermal.magnet.mode.1": "Автопритягування увімкнено",
-  "info.thermal.magnet.use": "Застосуйте, щоб притягнути предмети.",
-  "info.thermal.magnet.use.sneak": "Застосуйте крадькома, щоб налаштувати.",
+  "info.thermal.magnet.use": "Використайте, щоб притягнути предмети.",
+  "info.thermal.magnet.use.sneak": "Використайте крадькома, щоб налаштувати.",
 
   "info.thermal.infuser.mode.0": "Автонаповнення вимкнене",
   "info.thermal.infuser.mode.1": "Автонаповнення увімкнене",
   "info.thermal.infuser.use": "Застосуйте на мобі, щоб влити в нього.",
-  "info.thermal.infuser.use.sneak": "Застосуйте крадькома, щоб влити в себе.",
+  "info.thermal.infuser.use.sneak": "Використайте крадькома, щоб влити в себе.",
 
   "info.thermal.reservoir.mode.0": "Режим: Наповнення",
   "info.thermal.reservoir.mode.1": "Режим: Спорожнення",
 
   "info.thermal.quiver.mode.0": "Наповнення вимкнено",
   "info.thermal.quiver.mode.1": "Наповнення увімкнено",
-  "info.thermal.quiver.use": "Застосуйте, щоб додати стріли у сагайдак.",
-  "info.thermal.quiver.use.sneak": "Застосуйте крадькома, щоб дістати стріли.",
+  "info.thermal.quiver.use": "Використайте, щоб додати стріли у сагайдак.",
+  "info.thermal.quiver.use.sneak": "Використайте крадькома, щоб дістати стріли.",
 
   "item.thermal.fluid_reservoir": "Резервуар",
   "item.thermal.fluid_reservoir.desc": "Зберігає рідини та наповнює споряджені предмети. Також може просто переносити рідини.",

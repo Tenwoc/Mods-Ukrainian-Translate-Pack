@@ -15,6 +15,6 @@ item_ids:
   <ImportStructure src="../structure/cable_precise_storage_bus.snbt"></ImportStructure>
 </GameScene>
 
-ME Точна шина зберігання — це <ItemLink id="ae2:storage_bus" />, фільтрам якої можна визначити певну кількість, яку шина зможе зберегти у цільовому містилі.
+ME Точна шина зберігання — це <ItemLink id="ae2:storage_bus" />, фільтрам якої можна визначити певну кількість, яку шина зможе зберегти у цільовому містилі.
 
 ![GUI](../pic/pre_storage_bus.png)

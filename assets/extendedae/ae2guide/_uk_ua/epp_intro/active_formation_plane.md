@@ -15,6 +15,6 @@ item_ids:
   <ImportStructure src="../structure/cable_active_formation_plane.snbt"></ImportStructure>
 </GameScene>
 
-ME Активна площина формування — це <ItemLink id="ae2:formation_plane" />, яка здатна розміщувати або скидати блоки самостійно.
+ME Активна площина формування — це <ItemLink id="ae2:formation_plane" />, яка здатна розміщувати або скидати блоки самостійно.
 
 Для неї не потрібно встановлювати підмережу, вона працює як <ItemLink id="ae2:export_bus" />, просто «переміщує» речі шляхом їх розміщення чи скидання.

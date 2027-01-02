@@ -43,7 +43,7 @@
   "item.uselessreptile.dragon_tail_armor_netherite" : "Хвостовий обладунок незеритового дракона",
 
   "tooltip.uselessreptile.hidden": "↓ Shift — подробиці",
-  "tooltip.uselessreptile.flute": "Може використовуватися для керування річковими щукорогами.\nЗастосуйте крадькома, щоб змінити режим",
+  "tooltip.uselessreptile.flute": "Може використовуватися для керування річковими щукорогами.\nВикористайте крадькома, щоб змінити режим",
   "tooltip.uselessreptile.flute_mode": "Режим флейти: %s",
   "tooltip.uselessreptile.flute_mode.call": "Поклик",
   "tooltip.uselessreptile.flute_mode.gather": "Збір риби",

@@ -15,7 +15,7 @@ item_ids:
 <BlockImage id="extendedae:ex_inscriber" scale="8"></BlockImage>
 </Row>
 
-Розширений штампувальний прес — це розширений <ItemLink id="ae2:inscriber" />.
+Розширений штампувальний прес — це розширений <ItemLink id="ae2:inscriber" />.
 
 Він може виконувати 4 обробки одночасно.
 

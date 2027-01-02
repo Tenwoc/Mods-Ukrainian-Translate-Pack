@@ -15,7 +15,7 @@ item_ids:
   <ImportStructure src="../structure/cable_mod_export_bus.snbt"></ImportStructure>
 </GameScene>
 
-ME Модова шина експорту — це <ItemLink id="ae2:export_bus" />, яка фільтрується за назвою мода чи його id.
+ME Модова шина експорту — це <ItemLink id="ae2:export_bus" />, яка фільтрується за назвою мода чи його id.
 
 Використовуйте кому для розділення кількох ідентифікаторів модів, якщо ви хочете фільтрувати одразу кілька.
 

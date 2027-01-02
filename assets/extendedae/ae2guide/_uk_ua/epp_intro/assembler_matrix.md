@@ -27,7 +27,7 @@ item_ids:
 <BlockImage id="extendedae:assembler_matrix_speed" scale="5"></BlockImage>
 </Row>
 
-Матричний збирач — це багатоблокова структура, яка комбінує <ItemLink id="ae2:molecular_assembler" /> та <ItemLink id="ae2:pattern_provider" />. Він може виконувати багато завдань майстрування одночасно (на їх кількість впливає <ItemLink id="ae2:crafting_accelerator" /> у вашій МЕ мережі) й економити канали для вас.
+Матричний збирач — це багатоблокова структура, яка комбінує <ItemLink id="ae2:molecular_assembler" /> та <ItemLink id="ae2:pattern_provider" />. Він може виконувати багато завдань майстрування одночасно (на їх кількість впливає <ItemLink id="ae2:crafting_accelerator" /> у вашій МЕ мережі) й економити канали для вас.
 
 ## Конструкція
 

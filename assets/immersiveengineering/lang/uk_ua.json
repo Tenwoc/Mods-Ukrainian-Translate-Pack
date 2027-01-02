@@ -1500,7 +1500,7 @@
   "gui.immersiveengineering.config.output_threshold": "Поріг сигналу: ",
   "gui.immersiveengineering.config.radio_tower.frequency": "Частота",
   "gui.immersiveengineering.config.radio_tower.khz": "%1$s кГц",
-  "gui.immersiveengineering.config.radio_tower.load": "Застосуйте крадькома, щоб завантажити",
+  "gui.immersiveengineering.config.radio_tower.load": "Використайте крадькома, щоб завантажити",
   "gui.immersiveengineering.config.radio_tower.range": "Діапазон",
   "gui.immersiveengineering.config.radio_tower.range_m": "%1$s м",
   "gui.immersiveengineering.config.radio_tower.save": "Натисніть, щоб зберегти",

@@ -14,7 +14,7 @@ item_ids:
 
 <ItemImage id="ae2:wireless_crafting_terminal" scale="3" />
 
-<ItemLink id="ae2:wireless_crafting_terminal" /> — це [бездротова](wireless_terminals.md) версія [термінала майстрування](ae2:items-blocks-machines/terminals.md#термінал-майстрування). AE2WTLib додає автоматичне [запасання](restock.md) з МЕ мережі та дає змогу запитувати предмети з МЕ мережі клацанням СКМ. Коли встановлена <ItemLink id="ae2wtlib:magnet_card" />, він також діє як магніт.
+<ItemLink id="ae2:wireless_crafting_terminal" /> — це [бездротова](wireless_terminals.md) версія [термінала майстрування](ae2:items-blocks-machines/terminals.md#термінал-майстрування). AE2WTLib додає автоматичне [запасання](restock.md) з МЕ мережі та дає змогу запитувати предмети з МЕ мережі клацанням СКМ. Коли встановлена <ItemLink id="ae2wtlib:magnet_card" />, він також діє як магніт.
 
 Його можна поєднати з іншими [бездротовими терміналами](wireless_terminals.md) в <ItemLink id="ae2wtlib:wireless_universal_terminal" />.
 

@@ -998,7 +998,7 @@
   "productivebees.information.home_position": "Позиція вулика: %s, %s, %s",
   "productivebees.information.jar.bee": "Бджола: %s",
   "productivebees.information.jar.fill_tip": "Використовуйте лійку чи інший логістичний механізм, щоби помістити клітку для бджіл з бджолою всередину.",
-  "productivebees.information.nestlocator.configured": "Шукатиме гнізда типу «%s». Застосуйте, щоб почати пошук поблизу.",
+  "productivebees.information.nestlocator.configured": "Шукатиме гнізда типу «%s». Використайте, щоб почати пошук поблизу.",
   "productivebees.information.nestlocator.unconfigured": "Не підлаштовано. Застосуйте крадькома на блоці того ж типу, що й гніздо, яке ви хочете знайти.",
   "productivebees.information.selfbreed_disabled": "Цей вид бджіл не може розмножуватися між собою",
   "productivebees.information.upgrade.unconfigured": "Непідлаштовано",

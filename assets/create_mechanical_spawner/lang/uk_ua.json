@@ -1,6 +1,6 @@
 {
   "block.create_mechanical_spawner.framed_dark_glass": "Обрамлене тоноване скло",
-  "block.create_mechanical_spawner.horizontal_framed_dark_glass": "Поземне обрамлене тоноване скло",
+  "block.create_mechanical_spawner.horizontal_framed_dark_glass": "Горизонтальне обрамлене тоноване скло",
   "block.create_mechanical_spawner.loot_collector": "Збирач луту",
   "block.create_mechanical_spawner.mechanical_spawner": "Механічний породжувач",
   "block.create_mechanical_spawner.mechanical_spawner.tooltip.summary": "Породжує _мобів_, використовуючи рідину виклику.",
@@ -33,7 +33,7 @@
   "block.create_mechanical_spawner.spawn_fluid_wither_skeleton": "Рідина виклику візера-скелета",
   "block.create_mechanical_spawner.spawn_fluid_wolf": "Рідина виклику вовка",
   "block.create_mechanical_spawner.spawn_fluid_zombie": "Рідина виклику зомбі",
-  "block.create_mechanical_spawner.vertical_framed_dark_glass": "Доземне обрамлене тоноване скло",
+  "block.create_mechanical_spawner.vertical_framed_dark_glass": "Вертикальне обрамлене тоноване скло",
   "config.jade.plugin_create_mechanical_spawner.data": "Дані механічного породжувача",
   "create_mechanical_spawner.generic.biome_dependant": "Залежність від біому",
   "create_mechanical_spawner.generic.with_custom_loot": "Особливий лут для збирача луту",

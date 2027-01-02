@@ -2,7 +2,7 @@
   "me_building_gadgets.ae_order": "Заказати з мережі",
   "me_building_gadgets.replace_material": "Замінити блок",
   "me_building_gadgets.replace_material.invalid": "§c[GadgetsME] Заміна не вдалася: виберіть правильний блок і спробуйте ще раз",
-  "me_building_gadgets.tooltip.copy_paste": "§eЗастосуйте крадькома§7, щоб вставити примусово, пропускаючи порядок §8|·§aАвтозамовлює§7 предмети за їх нестачею",
+  "me_building_gadgets.tooltip.copy_paste": "§eВикористайте крадькома§7, щоб вставити примусово, пропускаючи порядок §8|·§aАвтозамовлює§7 предмети за їх нестачею",
   "me_building_gadgets.messages.no_gadget": "§c[GadgetsME] Не знайдено сполученого гаджета",
   "me_building_gadgets.messages.no_grid": "§c[GadgetsME] Не сполучено з мережею МЕ",
   "me_building_gadgets.messages.chain_stopped_gadget": "§c[GadgetsME] Втрачено сполучений гаджет — замовлення скасовано",
